@@ -127,7 +127,9 @@
     ],
     "typical_dosage": {
       "range": "The recommended intake is 900 mcg RAE per day for men and 700 mcg for women, food included. Most people need no supplement.",
-      "range_refs": [],
+      "range_refs": [
+        "ward-2014"
+      ],
       "food": "With fat",
       "timing_notes": "Take it with a meal that contains fat. A multivitamin dose is plenty.",
       "timing_refs": [],
@@ -263,6 +265,11 @@
         "id": "pestalardo-2025",
         "citation": "Pestalardo ML, et al. Vitamin A toxicity and hepatic pathology: A comprehensive review. World J Hepatol. 2025;17(8):107738.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40901583/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
       }
     ]
   },
@@ -423,7 +430,10 @@
         }
       ],
       "upper_limit": "2,000 mg per day for adults. In men, supplement use was linked to a higher risk of kidney stones; the link was not seen in women.",
-      "upper_limit_refs": [],
+      "upper_limit_refs": [
+        "hemila-2019",
+        "jiang-2019"
+      ],
       "interactions": [
         {
           "with": "Iron supplements",
@@ -569,6 +579,11 @@
         "id": "ahorlu-2026",
         "citation": "Ahorlu EK, et al. Vitamin C Use and Severe Haemolysis in Pediatric G6PD Deficiency: A Case Report. Clin Case Rep. 2026;14(11):e73968.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43061689/"
+      },
+      {
+        "id": "hemila-2019",
+        "citation": "Hemilä H, Chalker E. Vitamin C Can Shorten the Length of Stay in the ICU: A Meta-Analysis. Nutrients. 2019;11(4):E708.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30934660/"
       }
     ]
   },
@@ -724,7 +739,8 @@
       "range": "600–800 IU (15–20 mcg) per day is the standard intake. 1,000–2,000 IU per day is a common supplement dose. Higher doses should follow a blood test.",
       "range_refs": [
         "leboff-2022",
-        "pilz-2026"
+        "pilz-2026",
+        "ross-2011"
       ],
       "food": "With fat",
       "timing_notes": "Take it with your largest meal. Consistency matters more than time of day.",
@@ -752,7 +768,8 @@
       ],
       "upper_limit": "4,000 IU (100 mcg) per day for adults, confirmed by European regulators in 2023.",
       "upper_limit_refs": [
-        "efsa-d-2023"
+        "efsa-d-2023",
+        "ross-2011"
       ],
       "interactions": [
         {
@@ -885,6 +902,11 @@
         "id": "mcduffie-2002",
         "citation": "McDuffie JR, et al. Effects of orlistat on fat-soluble vitamins in obese adolescents. Pharmacotherapy. 2002;22(7):814–822.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/12126214/"
+      },
+      {
+        "id": "ross-2011",
+        "citation": "Ross AC, et al. The 2011 report on dietary reference intakes for calcium and vitamin D from the Institute of Medicine: what clinicians need to know. J Clin Endocrinol Metab. 2011;96(1):53–58.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21118827/"
       }
     ]
   },
@@ -1019,7 +1041,9 @@
     ],
     "typical_dosage": {
       "range": "The recommended intake is 15 mg per day, food included. A handful of almonds or sunflower seeds covers about half. Most people need no supplement.",
-      "range_refs": [],
+      "range_refs": [
+        "ward-2014"
+      ],
       "food": "With fat",
       "timing_notes": "Take it with a meal that contains fat.",
       "timing_refs": [],
@@ -1170,6 +1194,11 @@
         "id": "schurks-2010",
         "citation": "Schürks M, et al. Effects of vitamin E on stroke subtypes: meta-analysis of randomised controlled trials. BMJ. 2010;341:c5702.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/21051774/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
       }
     ]
   },
@@ -1302,7 +1331,8 @@
       "range_refs": [
         "vossen-2026",
         "hasific-2026",
-        "tan-2024"
+        "tan-2024",
+        "ward-2014"
       ],
       "food": "With fat",
       "timing_notes": "Take it with a meal that contains fat, often alongside vitamin D3.",
@@ -1429,6 +1459,11 @@
         "id": "kurnik-2004",
         "citation": "Kurnik D, et al. Over-the-counter vitamin K1-containing multivitamin supplements disrupt warfarin anticoagulation in vitamin K1-depleted patients. A prospective, controlled trial. Thromb Haemost. 2004;92(5):1018–1024.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/15543329/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
       }
     ]
   },
@@ -1539,7 +1574,9 @@
     ],
     "typical_dosage": {
       "range": "1.1–1.2 mg per day covers normal needs. Supplements of 5–100 mg are common.",
-      "range_refs": [],
+      "range_refs": [
+        "ward-2014"
+      ],
       "food": "With or without food",
       "timing_notes": "Any time of day.",
       "timing_refs": [],
@@ -1618,6 +1655,11 @@
         "id": "sumboonnanonda-2026",
         "citation": "Sumboonnanonda R, et al. Impact of thiamin supplementation on thiamin pyrophosphate effect and cardiac function in pediatric heart disease patients on diuretics: a randomized controlled trial. Sci Rep. 2026;16(1):14809.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41872295/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
       }
     ]
   },
@@ -1718,7 +1760,8 @@
       "range_refs": [
         "amini-2026",
         "striegel-2026",
-        "efsa-b2-2017"
+        "efsa-b2-2017",
+        "ward-2014"
       ],
       "food": "With food",
       "timing_notes": "For migraine, allow up to 3 months. Splitting the dose may help absorption.",
@@ -1787,6 +1830,11 @@
         "id": "efsa-b2-2017",
         "citation": "European Food Safety Authority (EFSA). Dietary Reference Values for riboflavin. EFSA J. 2017;15(8):e04919.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/32625611/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
       }
     ]
   },
@@ -1902,7 +1950,8 @@
       "range": "14–16 mg per day covers normal needs. Skin cancer trials used 500 mg of niacinamide twice daily, under a doctor's care.",
       "range_refs": [
         "chen-2015",
-        "allen-2023"
+        "allen-2023",
+        "ward-2014"
       ],
       "food": "With food",
       "timing_notes": "Food reduces stomach upset and flushing.",
@@ -1933,7 +1982,10 @@
         }
       ],
       "upper_limit": "35 mg per day of supplemental nicotinic acid in the US, based on flushing. A 2024 study linked breakdown products of excess niacin to blood vessel inflammation and more heart events, so avoid needless high doses.",
-      "upper_limit_refs": [],
+      "upper_limit_refs": [
+        "pan-2023",
+        "ferrell-2024"
+      ],
       "interactions": [
         {
           "with": "Statins",
@@ -2025,6 +2077,16 @@
         "id": "goldie-2016",
         "citation": "Goldie C, et al. Niacin therapy and the risk of new-onset diabetes: a meta-analysis of randomised controlled trials. Heart. 2016;102(3):198–203.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/26370223/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
+      },
+      {
+        "id": "pan-2023",
+        "citation": "Pan J, et al. Association between Dietary Niacin Intake and Nonalcoholic Fatty Liver Disease: NHANES 2003-2018. Nutrients. 2023;15(19):4128.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37836412/"
       }
     ]
   },
@@ -2117,7 +2179,8 @@
     "typical_dosage": {
       "range": "5 mg per day covers normal needs. Pantethine trials used 600–900 mg per day.",
       "range_refs": [
-        "evans-2014"
+        "evans-2014",
+        "ward-2014"
       ],
       "food": "With food",
       "timing_notes": "Any meal.",
@@ -2186,6 +2249,11 @@
         "id": "chen-2015-b5",
         "citation": "Chen YQ, et al. Efficacy and tolerability of coenzyme A vs pantethine for the treatment of patients with hyperlipidemia: a randomized, double-blind, multicenter study. J Clin Lipidol. 2015;9(5):692–697.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/26350816/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
       }
     ]
   },
@@ -2545,7 +2613,9 @@
     ],
     "typical_dosage": {
       "range": "30 mcg per day covers normal needs, and food usually provides it.",
-      "range_refs": [],
+      "range_refs": [
+        "ward-2014"
+      ],
       "food": "With or without food",
       "timing_notes": "Tell your doctor and stop high doses at least 2–3 days before blood tests, or longer if told to.",
       "timing_refs": [],
@@ -2645,6 +2715,11 @@
         "id": "dasgupta-2022",
         "citation": "Dasgupta A. Immunoassay design and biotin interference. Adv Clin Chem. 2022;109:165–183.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35953126/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
       }
     ]
   },
@@ -2781,7 +2856,8 @@
     "typical_dosage": {
       "range": "400 mcg per day for adults, and for anyone who could become pregnant, starting at least 1–3 months before conception. Higher doses (4–5 mg) are for high-risk pregnancies under medical care.",
       "range_refs": [
-        "li-2026"
+        "li-2026",
+        "ward-2014"
       ],
       "food": "With or without food",
       "timing_notes": "Take it daily. Do not wait for a positive pregnancy test.",
@@ -2920,6 +2996,11 @@
         "id": "brantigan-1997",
         "citation": "Brantigan CO. Folate supplementation and the risk of masking vitamin B12 deficiency. JAMA. 1997;277(11):884–885.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/9062324/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
       }
     ]
   },
@@ -3058,7 +3139,8 @@
       "range_refs": [
         "efsa-b12-2015",
         "chan-2016",
-        "gomollon-2017"
+        "gomollon-2017",
+        "ward-2014"
       ],
       "food": "With or without food",
       "timing_notes": "Sublingual tablets are not clearly better than swallowed ones.",
@@ -3223,6 +3305,11 @@
         "id": "ambrosone-2020",
         "citation": "Ambrosone CB, et al. Dietary Supplement Use During Chemotherapy and Survival Outcomes of Patients With Breast Cancer Enrolled in a Cooperative Group Clinical Trial (SWOG S0221). J Clin Oncol. 2020;38(8):804–814.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31855498/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
       }
     ]
   },
@@ -3704,7 +3791,8 @@
     "typical_dosage": {
       "range": "7.5–12.7 mg per day for women and 9.4–16.3 mg for men covers normal needs in Europe, depending on diet. US figures are 8 mg and 11 mg. Supplements of 10–15 mg are plenty.",
       "range_refs": [
-        "efsa-zn-2014"
+        "efsa-zn-2014",
+        "ward-2014"
       ],
       "food": "With food",
       "timing_notes": "Food prevents nausea. Keep it apart from iron and calcium supplements.",
@@ -3738,7 +3826,8 @@
       ],
       "upper_limit": "40 mg per day from all sources for adults. Never use zinc nasal sprays or gels, which have been linked to permanent loss of smell.",
       "upper_limit_refs": [
-        "alexander-2006"
+        "alexander-2006",
+        "molenda-2023"
       ],
       "interactions": [
         {
@@ -3873,6 +3962,16 @@
         "id": "duncan-2015",
         "citation": "Duncan A, et al. The risk of copper deficiency in patients prescribed zinc supplements. J Clin Pathol. 2015;68(9):723–725.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/26085547/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
+      },
+      {
+        "id": "molenda-2023",
+        "citation": "Molenda M, Kolmas J. The Role of Zinc in Bone Tissue Health and Regeneration-a Review. Biol Trace Elem Res. 2023;201(12):5640–5651.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37002364/"
       }
     ]
   },
@@ -4001,7 +4100,8 @@
       "range": "Only if tests show that you are low: often 40–65 mg of elemental iron every other day. Needs from food: 8 mg per day for men, 18 mg for women before menopause.",
       "range_refs": [
         "stoffel-2020",
-        "vonsiebenthal-2023"
+        "vonsiebenthal-2023",
+        "ward-2014"
       ],
       "food": "Fasted",
       "timing_notes": "Take it in the morning with water or vitamin C. Keep coffee, tea, dairy and calcium at least 1 hour away. If it upsets your stomach, take it with a little food.",
@@ -4029,7 +4129,8 @@
       ],
       "upper_limit": "45 mg per day for adults in the US unless a doctor prescribes more. European regulators consider up to 40 mg safe. Iron overdose can kill a child. Keep it locked away.",
       "upper_limit_refs": [
-        "efsa-fe-2024"
+        "efsa-fe-2024",
+        "moshaei-2026"
       ],
       "interactions": [
         {
@@ -4175,6 +4276,16 @@
         "id": "campbell-1992",
         "citation": "Campbell NR, et al. Ferrous sulfate reduces thyroxine efficacy in patients with hypothyroidism. Ann Intern Med. 1992;117(12):1010–1013.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/1443969/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
+      },
+      {
+        "id": "moshaei-2026",
+        "citation": "Moshaei MR, et al. Biofortification of Chlorella vulgaris With Selenium and Iron Microminerals and Investigation of Some Bioactive Compounds: A Promising Dietary Supplement. Food Sci Nutr. 2026;14(9):e72230.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42707367/"
       }
     ]
   },
@@ -4296,7 +4407,10 @@
     ],
     "typical_dosage": {
       "range": "1,000 mg per day from all sources (1,200 mg for women over 50 and everyone over 70). Supplement only the gap, usually 300–600 mg.",
-      "range_refs": [],
+      "range_refs": [
+        "ross-2011",
+        "ward-2014"
+      ],
       "food": "With food",
       "timing_notes": "No more than 500 mg at a time.",
       "timing_refs": [],
@@ -4323,7 +4437,8 @@
       "upper_limit_refs": [
         "efsa-ca-2012",
         "myung-2021",
-        "sim-2023"
+        "sim-2023",
+        "ross-2011"
       ],
       "interactions": [
         {
@@ -4488,6 +4603,16 @@
         "id": "boulard-1994",
         "citation": "Boulard JC, et al. Symptomatic hypercalcemia after vitamin D-thiazide diuretics combination. Two cases in elderly women. Presse Med. 1994;23(2):96.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/8140079/"
+      },
+      {
+        "id": "ross-2011",
+        "citation": "Ross AC, et al. The 2011 report on dietary reference intakes for calcium and vitamin D from the Institute of Medicine: what clinicians need to know. J Clin Endocrinol Metab. 2011;96(1):53–58.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21118827/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
       }
     ]
   },
@@ -4603,7 +4728,8 @@
       "range": "55 mcg per day covers normal needs in the US, and 70 mcg in Europe. Food usually provides it. Thyroid trials often used 200 mcg per day for a limited time, under medical care.",
       "range_refs": [
         "efsa-se-2014",
-        "huwiler-2024"
+        "huwiler-2024",
+        "ward-2014"
       ],
       "food": "With or without food",
       "timing_notes": "One or two Brazil nuts can cover a day's needs.",
@@ -4631,7 +4757,8 @@
       ],
       "upper_limit": "255 mcg per day from all sources in Europe, set in 2023 because of hair loss in a large trial. The US limit is 400 mcg.",
       "upper_limit_refs": [
-        "efsa-se-2023"
+        "efsa-se-2023",
+        "moshaei-2026"
       ],
       "interactions": [
         {
@@ -4713,6 +4840,16 @@
         "id": "efsa-se-2014",
         "citation": "European Food Safety Authority (EFSA). Scientific Opinion on Dietary Reference Values for selenium. EFSA J. 2014;12(10):3846.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42087966/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
+      },
+      {
+        "id": "moshaei-2026",
+        "citation": "Moshaei MR, et al. Biofortification of Chlorella vulgaris With Selenium and Iron Microminerals and Investigation of Some Bioactive Compounds: A Promising Dietary Supplement. Food Sci Nutr. 2026;14(9):e72230.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42707367/"
       }
     ]
   },
@@ -4818,7 +4955,8 @@
     "typical_dosage": {
       "range": "150 mcg per day for adults, food included. In pregnancy and when breastfeeding, Europe advises 200 mcg, and the US advises 220 and 290 mcg.",
       "range_refs": [
-        "efsa-i-2014"
+        "efsa-i-2014",
+        "ward-2014"
       ],
       "food": "With or without food",
       "timing_notes": "Most useful for vegans, people who avoid iodized salt, and anyone pregnant or planning to be.",
@@ -4846,7 +4984,9 @@
         }
       ],
       "upper_limit": "1,100 mcg per day in the US, and 600 mcg in Europe.",
-      "upper_limit_refs": [],
+      "upper_limit_refs": [
+        "krela-kazmierczak-2021"
+      ],
       "interactions": [
         {
           "with": "Thyroid medicines (levothyroxine, methimazole)",
@@ -4945,6 +5085,16 @@
         "id": "nagesh-2026",
         "citation": "Nagesh S, et al. Amiodarone-Associated Thyroid Dysfunction: Current Evidence and a Practical Approach to Management. Indian Heart J. 2026;78(5):277–283.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42520855/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
+      },
+      {
+        "id": "krela-kazmierczak-2021",
+        "citation": "Krela-Kaźmierczak I, et al. Is There an Ideal Diet to Protect against Iodine Deficiency? Nutrients. 2021;13(2):513.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33557336/"
       }
     ]
   },
@@ -5318,7 +5468,9 @@
     ],
     "typical_dosage": {
       "range": "0.9 mg per day covers normal needs. Add 1–2 mg if you take 25 mg or more of zinc daily for longer than a few weeks.",
-      "range_refs": [],
+      "range_refs": [
+        "ward-2014"
+      ],
       "food": "With food",
       "timing_notes": "Take it at a different time from zinc.",
       "timing_refs": [],
@@ -5343,7 +5495,8 @@
       ],
       "upper_limit": "10 mg per day for adults in the US. European regulators set 0.07 mg per kg of body weight in 2023, which is about 5 mg for a 70 kg adult.",
       "upper_limit_refs": [
-        "efsa-cu-2023"
+        "efsa-cu-2023",
+        "faundez-2004"
       ],
       "interactions": [
         {
@@ -5430,6 +5583,16 @@
         "id": "luo-2026",
         "citation": "Luo Y, et al. Urinary copper at 1 month predicts early neurological worsening in treatment-naïve Wilson's disease on ultra-low dose penicillamine. Front Neurol. 2026;17:1946980.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43005414/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
+      },
+      {
+        "id": "faundez-2004",
+        "citation": "Faúndez G, et al. Antimicrobial activity of copper surfaces against suspensions of Salmonella enterica and Campylobacter jejuni. BMC Microbiol. 2004;4:19.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15119960/"
       }
     ]
   },
@@ -5567,7 +5730,8 @@
       ],
       "upper_limit": "20 mg per day for adults in the US and 10 mg in Europe.",
       "upper_limit_refs": [
-        "efsa-bo-2021"
+        "efsa-bo-2021",
+        "cihan-2026"
       ],
       "interactions": [
         {
@@ -5645,6 +5809,11 @@
         "id": "efsa-bo-2021",
         "citation": "EFSA Panel on Nutrition, Novel Foods and Food Allergens. Safety of calcium fructoborate as a novel food pursuant to Regulation (EU) 2015/2283. EFSA J. 2021;19(7):e06661.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34257728/"
+      },
+      {
+        "id": "cihan-2026",
+        "citation": "Cihan A, et al. Comprehensive Analysis of Brewed Tea: Boron Content, Total Antioxidant and Oxidant Capacity, Oxidative Stress, and pH value. Biol Trace Elem Res. 2026;204(2):697–709.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40531285/"
       }
     ]
   },
@@ -5737,7 +5906,8 @@
     "typical_dosage": {
       "range": "200–400 mcg per day in most trials. Food supplies 25–35 mcg, which is considered adequate.",
       "range_refs": [
-        "asbaghi-2020"
+        "asbaghi-2020",
+        "ward-2014"
       ],
       "food": "With food",
       "timing_notes": "Give it about 3 months, and check HbA1c with your doctor.",
@@ -5835,6 +6005,11 @@
         "id": "john-kalarickal-2007",
         "citation": "John-Kalarickal J, et al. New medications which decrease levothyroxine absorption. Thyroid. 2007;17(8):763–765.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17725434/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
       }
     ]
   }

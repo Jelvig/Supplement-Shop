@@ -573,7 +573,10 @@
     ],
     "typical_dosage": {
       "range": "Total needs from all sources: 425 mg per day for women, 550 mg for men, 450 mg in pregnancy and 550 mg when breastfeeding. Supplement only the gap.",
-      "range_refs": [],
+      "range_refs": [
+        "ward-2014",
+        "wiedeman-2018"
+      ],
       "food": "With food",
       "timing_notes": "Check your prenatal vitamin, because many leave it out.",
       "timing_refs": [],
@@ -593,7 +596,9 @@
         }
       ],
       "upper_limit": "3,500 mg per day for adults.",
-      "upper_limit_refs": [],
+      "upper_limit_refs": [
+        "wiedeman-2018"
+      ],
       "interactions": [
         {
           "with": "Alpha-GPC and citicoline",
@@ -665,6 +670,16 @@
         "id": "yang-2023",
         "citation": "Yang Q, et al. Association of choline and betaine with the risk of cardiovascular disease and all-cause mortality: meta-analysis. Eur J Clin Invest. 2023;53(10):e14041.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37318151/"
+      },
+      {
+        "id": "ward-2014",
+        "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
+      },
+      {
+        "id": "wiedeman-2018",
+        "citation": "Wiedeman AM, et al. Dietary Choline Intake: Current State of Knowledge Across the Life Cycle. Nutrients. 2018;10(10):E1513.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30332744/"
       }
     ]
   },

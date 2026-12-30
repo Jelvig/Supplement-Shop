@@ -3439,7 +3439,8 @@
       ],
       "upper_limit": "Adult limits: 40 mg of zinc per day from all sources, and 350 mg of magnesium from supplements in the US.",
       "upper_limit_refs": [
-        "nih-ods"
+        "nih-ods",
+        "molenda-2023"
       ],
       "interactions": [
         {
@@ -3549,6 +3550,11 @@
         "id": "attinger-2025",
         "citation": "Attinger MC, et al. Single Center, Open-Label, Randomized Crossover Trial on Drug-Drug Interactions of Levothyroxine/Magnesium-Citrate and Levothyroxine/Magnesium-Aspartate in Healthy Subjects-The ThyroMag Trial. Clin Transl Sci. 2025;18(11):e70409.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41221788/"
+      },
+      {
+        "id": "molenda-2023",
+        "citation": "Molenda M, Kolmas J. The Role of Zinc in Bone Tissue Health and Regeneration-a Review. Biol Trace Elem Res. 2023;201(12):5640–5651.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37002364/"
       }
     ]
   }

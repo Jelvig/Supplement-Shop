@@ -192,7 +192,8 @@ export function DetailPanel({ item, actions, onClose }: { item: Supplement; acti
         <Section title="Safety and interactions">
           <p className="mb-2 max-w-[68ch] text-soft">
             Numbers link to the study or official opinion behind a line. “No study cited” means we have not linked evidence for that
-            line yet. Still take those warnings seriously.
+            line yet. Still take those warnings seriously. Official US daily amounts and limits are
+            often cited through papers that restate them.
           </p>
           <Rows
             rows={[
