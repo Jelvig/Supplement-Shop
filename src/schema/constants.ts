@@ -135,7 +135,7 @@ export const CATEGORIES: Category[] = [
     id: 'vitamins',
     name: 'Vitamins & Minerals',
     short: 'Vitamins & minerals',
-    blurb: 'Every essential micronutrient, with its forms ranked from best absorbed to worst.',
+    blurb: 'Vitamins and minerals, with their forms ranked from best to worst on absorption, evidence and safety.',
     color: '#f7b500',
     on: '#141414',
   },

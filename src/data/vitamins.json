@@ -1,270 +1,5 @@
 [
   {
-    "id": "magnesium",
-    "name": "Magnesium",
-    "aliases": [
-      "Mg",
-      "Magnesium glycinate",
-      "Magnesium citrate",
-      "Magnesium L-threonate"
-    ],
-    "categories": [
-      "vitamins",
-      "mood",
-      "health"
-    ],
-    "primary_tags": [
-      "Vasodilator",
-      "Electrolyte",
-      "Enzyme Cofactor",
-      "Sleep",
-      "Heart Health"
-    ],
-    "evidence_tier": "Tier B (Moderate/Mixed)",
-    "research_status": "sample",
-    "proven_uses": [
-      {
-        "use": "Small reduction in blood pressure",
-        "finding": "Across 34 double-blind trials (2,028 people), a median 368 mg per day for 3 months lowered blood pressure by 2.0 mmHg systolic and 1.8 mmHg diastolic.",
-        "strength": "Moderate",
-        "refs": [
-          "zhang-2016"
-        ]
-      },
-      {
-        "use": "Migraine prevention",
-        "finding": "A 2012 US neurology guideline (since retired) rated magnesium probably effective, Level B. The NIH describes the supporting studies as small and the benefit as modest.",
-        "strength": "Moderate",
-        "refs": [
-          "holland-2012",
-          "nih-ods"
-        ]
-      },
-      {
-        "use": "Falling asleep faster",
-        "finding": "Three small trials in older adults showed sleep starting about 17 minutes sooner, with low to very low certainty. A 2025 trial of bisglycinate in 155 adults found only a small improvement in insomnia scores, and an L-threonate trial in 80 adults reported modest gains.",
-        "strength": "Limited",
-        "refs": [
-          "mah-2021",
-          "hausenblas-2024",
-          "schuster-2025"
-        ]
-      }
-    ],
-    "anecdotal_uses": [
-      {
-        "use": "Stopping muscle cramps",
-        "reality": "A Cochrane review found magnesium unlikely to give meaningful cramp relief in older adults. It found no randomized trials of exercise cramps.",
-        "refs": [
-          "garrison-2020"
-        ]
-      },
-      {
-        "use": "Calming anxiety and everyday stress",
-        "reality": "Widely reported, but the trials are small and mixed. Benefit is most plausible in people whose intake is low.",
-        "refs": []
-      }
-    ],
-    "mechanism_of_action": {
-      "plain_english": "Magnesium acts as a natural brake. It helps blood vessels and muscles relax after they tighten, and it quiets overexcited nerve signals. Your cells also need it to use ATP, their main fuel.",
-      "physiology": "Magnesium competes with calcium at voltage-gated channels in vascular smooth muscle, which lowers vascular tone. It blocks the NMDA glutamate receptor in a voltage-dependent way. ATP is biologically active mainly as Mg-ATP, and magnesium is a cofactor for hundreds of enzymes.",
-      "vascular_effect": {
-        "type": "vasodilator",
-        "note": "Mild vasodilator. It mainly works by limiting calcium entry into vessel walls, not as a direct nitric oxide booster like citrulline or nitrate."
-      },
-      "pathways": [
-        {
-          "pathway": "Ion channels & electrolytes",
-          "effect": "Limits calcium entry and supports normal potassium balance."
-        },
-        {
-          "pathway": "Nitric oxide & blood flow",
-          "effect": "Relaxes vascular smooth muscle, mostly independently of nitric oxide."
-        },
-        {
-          "pathway": "Neurotransmitter modulation",
-          "effect": "Blocks NMDA receptors at rest, dampening excitatory signaling."
-        },
-        {
-          "pathway": "Enzyme cofactor",
-          "effect": "Required for reactions that use ATP."
-        }
-      ]
-    },
-    "best_forms": [
-      {
-        "rank": 1,
-        "form": "Magnesium citrate",
-        "rating": "Top-Tier",
-        "bioavailability": "High; best absorbed in a 60-day comparison with chelate and oxide",
-        "why": "The best-documented absorption of the common forms, at a low price. It loosens stools at higher doses.",
-        "refs": [
-          "walker-2003"
-        ]
-      },
-      {
-        "rank": 2,
-        "form": "Magnesium glycinate (bisglycinate)",
-        "rating": "Top-Tier",
-        "bioavailability": "Good; amino-acid chelate absorbed better than oxide",
-        "why": "Usually the gentlest on the gut, so it suits daily evening use. It has fewer absorption studies than citrate.",
-        "refs": [
-          "walker-2003"
-        ]
-      },
-      {
-        "rank": 3,
-        "form": "Magnesium chloride, lactate or aspartate",
-        "rating": "Good",
-        "bioavailability": "High; significantly better than oxide",
-        "why": "Well absorbed but less common on shelves. Chloride shows that a form need not be organic to absorb well.",
-        "refs": [
-          "firoz-2001",
-          "nih-ods"
-        ]
-      },
-      {
-        "rank": 4,
-        "form": "Magnesium malate",
-        "rating": "Good",
-        "bioavailability": "Probably good; little direct human data",
-        "why": "A soluble organic salt that is generally well tolerated. Claims about energy and muscle pain are not well supported.",
-        "refs": []
-      },
-      {
-        "rank": 5,
-        "form": "Magnesium L-threonate",
-        "rating": "Situational",
-        "bioavailability": "Absorbed, but supplies little elemental magnesium per gram",
-        "why": "Marketed for the brain, with small trials on sleep and cognition that are often industry-linked. It is expensive and a poor way to correct low intake.",
-        "refs": [
-          "hausenblas-2024"
-        ]
-      },
-      {
-        "rank": 6,
-        "form": "Magnesium oxide",
-        "rating": "Avoid / Low-Bioavailability",
-        "bioavailability": "Poor; about 4% absorbed in one study",
-        "why": "Its high elemental number on the label is misleading because so little is absorbed. It works as an antacid or laxative, and some sleep trials did use it at high doses.",
-        "refs": [
-          "firoz-2001",
-          "walker-2003",
-          "mah-2021"
-        ]
-      }
-    ],
-    "typical_dosage": {
-      "range": "200–350 mg of elemental magnesium daily. RDA from all sources: 400–420 mg for men, 310–320 mg for women.",
-      "food": "With food",
-      "timing_notes": "Taking it with food reduces stomach upset. Evening is popular for sleep, but total daily intake matters more than timing. Split doses above 200 mg.",
-      "schedule": [
-        {
-          "slot": "Evening",
-          "dose": "200 mg elemental",
-          "note": "With dinner or a snack, 1–2 hours before bed."
-        }
-      ]
-    },
-    "safety_and_interactions": {
-      "side_effects": [
-        "Diarrhea, nausea and cramping, especially with oxide and citrate",
-        "Dangerously high blood magnesium, mainly in people with poor kidney function or at very high doses"
-      ],
-      "upper_limit": "350 mg per day from supplements and medicines (US adult limit, set to avoid diarrhea). Magnesium in food does not count.",
-      "interactions": [
-        {
-          "with": "Tetracycline and quinolone antibiotics",
-          "level": "avoid",
-          "effect": "Magnesium binds the antibiotic and blocks its absorption. Do not take them together; ask your pharmacist how far apart to space them.",
-          "matches_ids": [],
-          "matches_tags": []
-        },
-        {
-          "with": "Bisphosphonates (osteoporosis medicines)",
-          "level": "caution",
-          "effect": "Reduces absorption of the medicine. Separate them by at least 2 hours.",
-          "matches_ids": [],
-          "matches_tags": []
-        },
-        {
-          "with": "Blood pressure medicines",
-          "level": "caution",
-          "effect": "May add slightly to the blood-pressure-lowering effect.",
-          "matches_ids": [],
-          "matches_tags": []
-        },
-        {
-          "with": "High-dose zinc",
-          "level": "note",
-          "effect": "Very high zinc doses can reduce magnesium absorption. Take them at different times.",
-          "matches_ids": [
-            "zinc"
-          ],
-          "matches_tags": []
-        }
-      ],
-      "who_should_avoid": [
-        "People with kidney disease, unless a clinician agrees",
-        "People with heart block or myasthenia gravis, unless a clinician agrees"
-      ],
-      "cycling": "No need to cycle."
-    },
-    "quality_checklist": [
-      "Label states elemental magnesium, not just the weight of the compound",
-      "The exact form is named; \"magnesium blend\" often means mostly oxide",
-      "Glycinate is described as fully reacted or not buffered, since buffered versions contain oxide",
-      "Third-party tested (USP Verified or NSF), with heavy metal results available"
-    ],
-    "references": [
-      {
-        "id": "zhang-2016",
-        "citation": "Zhang X, et al. Effects of magnesium supplementation on blood pressure: a meta-analysis of randomized double-blind placebo-controlled trials. Hypertension. 2016;68(2):324–333.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/27402922/"
-      },
-      {
-        "id": "holland-2012",
-        "citation": "Holland S, et al. NSAIDs and other complementary treatments for episodic migraine prevention in adults (AAN/AHS guideline). Neurology. 2012;78(17):1346–1353.",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3335449"
-      },
-      {
-        "id": "mah-2021",
-        "citation": "Mah J, Pitre T. Oral magnesium supplementation for insomnia in older adults: a systematic review and meta-analysis. BMC Complement Med Ther. 2021;21(1):125.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/33865376/"
-      },
-      {
-        "id": "hausenblas-2024",
-        "citation": "Hausenblas HA, et al. Magnesium-L-threonate improves sleep quality and daytime functioning in adults with self-reported sleep problems: a randomized controlled trial. Sleep Med X. 2024;8:100121.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/39252819/"
-      },
-      {
-        "id": "schuster-2025",
-        "citation": "Schuster J, et al. Magnesium bisglycinate supplementation in healthy adults reporting poor sleep: a randomized, placebo-controlled trial. Nat Sci Sleep. 2025;17:2027–2040.",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12412596"
-      },
-      {
-        "id": "garrison-2020",
-        "citation": "Garrison SR, et al. Magnesium for skeletal muscle cramps. Cochrane Database Syst Rev. 2020;CD009402.",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8094171"
-      },
-      {
-        "id": "walker-2003",
-        "citation": "Walker AF, et al. Mg citrate found more bioavailable than other Mg preparations in a randomised, double-blind study. Magnes Res. 2003;16(3):183–191.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/14596323/"
-      },
-      {
-        "id": "firoz-2001",
-        "citation": "Firoz M, Graber M. Bioavailability of US commercial magnesium preparations. Magnes Res. 2001;14(4):257–262.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/11794633/"
-      },
-      {
-        "id": "nih-ods",
-        "citation": "NIH Office of Dietary Supplements. Magnesium: fact sheet for health professionals.",
-        "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/"
-      }
-    ]
-  },
-  {
     "id": "vitamin-a",
     "name": "Vitamin A",
     "aliases": [
@@ -2924,6 +2659,2136 @@
         "id": "gomollon-2017",
         "citation": "Gomollón F, et al. Oral cyanocobalamin is effective in the treatment of vitamin B12 deficiency in Crohn's disease. Nutrients. 2017;9(3):E308.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28335526/"
+      }
+    ]
+  },
+  {
+    "id": "magnesium",
+    "name": "Magnesium",
+    "aliases": [
+      "Mg",
+      "Magnesium glycinate",
+      "Magnesium bisglycinate",
+      "Magnesium citrate",
+      "Magnesium malate",
+      "Magnesium L-threonate",
+      "Magnesium oxide"
+    ],
+    "categories": [
+      "vitamins",
+      "mood",
+      "health"
+    ],
+    "primary_tags": [
+      "Vasodilator",
+      "Electrolyte",
+      "Enzyme Cofactor",
+      "Sleep",
+      "Heart Health"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Small reduction in blood pressure",
+        "finding": "A 2025 meta-analysis of 38 trials (2,709 people) found a drop of 2.8 mmHg systolic and 2.1 mmHg diastolic. It was larger in people on blood pressure medicine or low in magnesium, and not significant in people with normal pressure.",
+        "strength": "Moderate",
+        "refs": [
+          "argeros-2025"
+        ]
+      },
+      {
+        "use": "Migraine prevention",
+        "finding": "A meta-analysis found that oral magnesium reduced how often and how badly migraines struck, though some trials were weak. A 2012 US neurology guideline (since retired) rated it probably effective.",
+        "strength": "Moderate",
+        "refs": [
+          "chiu-2016",
+          "holland-2012"
+        ]
+      },
+      {
+        "use": "Slightly better sleep in some adults",
+        "finding": "A 2026 review of 12 trials found inconsistent results with low to very low certainty, and does not support magnesium as a routine insomnia treatment. A trial of bisglycinate in 155 adults found a small improvement.",
+        "strength": "Limited",
+        "refs": [
+          "lopresti-2026",
+          "schuster-2025"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Stopping muscle cramps",
+        "reality": "A Cochrane review found magnesium unlikely to give meaningful cramp relief in older adults. It found no randomized trials of exercise cramps.",
+        "refs": [
+          "garrison-2020"
+        ]
+      },
+      {
+        "use": "Threonate as a proven brain booster",
+        "reality": "A 6-week trial in 100 adults found better scores on some thinking tests, but no change in sleep measured by a wearable. An 80-person trial reported sleep gains. Both tested one brand, so independent studies are needed.",
+        "refs": [
+          "lopresti-smith-2025",
+          "hausenblas-2024"
+        ]
+      },
+      {
+        "use": "Calming anxiety and everyday stress",
+        "reality": "Widely reported, but the trials are small and mixed. Benefit is most plausible in people whose intake is low.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Magnesium acts as a natural brake. It helps blood vessels and muscles relax after they tighten, and it quiets overexcited nerve signals. Your cells also need it to use ATP, their main fuel.",
+      "physiology": "Magnesium competes with calcium at voltage-gated channels in vascular smooth muscle, which lowers vascular tone. It blocks the NMDA glutamate receptor in a voltage-dependent way. ATP is biologically active mainly as Mg-ATP, and magnesium is a cofactor for hundreds of enzymes.",
+      "vascular_effect": {
+        "type": "vasodilator",
+        "note": "Mild vasodilator. It mainly works by limiting calcium entry into vessel walls, not as a direct nitric oxide booster like citrulline or nitrate."
+      },
+      "pathways": [
+        {
+          "pathway": "Ion channels & electrolytes",
+          "effect": "Limits calcium entry and supports normal potassium balance."
+        },
+        {
+          "pathway": "Nitric oxide & blood flow",
+          "effect": "Relaxes vascular smooth muscle, mostly independently of nitric oxide."
+        },
+        {
+          "pathway": "Neurotransmitter modulation",
+          "effect": "Blocks NMDA receptors at rest, dampening excitatory signaling."
+        },
+        {
+          "pathway": "Enzyme cofactor",
+          "effect": "Required for reactions that use ATP."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Magnesium citrate",
+        "rating": "Top-Tier",
+        "bioavailability": "High; best absorbed in a 60-day comparison with chelate and oxide",
+        "why": "The best-documented absorption of the common forms, at a low price. It loosens stools at higher doses.",
+        "refs": [
+          "walker-2003",
+          "merschmann-2025"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Magnesium glycinate (bisglycinate)",
+        "rating": "Top-Tier",
+        "bioavailability": "Good; amino-acid chelate absorbed better than oxide",
+        "why": "Usually the gentlest on the gut, so it suits daily evening use. It has fewer absorption studies than citrate.",
+        "refs": [
+          "walker-2003"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Magnesium chloride, lactate or aspartate",
+        "rating": "Good",
+        "bioavailability": "High; significantly better than oxide",
+        "why": "Well absorbed but less common on shelves. Chloride shows that a form need not be organic to absorb well.",
+        "refs": [
+          "firoz-2001",
+          "merschmann-2025"
+        ]
+      },
+      {
+        "rank": 4,
+        "form": "Magnesium malate",
+        "rating": "Good",
+        "bioavailability": "Probably good; little direct human data",
+        "why": "A soluble organic salt that is generally well tolerated. Claims about energy and muscle pain are not well supported.",
+        "refs": []
+      },
+      {
+        "rank": 5,
+        "form": "Magnesium L-threonate",
+        "rating": "Situational",
+        "bioavailability": "Absorbed, but supplies little elemental magnesium per gram",
+        "why": "Marketed for the brain, with small, brand-specific trials on sleep and thinking. It is expensive and a poor way to correct low intake.",
+        "refs": [
+          "lopresti-smith-2025",
+          "hausenblas-2024"
+        ]
+      },
+      {
+        "rank": 6,
+        "form": "Magnesium oxide",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Poor; about 4% absorbed in one study",
+        "why": "Its high elemental number on the label is misleading because so little is absorbed. It works as an antacid or laxative, and some sleep trials did use it at high doses.",
+        "refs": [
+          "firoz-2001",
+          "walker-2003",
+          "merschmann-2025"
+        ]
+      }
+    ],
+    "typical_dosage": {
+      "range": "200–350 mg of elemental magnesium daily. RDA from all sources: 400–420 mg for men, 310–320 mg for women.",
+      "food": "With food",
+      "timing_notes": "Taking it with food reduces stomach upset. Evening is popular for sleep, but total daily intake matters more than timing. Split doses above 200 mg.",
+      "schedule": [
+        {
+          "slot": "Evening",
+          "dose": "200 mg elemental",
+          "note": "With dinner or a snack, 1–2 hours before bed."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Diarrhea, nausea and cramping, especially with oxide and citrate",
+        "Dangerously high blood magnesium, mainly in people with poor kidney function or at very high doses"
+      ],
+      "upper_limit": "350 mg per day from supplements and medicines (US adult limit, set to avoid diarrhea). Magnesium in food does not count.",
+      "interactions": [
+        {
+          "with": "Tetracycline and quinolone antibiotics",
+          "level": "avoid",
+          "effect": "Magnesium binds the antibiotic and blocks its absorption. Do not take them together; ask your pharmacist how far apart to space them.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Bisphosphonates (osteoporosis medicines)",
+          "level": "caution",
+          "effect": "Reduces absorption of the medicine. Separate them by at least 2 hours.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Blood pressure medicines",
+          "level": "caution",
+          "effect": "May add slightly to the blood-pressure-lowering effect.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Zinc",
+          "level": "note",
+          "effect": "Very high zinc doses can reduce magnesium absorption. Take them at different times.",
+          "matches_ids": [
+            "zinc"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with kidney disease, unless a clinician agrees",
+        "People with heart block or myasthenia gravis, unless a clinician agrees"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "Label states elemental magnesium, not just the weight of the compound",
+      "The exact form is named; \"magnesium blend\" often means mostly oxide",
+      "Glycinate is described as fully reacted or not buffered, since buffered versions contain oxide",
+      "Third-party tested (USP Verified or NSF), with heavy metal results available"
+    ],
+    "references": [
+      {
+        "id": "holland-2012",
+        "citation": "Holland S, et al. NSAIDs and other complementary treatments for episodic migraine prevention in adults (AAN/AHS guideline). Neurology. 2012;78(17):1346–1353.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3335449"
+      },
+      {
+        "id": "hausenblas-2024",
+        "citation": "Hausenblas HA, et al. Magnesium-L-threonate improves sleep quality and daytime functioning in adults with self-reported sleep problems: a randomized controlled trial. Sleep Med X. 2024;8:100121.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39252819/"
+      },
+      {
+        "id": "schuster-2025",
+        "citation": "Schuster J, et al. Magnesium bisglycinate supplementation in healthy adults reporting poor sleep: a randomized, placebo-controlled trial. Nat Sci Sleep. 2025;17:2027–2040.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12412596"
+      },
+      {
+        "id": "garrison-2020",
+        "citation": "Garrison SR, et al. Magnesium for skeletal muscle cramps. Cochrane Database Syst Rev. 2020;CD009402.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8094171"
+      },
+      {
+        "id": "walker-2003",
+        "citation": "Walker AF, et al. Mg citrate found more bioavailable than other Mg preparations in a randomised, double-blind study. Magnes Res. 2003;16(3):183–191.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14596323/"
+      },
+      {
+        "id": "firoz-2001",
+        "citation": "Firoz M, Graber M. Bioavailability of US commercial magnesium preparations. Magnes Res. 2001;14(4):257–262.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11794633/"
+      },
+      {
+        "id": "nih-ods",
+        "citation": "NIH Office of Dietary Supplements. Magnesium: fact sheet for health professionals.",
+        "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/"
+      },
+      {
+        "id": "argeros-2025",
+        "citation": "Argeros Z, et al. Magnesium supplementation and blood pressure: a systematic review and meta-analysis of randomized controlled trials. Hypertension. 2025;82(11):1844–1856.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41000008/"
+      },
+      {
+        "id": "chiu-2016",
+        "citation": "Chiu HY, et al. Effects of intravenous and oral magnesium on reducing migraine: a meta-analysis of randomized controlled trials. Pain Physician. 2016;19(1):E97–112.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26752497/"
+      },
+      {
+        "id": "lopresti-2026",
+        "citation": "Lopresti AL, et al. Magnesium supplementation for sleep in adults: a systematic review of randomized controlled trials. J Diet Suppl. 2026;23(5):553–581.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42661485/"
+      },
+      {
+        "id": "lopresti-smith-2025",
+        "citation": "Lopresti AL, Smith SJ. The effects of magnesium L-threonate (Magtein®) on cognitive performance and sleep quality in adults: a randomised, double-blind, placebo-controlled trial. Front Nutr. 2025;12:1729164.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41601871/"
+      },
+      {
+        "id": "merschmann-2025",
+        "citation": "Merschmann R, et al. Bioavailability of magnesium and potassium salts used as potential substitutes for sodium chloride in human nutrition - a review. Mol Nutr Food Res. 2025;69(22):e70227.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40931546/"
+      }
+    ]
+  },
+  {
+    "id": "zinc",
+    "name": "Zinc",
+    "aliases": [
+      "Zinc picolinate",
+      "Zinc gluconate",
+      "Zinc citrate",
+      "Zinc bisglycinate",
+      "Zinc acetate",
+      "Zinc oxide"
+    ],
+    "categories": [
+      "vitamins",
+      "health"
+    ],
+    "primary_tags": [
+      "Immune Support",
+      "Enzyme Cofactor"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Shorter colds when started early",
+        "finding": "A 2024 Cochrane review found that taking zinc during a cold may shorten it by about 2 days, with low certainty. Side effects such as nausea and bad taste were more common.",
+        "strength": "Limited",
+        "refs": [
+          "nault-2024"
+        ]
+      },
+      {
+        "use": "Slowing age-related macular degeneration, as part of the AREDS formula",
+        "finding": "A Cochrane review found that the AREDS mix, which includes zinc, probably slows progression to late disease. It contains a high zinc dose plus copper, so use it only on an eye doctor's advice.",
+        "strength": "Moderate",
+        "refs": [
+          "evans-2023"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Preventing colds",
+        "reality": "The same Cochrane review found little or no effect on catching colds.",
+        "refs": [
+          "nault-2024"
+        ]
+      },
+      {
+        "use": "Raising testosterone",
+        "reality": "Low zinc lowers testosterone, and correcting it helps. There is little reason to expect a boost if your zinc is already fine.",
+        "refs": [
+          "te-2023"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Zinc helps your immune system, skin and hormones work properly. Most people who eat meat or shellfish get enough. More is not better: long-term high doses can drain your copper and damage nerves.",
+      "physiology": "Zinc is a structural or catalytic part of hundreds of enzymes and of zinc-finger proteins that control genes. High intakes raise metallothionein in the gut lining, which traps copper and blocks its absorption.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Enzyme cofactor",
+          "effect": "Part of hundreds of enzymes."
+        },
+        {
+          "pathway": "Gene transcription",
+          "effect": "Holds zinc-finger proteins in shape."
+        },
+        {
+          "pathway": "Antioxidant defense",
+          "effect": "Part of the enzyme superoxide dismutase."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Zinc bisglycinate",
+        "rating": "Top-Tier",
+        "bioavailability": "43% higher than gluconate in a 12-person trial",
+        "why": "The best absorption data and gentle on the stomach, though the study is small.",
+        "refs": [
+          "gandia-2007"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Zinc picolinate",
+        "rating": "Top-Tier",
+        "bioavailability": "Raised zinc in hair, urine and red cells more than citrate or gluconate in one small 1987 trial",
+        "why": "A good choice, based on older and limited evidence.",
+        "refs": [
+          "barrie-1987"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Zinc citrate or gluconate",
+        "rating": "Good",
+        "bioavailability": "About 61% absorbed without food",
+        "why": "Well absorbed, cheap and widely available. Gluconate is common in lozenges.",
+        "refs": [
+          "wegmuller-2014"
+        ]
+      },
+      {
+        "rank": 4,
+        "form": "Zinc acetate or gluconate lozenges",
+        "rating": "Situational",
+        "bioavailability": "Acts in the mouth and throat",
+        "why": "For colds only, at the first symptoms. Not for daily use.",
+        "refs": [
+          "nault-2024"
+        ]
+      },
+      {
+        "rank": 5,
+        "form": "Zinc oxide",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "About 50% absorbed without food, and almost none in some people",
+        "why": "The cheapest form. Three of the volunteers in one trial absorbed little or nothing.",
+        "refs": [
+          "wegmuller-2014"
+        ]
+      }
+    ],
+    "typical_dosage": {
+      "range": "8 mg per day for women and 11 mg for men covers normal needs. Supplements of 10–15 mg are plenty.",
+      "food": "With food",
+      "timing_notes": "Food prevents nausea. Keep it apart from iron and calcium supplements.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "10–15 mg",
+          "note": "With your main meal."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Nausea, especially on an empty stomach",
+        "Metallic taste from lozenges",
+        "Copper deficiency, anemia and nerve damage from long-term high doses"
+      ],
+      "upper_limit": "40 mg per day from all sources for adults. Never use zinc nasal sprays or gels, which have been linked to permanent loss of smell.",
+      "interactions": [
+        {
+          "with": "Tetracycline and quinolone antibiotics",
+          "level": "avoid",
+          "effect": "Zinc binds the antibiotic and blocks its absorption. Do not take them together; ask your pharmacist how far apart to space them.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Copper",
+          "level": "caution",
+          "effect": "High-dose zinc blocks copper absorption. Long-term use can cause copper deficiency.",
+          "matches_ids": [
+            "copper"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Iron supplements",
+          "level": "note",
+          "effect": "Large doses compete for absorption. Take them at different times.",
+          "matches_ids": [
+            "iron"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Magnesium",
+          "level": "note",
+          "effect": "Very high zinc doses can reduce magnesium absorption. Take them at different times.",
+          "matches_ids": [
+            "magnesium"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Penicillamine",
+          "level": "caution",
+          "effect": "Zinc reduces absorption of this medicine.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with copper deficiency",
+        "Anyone with unexplained numbness or anemia who takes high-dose zinc should stop and see a doctor"
+      ],
+      "cycling": "Do not take more than 40 mg per day for more than a few weeks without medical advice."
+    },
+    "quality_checklist": [
+      "Lists elemental zinc, not just the compound weight",
+      "15 mg or less for daily use",
+      "1–2 mg of copper included if the dose is 25 mg or more",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "nault-2024",
+        "citation": "Nault D, et al. Zinc for prevention and treatment of the common cold. Cochrane Database Syst Rev. 2024;5:CD014914.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38719213/"
+      },
+      {
+        "id": "evans-2023",
+        "citation": "Evans JR, Lawrenson JG. Antioxidant vitamin and mineral supplements for slowing the progression of age-related macular degeneration. Cochrane Database Syst Rev. 2023;9:CD000254.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37702300/"
+      },
+      {
+        "id": "te-2023",
+        "citation": "Te L, et al. Correlation between serum zinc and testosterone: a systematic review. J Trace Elem Med Biol. 2023;76:127124.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36577241/"
+      },
+      {
+        "id": "gandia-2007",
+        "citation": "Gandia P, et al. A bioavailability study comparing two oral formulations containing zinc (Zn bis-glycinate vs. Zn gluconate) after a single administration to twelve healthy female volunteers. Int J Vitam Nutr Res. 2007;77(4):243–248.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18271278/"
+      },
+      {
+        "id": "barrie-1987",
+        "citation": "Barrie SA, et al. Comparative absorption of zinc picolinate, zinc citrate and zinc gluconate in humans. Agents Actions. 1987;21(1-2):223–228.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3630857/"
+      },
+      {
+        "id": "wegmuller-2014",
+        "citation": "Wegmüller R, et al. Zinc absorption by young adults from supplemental zinc citrate is comparable with that from zinc gluconate and higher than from zinc oxide. J Nutr. 2014;144(2):132–136.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24259556/"
+      },
+      {
+        "id": "goodrich-2026",
+        "citation": "Goodrich Z, Schneider J. Zinc-associated copper deficiency myelopathy: a case report. Clin Neuropharmacol. 2026;49(6):231–234.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42757636/"
+      }
+    ]
+  },
+  {
+    "id": "iron",
+    "name": "Iron",
+    "aliases": [
+      "Ferrous bisglycinate",
+      "Ferrous sulfate",
+      "Ferrous fumarate",
+      "Ferrous gluconate",
+      "Heme iron",
+      "Ferritin"
+    ],
+    "categories": [
+      "vitamins",
+      "endurance"
+    ],
+    "primary_tags": [
+      "Endurance",
+      "Enzyme Cofactor"
+    ],
+    "evidence_tier": "Tier A (Strong Human RCTs)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Correcting iron deficiency",
+        "finding": "Iron raises hemoglobin and ferritin in people who are low. This is standard medical care, but the cause of the deficiency needs to be found too.",
+        "strength": "Strong",
+        "refs": [
+          "houston-2018",
+          "stoffel-2020"
+        ]
+      },
+      {
+        "use": "Less fatigue in people who are low in iron but not anemic",
+        "finding": "A 2018 review of randomized trials found less self-reported fatigue. Measured physical capacity did not improve.",
+        "strength": "Moderate",
+        "refs": [
+          "houston-2018"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "A general energy booster",
+        "reality": "If your iron is normal, extra iron will not give you energy, and it can build up and cause harm. Test ferritin first.",
+        "refs": []
+      },
+      {
+        "use": "You must take it every day",
+        "reality": "Absorption per dose is higher on alternate days. A 6-month trial found similar ferritin, fewer stomach problems and less remaining iron deficiency with alternate-day dosing at the same total dose.",
+        "refs": [
+          "stoffel-2020",
+          "vonsiebenthal-2023"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Iron carries oxygen in your blood and muscles. Low iron is common in women with periods, during pregnancy, and in endurance athletes and vegans. Take it only if a blood test shows you need it, because your body has no good way to get rid of extra.",
+      "physiology": "Iron is the oxygen-binding center of hemoglobin and myoglobin and part of the mitochondrial energy chain. A dose raises the hormone hepcidin for about 24 hours, which blocks absorption of the next one.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Enzyme cofactor",
+          "effect": "Needed for hemoglobin and energy enzymes."
+        },
+        {
+          "pathway": "Mitochondrial function",
+          "effect": "Part of the energy chain in every cell."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Ferrous bisglycinate",
+        "rating": "Top-Tier",
+        "bioavailability": "High for its dose",
+        "why": "In pregnancy, it raised hemoglobin slightly more, with 64% fewer reported stomach side effects than other forms. A low dose does not match a full dose of sulfate, though.",
+        "refs": [
+          "fischer-2023",
+          "fischer-trial-2023"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Ferrous sulfate, every other day",
+        "rating": "Good",
+        "bioavailability": "High; the reference form",
+        "why": "Cheap, proven and the usual first choice of doctors. Stomach side effects are common.",
+        "refs": [
+          "stoffel-2020",
+          "tolkien-2015"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Ferrous fumarate or gluconate",
+        "rating": "Good",
+        "bioavailability": "Similar to sulfate per mg of elemental iron",
+        "why": "Fumarate packs more iron per pill. Gluconate has less, so it can feel gentler.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Heme iron polypeptide",
+        "rating": "Situational",
+        "bioavailability": "Good, and less affected by food",
+        "why": "Expensive, from animal sources, with fewer trials.",
+        "refs": []
+      },
+      {
+        "rank": 5,
+        "form": "Ferric forms and carbonyl or \"reduced\" iron",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Low; must be converted before absorption",
+        "why": "Common in cheap multivitamins and cereals.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "Only if tests show that you are low: often 40–65 mg of elemental iron every other day. Needs from food: 8 mg per day for men, 18 mg for women before menopause.",
+      "food": "Fasted",
+      "timing_notes": "Take it in the morning with water or vitamin C. Keep coffee, tea, dairy and calcium at least 1 hour away. If it upsets your stomach, take it with a little food.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "40–65 mg elemental",
+          "note": "Every other day, only if a blood test shows you are low."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Constipation, nausea and stomach pain",
+        "Dark stools, which are harmless"
+      ],
+      "upper_limit": "45 mg per day for adults unless a doctor prescribes more. Iron overdose can kill a child. Keep it locked away.",
+      "interactions": [
+        {
+          "with": "Tetracycline and quinolone antibiotics",
+          "level": "avoid",
+          "effect": "Iron binds the antibiotic and blocks its absorption. Do not take them together; ask your pharmacist how far apart to space them.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Levothyroxine",
+          "level": "caution",
+          "effect": "Iron blocks absorption. Keep them at least 4 hours apart.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Vitamin C",
+          "level": "note",
+          "effect": "Improves absorption of plant-based and supplemental iron. Helpful if you are low, harmful if you have iron overload.",
+          "matches_ids": [
+            "vitamin-c"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Calcium",
+          "level": "note",
+          "effect": "Calcium can reduce iron absorption. Take them at different times.",
+          "matches_ids": [
+            "calcium"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Zinc",
+          "level": "note",
+          "effect": "Large doses compete for absorption. Take them at different times.",
+          "matches_ids": [
+            "zinc"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Tea, coffee and polyphenol extracts",
+          "level": "note",
+          "effect": "They cut absorption. Leaving 1 hour between tea and an iron-rich meal roughly halved the effect in one trial.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Acid reducers",
+          "level": "note",
+          "effect": "Lower stomach acid reduces iron absorption.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "Men and postmenopausal women, unless a test shows a deficiency, because it may signal hidden bleeding",
+        "People with hemochromatosis or repeated blood transfusions"
+      ],
+      "cycling": "Retest after about 3 months. Stop when your stores are normal, unless told otherwise."
+    },
+    "quality_checklist": [
+      "Lists elemental iron per serving",
+      "Bisglycinate if other forms upset your stomach",
+      "Child-resistant packaging",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "houston-2018",
+        "citation": "Houston BL, et al. Efficacy of iron supplementation on fatigue and physical capacity in non-anaemic iron-deficient adults: a systematic review of randomised controlled trials. BMJ Open. 2018;8(4):e019240.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29626044/"
+      },
+      {
+        "id": "stoffel-2020",
+        "citation": "Stoffel NU, et al. Iron absorption from supplements is greater with alternate day than with consecutive day dosing in iron-deficient anemic women. Haematologica. 2020;105(5):1232–1239.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31413088/"
+      },
+      {
+        "id": "vonsiebenthal-2023",
+        "citation": "von Siebenthal HK, et al. Alternate day versus consecutive day oral iron supplementation in iron-depleted women: a randomized double-blind placebo-controlled study. EClinicalMedicine. 2023;65:102286.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38021373/"
+      },
+      {
+        "id": "fischer-2023",
+        "citation": "Fischer JAJ, et al. The effects of oral ferrous bisglycinate supplementation on hemoglobin and ferritin concentrations in adults and children: a systematic review and meta-analysis of randomized controlled trials. Nutr Rev. 2023;81(8):904–920.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36728680/"
+      },
+      {
+        "id": "fischer-trial-2023",
+        "citation": "Fischer JAJ, et al. Is a lower dose of more bioavailable iron (18-mg ferrous bisglycinate) noninferior to 60-mg ferrous sulfate in increasing ferritin concentrations while reducing gut inflammation and enteropathogen detection in Cambodian women? A randomized controlled noninferiority trial. J Nutr. 2023;153(8):2453–2462.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37271416/"
+      },
+      {
+        "id": "tolkien-2015",
+        "citation": "Tolkien Z, et al. Ferrous sulfate supplementation causes significant gastrointestinal side-effects in adults: a systematic review and meta-analysis. PLoS One. 2015;10(2):e0117383.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25700159/"
+      },
+      {
+        "id": "ahmadfuzi-2017",
+        "citation": "Ahmad Fuzi SF, et al. A 1-h time interval between a meal containing iron and consumption of tea attenuates the inhibitory effects on iron absorption: a controlled trial in a cohort of healthy UK women using a stable iron isotope. Am J Clin Nutr. 2017;106(6):1413–1421.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29046302/"
+      }
+    ]
+  },
+  {
+    "id": "calcium",
+    "name": "Calcium",
+    "aliases": [
+      "Calcium citrate",
+      "Calcium carbonate",
+      "Calcium citrate malate",
+      "Hydroxyapatite",
+      "Coral calcium"
+    ],
+    "categories": [
+      "vitamins",
+      "health"
+    ],
+    "primary_tags": [
+      "Bone Health",
+      "Electrolyte"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Small gains in bone density",
+        "finding": "A 2025 meta-analysis in postmenopausal women with osteoporosis found that calcium with vitamin D may improve pelvic bone density. It did not reduce fractures.",
+        "strength": "Moderate",
+        "refs": [
+          "cong-2025"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Preventing fractures in healthy older adults",
+        "reality": "A 2017 meta-analysis in JAMA found that calcium, vitamin D or both did not lower fracture risk in older adults living at home.",
+        "refs": [
+          "zhao-2017"
+        ]
+      },
+      {
+        "use": "Preventing pre-eclampsia",
+        "reality": "Long recommended where diets are low in calcium, but a 2025 Cochrane update found that large trials show little to no difference.",
+        "refs": [
+          "cluver-2025"
+        ]
+      },
+      {
+        "use": "More calcium means stronger bones",
+        "reality": "Once you reach about 1,000–1,200 mg per day from all sources, more does not help. Strength training and protein matter too.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Calcium builds bones and lets muscles and nerves work. Food is the best source. Supplements only make sense for filling the gap between what you eat and what you need.",
+      "physiology": "About 99% of body calcium is stored in bone. Parathyroid hormone and vitamin D hold blood calcium steady by adjusting gut absorption, kidney losses and bone breakdown. The gut absorbs a smaller share as doses rise above about 500 mg.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "Calcium triggers vessel contraction inside cells, but supplements at normal doses have no meaningful effect on vessel width."
+      },
+      "pathways": [
+        {
+          "pathway": "Ion channels & electrolytes",
+          "effect": "Triggers muscle contraction and nerve signals."
+        },
+        {
+          "pathway": "Structural protein synthesis",
+          "effect": "Forms the mineral part of bone."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Calcium citrate",
+        "rating": "Top-Tier",
+        "bioavailability": "Better than carbonate in people after weight-loss surgery; does not need stomach acid",
+        "why": "Take it with or without food. Best for older adults and anyone on acid reducers.",
+        "refs": [
+          "hany-2025",
+          "rahmani-2026"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Calcium carbonate, with a meal",
+        "rating": "Good",
+        "bioavailability": "Good with food; poor without stomach acid",
+        "why": "Cheap, with the most calcium per pill (40%). More gas and constipation.",
+        "refs": [
+          "hany-2025"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Calcium citrate malate",
+        "rating": "Good",
+        "bioavailability": "High",
+        "why": "Well absorbed, but less common and pricier.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Hydroxyapatite (bone-derived)",
+        "rating": "Situational",
+        "bioavailability": "Moderate",
+        "why": "Sold as \"whole bone\" calcium. Not clearly better, so check for lead testing.",
+        "refs": []
+      },
+      {
+        "rank": 5,
+        "form": "Coral, oyster shell or dolomite calcium",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Same as ordinary carbonate",
+        "why": "Mostly carbonate at a higher price, with a risk of lead contamination.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "1,000 mg per day from all sources (1,200 mg for women over 50 and everyone over 70). Supplement only the gap, usually 300–600 mg.",
+      "food": "With food",
+      "timing_notes": "No more than 500 mg at a time.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "300–500 mg",
+          "note": "Only to fill the gap in your diet."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Constipation, gas and bloating",
+        "Kidney stones at high supplement doses"
+      ],
+      "upper_limit": "2,500 mg per day from all sources for adults up to 50, and 2,000 mg after that. Heart safety is debated: one meta-analysis found about 15% more heart disease in postmenopausal women, while another found no link.",
+      "interactions": [
+        {
+          "with": "Tetracycline and quinolone antibiotics",
+          "level": "avoid",
+          "effect": "Calcium binds the antibiotic and blocks its absorption. Do not take them together; ask your pharmacist how far apart to space them.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Levothyroxine",
+          "level": "caution",
+          "effect": "Calcium blocks absorption. Keep them at least 4 hours apart.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Bisphosphonates (osteoporosis medicines)",
+          "level": "avoid",
+          "effect": "Calcium blocks their absorption. Take the medicine first, at least 30–60 minutes before.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Thiazide diuretics",
+          "level": "caution",
+          "effect": "Both raise calcium. Levels can climb too high.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Iron",
+          "level": "note",
+          "effect": "Calcium can reduce iron absorption. Take them at different times.",
+          "matches_ids": [
+            "iron"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Vitamin D3",
+          "level": "caution",
+          "effect": "Vitamin D raises calcium absorption. Count your total calcium.",
+          "matches_ids": [
+            "vitamin-d3"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Zinc and magnesium",
+          "level": "note",
+          "effect": "Large calcium doses can reduce absorption of other minerals. Space them out.",
+          "matches_ids": [
+            "zinc",
+            "magnesium"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with high blood calcium or an overactive parathyroid gland",
+        "People with kidney stones or kidney disease, unless a clinician agrees"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "Lists elemental calcium per serving",
+      "500 mg or less per dose",
+      "Avoid coral, oyster shell and dolomite sources",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "cong-2025",
+        "citation": "Cong B, Zhang H. The effects of combined calcium and vitamin D supplementation on bone mineral density and fracture risk in postmenopausal women with osteoporosis: a systematic review and meta-analysis of randomized controlled trials. BMC Musculoskelet Disord. 2025;26(1):928.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41063100/"
+      },
+      {
+        "id": "zhao-2017",
+        "citation": "Zhao JG, et al. Association between calcium or vitamin D supplementation and fracture incidence in community-dwelling older adults: a systematic review and meta-analysis. JAMA. 2017;318(24):2466–2482.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29279934/"
+      },
+      {
+        "id": "cluver-2025",
+        "citation": "Cluver CA, et al. Calcium supplementation during pregnancy for preventing hypertensive disorders and related problems. Cochrane Database Syst Rev. 2025;12:CD001059.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41330480/"
+      },
+      {
+        "id": "hany-2025",
+        "citation": "Hany M, et al. Comparison of calcium citrate and calcium carbonate absorption in patients with a Roux-en-Y gastric bypass, sleeve gastrectomy, and one-anastomosis gastric bypass: a double-blind, randomized cross-over trial. Surg Obes Relat Dis. 2025;21(4):471–481.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39603923/"
+      },
+      {
+        "id": "rahmani-2026",
+        "citation": "Rahmani J, et al. Effect of calcium citrate versus calcium carbonate on parathyroid hormone levels in patients undergoing bariatric surgery: a systematic review and meta-analysis of randomized controlled trials. Obes Surg. 2026;36(4):1495–1502.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41806228/"
+      },
+      {
+        "id": "myung-2021",
+        "citation": "Myung SK, et al. Calcium supplements and risk of cardiovascular disease: a meta-analysis of clinical trials. Nutrients. 2021;13(2):368.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33530332/"
+      },
+      {
+        "id": "sim-2023",
+        "citation": "Sim MG, et al. Association between calcium supplementation and the risk of cardiovascular disease and stroke: a systematic review and meta-analysis. Heart Lung Circ. 2023;32(10):1230–1239.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37743221/"
+      }
+    ]
+  },
+  {
+    "id": "selenium",
+    "name": "Selenium",
+    "aliases": [
+      "Selenomethionine",
+      "L-selenomethionine",
+      "Selenium yeast",
+      "Sodium selenite",
+      "Methylselenocysteine"
+    ],
+    "categories": [
+      "vitamins",
+      "health"
+    ],
+    "primary_tags": [
+      "Antioxidant",
+      "Enzyme Cofactor",
+      "Immune Support"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Lowering thyroid antibodies in Hashimoto's thyroiditis",
+        "finding": "A 2024 meta-analysis found that selenium lowered thyroid antibodies, and lowered TSH in people not taking thyroid hormone. Whether people feel better or avoid medicine is not established.",
+        "strength": "Moderate",
+        "refs": [
+          "huwiler-2024"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Preventing cancer",
+        "reality": "A Cochrane review found no evidence that more selenium prevents cancer in people.",
+        "refs": [
+          "vinceti-2018"
+        ]
+      },
+      {
+        "use": "A Brazil nut a day is always safe",
+        "reality": "Usually fine, but selenium in Brazil nuts varies enormously. European regulators name regular Brazil nut eaters as a group that can exceed the limit.",
+        "refs": [
+          "efsa-se-2023"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Selenium helps your thyroid and your body's antioxidant system. You need very little, and the gap between enough and too much is small. Most people in North America already get plenty.",
+      "physiology": "Selenium is built into about 25 proteins as selenocysteine. They include glutathione peroxidases, which neutralize peroxides, and deiodinases, which activate thyroid hormone.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Antioxidant defense",
+          "effect": "Powers glutathione peroxidase."
+        },
+        {
+          "pathway": "Hormonal signaling",
+          "effect": "Helps activate thyroid hormone."
+        },
+        {
+          "pathway": "Enzyme cofactor",
+          "effect": "Built into about 25 proteins."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "L-selenomethionine",
+        "rating": "Top-Tier",
+        "bioavailability": "High, around 90%; raises blood selenium well",
+        "why": "The main form in food and the best at raising blood levels. It can build up, so keep the dose low.",
+        "refs": [
+          "marshall-2017"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Selenium yeast",
+        "rating": "Good",
+        "bioavailability": "High; mostly selenomethionine",
+        "why": "Similar to food selenium, but quality varies between brands.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Sodium selenite or selenate",
+        "rating": "Situational",
+        "bioavailability": "Moderate; not stored as well",
+        "why": "Works, and is used in medical settings. Cheaper.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Any form at 200 mcg or more per day without a reason",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "High, which is the problem",
+        "why": "Close to the safety limit once food is counted, with no proven benefit for most people.",
+        "refs": [
+          "efsa-se-2023",
+          "vinceti-2018"
+        ]
+      }
+    ],
+    "typical_dosage": {
+      "range": "55 mcg per day covers normal needs, and food usually provides it. Thyroid trials often used 200 mcg per day for a limited time, under medical care.",
+      "food": "With or without food",
+      "timing_notes": "One or two Brazil nuts can cover a day's needs.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "Up to 55 mcg",
+          "note": "Only if your diet or soil is low in selenium."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Hair loss, brittle nails and garlic breath, which are early signs of too much",
+        "Nausea and nerve problems with larger excess"
+      ],
+      "upper_limit": "255 mcg per day from all sources in Europe, set in 2023 because of hair loss in a large trial. The US limit is 400 mcg.",
+      "interactions": [
+        {
+          "with": "Vitamin E",
+          "level": "caution",
+          "effect": "In SELECT, men with high vitamin E levels who took selenium had more high-grade prostate cancer.",
+          "matches_ids": [
+            "vitamin-e"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Iodine",
+          "level": "note",
+          "effect": "Both affect the thyroid. Do not combine high doses without testing.",
+          "matches_ids": [
+            "iodine"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Warfarin and similar blood thinners",
+          "level": "note",
+          "effect": "High doses may increase bleeding risk.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "Anyone already eating Brazil nuts daily",
+        "People with high selenium levels or a history of skin cancer, unless a clinician agrees"
+      ],
+      "cycling": "Do not take high doses long term."
+    },
+    "quality_checklist": [
+      "Says selenomethionine or selenium yeast",
+      "55–100 mcg or less per serving",
+      "Count the selenium in your multivitamin",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "huwiler-2024",
+        "citation": "Huwiler VV, et al. Selenium supplementation in patients with Hashimoto thyroiditis: a systematic review and meta-analysis of randomized clinical trials. Thyroid. 2024;34(3):295–313.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38243784/"
+      },
+      {
+        "id": "vinceti-2018",
+        "citation": "Vinceti M, et al. Selenium for preventing cancer. Cochrane Database Syst Rev. 2018;1:CD005195.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29376219/"
+      },
+      {
+        "id": "efsa-se-2023",
+        "citation": "EFSA Panel on Nutrition, Novel Foods and Food Allergens. Scientific opinion on the tolerable upper intake level for selenium. EFSA J. 2023;21(1):e07704.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36698500/"
+      },
+      {
+        "id": "marshall-2017",
+        "citation": "Marshall JR, et al. Selenomethionine and methyl selenocysteine: multiple-dose pharmacokinetics in selenium-replete men. Oncotarget. 2017;8(16):26312–26322.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28412747/"
+      },
+      {
+        "id": "albanes-2014",
+        "citation": "Albanes D, et al. Plasma tocopherols and risk of prostate cancer in the Selenium and Vitamin E Cancer Prevention Trial (SELECT). Cancer Prev Res (Phila). 2014;7(9):886–895.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24961880/"
+      }
+    ]
+  },
+  {
+    "id": "iodine",
+    "name": "Iodine",
+    "aliases": [
+      "Potassium iodide",
+      "Potassium iodate",
+      "Kelp",
+      "Lugol's solution",
+      "Nascent iodine"
+    ],
+    "categories": [
+      "vitamins"
+    ],
+    "primary_tags": [
+      "Enzyme Cofactor"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Supporting the thyroid in iodine-deficient pregnancy",
+        "finding": "A 2026 meta-analysis found that iodine improved thyroid markers in deficient pregnant women. A Cochrane review could not show clear benefits for the child, because good trials are scarce.",
+        "strength": "Moderate",
+        "refs": [
+          "lv-2026",
+          "harding-2017"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Boosting a slow thyroid or metabolism",
+        "reality": "It helps only if iodine deficiency is the cause. Too much iodine raises the risk of an underactive thyroid.",
+        "refs": [
+          "katagiri-2017"
+        ]
+      },
+      {
+        "use": "Kelp is the natural, safer choice",
+        "reality": "Iodine in seaweed products ranged from almost none to tens of thousands of micrograms per serving in a 2025 Dutch survey.",
+        "refs": [
+          "melse-2025"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Your thyroid uses iodine to make hormones that set your metabolism and guide a baby's brain development. Iodized salt, dairy and seafood cover most people. Both too little and too much can upset the thyroid.",
+      "physiology": "The thyroid traps iodide and attaches it to thyroglobulin to form T4 and T3. A sudden large dose can temporarily shut production down, and some people fail to recover from this block.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Hormonal signaling",
+          "effect": "The raw material for thyroid hormones."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Potassium iodide, 150 mcg",
+        "rating": "Top-Tier",
+        "bioavailability": "High, over 90%",
+        "why": "A precise, stable dose. The form recommended for prenatal vitamins.",
+        "refs": [
+          "lv-2026"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Iodized salt",
+        "rating": "Top-Tier",
+        "bioavailability": "High",
+        "why": "The simplest source: about half a teaspoon covers a day. Use it in place of regular salt, not on top.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Kelp and seaweed supplements",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Moderate, but the dose is unpredictable",
+        "why": "Can deliver many times the safe limit, plus arsenic.",
+        "refs": [
+          "melse-2025"
+        ]
+      },
+      {
+        "rank": 4,
+        "form": "Lugol's, \"nascent\" iodine and other milligram doses",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "High, which is the problem",
+        "why": "Hundreds of times what you need. Can trigger thyroid disease.",
+        "refs": [
+          "katagiri-2017"
+        ]
+      }
+    ],
+    "typical_dosage": {
+      "range": "150 mcg per day for adults, 220 mcg in pregnancy and 290 mcg when breastfeeding, food included.",
+      "food": "With or without food",
+      "timing_notes": "Most useful for vegans, people who avoid iodized salt, and anyone pregnant or planning to be.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "150 mcg",
+          "note": "Usually in a prenatal or multivitamin."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Acne-like rash",
+        "Underactive or overactive thyroid with excess"
+      ],
+      "upper_limit": "1,100 mcg per day in the US, and 600 mcg in Europe.",
+      "interactions": [
+        {
+          "with": "Thyroid medicines (levothyroxine, methimazole)",
+          "level": "caution",
+          "effect": "Extra iodine can upset your dose. Ask your doctor first.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Lithium",
+          "level": "caution",
+          "effect": "Both can slow the thyroid.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Amiodarone",
+          "level": "caution",
+          "effect": "This heart medicine already contains a large amount of iodine.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Selenium",
+          "level": "note",
+          "effect": "Both affect the thyroid. Do not combine high doses without testing.",
+          "matches_ids": [
+            "selenium"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with Hashimoto's, Graves' disease or thyroid nodules, unless a clinician agrees"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "Says potassium iodide, with 150 mcg per serving",
+      "No kelp as the iodine source",
+      "Prenatal vitamins should list 150 mcg, because some contain none",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "lv-2026",
+        "citation": "Lv Y, et al. Effects of different iodine supplementation strategies on thyroid function in iodine-deficient pregnant women: a meta-analysis. Front Public Health. 2026;14:1846475.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42359139/"
+      },
+      {
+        "id": "harding-2017",
+        "citation": "Harding KB, et al. Iodine supplementation for women during the preconception, pregnancy and postpartum period. Cochrane Database Syst Rev. 2017;3:CD011761.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28260263/"
+      },
+      {
+        "id": "katagiri-2017",
+        "citation": "Katagiri R, et al. Effect of excess iodine intake on thyroid diseases in different populations: a systematic review and meta-analyses including observational studies. PLoS One. 2017;12(3):e0173722.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28282437/"
+      },
+      {
+        "id": "melse-2025",
+        "citation": "Melse-Boonstra A, et al. Content, bio-accessibility and intake of iodine from seaweed-containing food products available in The Netherlands. Eur J Nutr. 2025;65(1):7.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41351699/"
+      }
+    ]
+  },
+  {
+    "id": "potassium",
+    "name": "Potassium",
+    "aliases": [
+      "Potassium citrate",
+      "Potassium chloride",
+      "Potassium gluconate",
+      "Potassium bicarbonate",
+      "Salt substitute",
+      "Lite salt"
+    ],
+    "categories": [
+      "vitamins",
+      "health",
+      "endurance"
+    ],
+    "primary_tags": [
+      "Vasodilator",
+      "Electrolyte",
+      "Heart Health"
+    ],
+    "evidence_tier": "Tier A (Strong Human RCTs)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Lowering high blood pressure",
+        "finding": "A 2026 meta-analysis of 19 trials (803 people with untreated hypertension) found a clinic reading 5.3 mmHg lower systolic and 4.5 mmHg lower diastolic. The effect was smaller over 24 hours, and negligible in people without hypertension in another analysis.",
+        "strength": "Strong",
+        "refs": [
+          "ravichagua-2026",
+          "granal-2025"
+        ]
+      },
+      {
+        "use": "Fewer strokes when it replaces some sodium in salt",
+        "finding": "In a trial of 20,995 high-risk adults in rural China, a salt substitute with 25% potassium chloride cut strokes by 14% and deaths by 12%.",
+        "strength": "Strong",
+        "refs": [
+          "neal-2021"
+        ]
+      },
+      {
+        "use": "Preventing calcium kidney stones (citrate form, prescribed)",
+        "finding": "A Cochrane review found that citrate salts prevent new stones and limit growth, though more people stopped because of side effects.",
+        "strength": "Moderate",
+        "refs": [
+          "phillips-2015"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Stopping muscle cramps",
+        "reality": "There is little evidence that potassium stops exercise cramps. See the Electrolytes entry.",
+        "refs": []
+      },
+      {
+        "use": "A 99 mg pill makes a difference",
+        "reality": "That is about 2–4% of what you need in a day. A banana has over 400 mg.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Potassium balances sodium, relaxes blood vessels and keeps your heartbeat steady. Most people eat too little. Food and potassium-based salt are the best ways to get more. High-dose pills can be dangerous for your heart if your kidneys do not clear it.",
+      "physiology": "Potassium is the main positive ion inside cells and sets the resting voltage of nerves, muscle and heart. Higher intake makes the kidney excrete more sodium and helps vessel muscle relax through potassium channels and the sodium pump.",
+      "vascular_effect": {
+        "type": "vasodilator",
+        "note": "Mild vasodilator. It helps vessel walls relax and helps the kidneys remove sodium."
+      },
+      "pathways": [
+        {
+          "pathway": "Ion channels & electrolytes",
+          "effect": "Sets the electrical balance of nerves, muscles and heart."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Potassium-rich food (potatoes, beans, yogurt, fruit)",
+        "rating": "Top-Tier",
+        "bioavailability": "High, about 85–90%",
+        "why": "Safe for healthy kidneys, and comes with fiber and other nutrients.",
+        "refs": []
+      },
+      {
+        "rank": 2,
+        "form": "Potassium chloride in salt substitutes",
+        "rating": "Top-Tier",
+        "bioavailability": "High",
+        "why": "The only form shown to cut strokes and deaths. Swap it for regular salt. Not safe with kidney disease or some medicines.",
+        "refs": [
+          "neal-2021",
+          "merschmann-2025"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Potassium citrate",
+        "rating": "Good",
+        "bioavailability": "High",
+        "why": "Gentler taste, and the form used for kidney stones, by prescription.",
+        "refs": [
+          "phillips-2015",
+          "merschmann-2025"
+        ]
+      },
+      {
+        "rank": 4,
+        "form": "Potassium gluconate, 99 mg tablets",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Absorbed well, but the dose is tiny",
+        "why": "Sold at this size for safety reasons. Too little to matter.",
+        "refs": []
+      },
+      {
+        "rank": 5,
+        "form": "High-dose potassium powder taken without testing",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "High, which is the problem",
+        "why": "A mis-measured scoop can cause a dangerous heart rhythm.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "2,600 mg per day for women and 3,400 mg for men, mostly from food. Higher-dose supplements only under medical care.",
+      "food": "With food",
+      "timing_notes": "Spread intake through the day. Never take a large dose at once or on an empty stomach.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "From food or salt substitute",
+          "note": "Swap regular salt for a potassium blend if your kidneys are healthy."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Nausea, stomach pain and diarrhea from supplements",
+        "Dangerous heart rhythm if blood potassium gets too high"
+      ],
+      "upper_limit": "No upper limit is set for food in healthy people. Do not take supplements above 99 mg per dose without medical advice.",
+      "interactions": [
+        {
+          "with": "ACE inhibitors, ARBs and potassium-sparing diuretics",
+          "level": "avoid",
+          "effect": "These medicines raise blood potassium. Extra potassium can reach dangerous levels and affect the heart.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "NSAIDs, trimethoprim and heparin",
+          "level": "caution",
+          "effect": "These can also raise potassium.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Digoxin",
+          "level": "caution",
+          "effect": "Potassium that is too high or too low makes this medicine dangerous.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Electrolyte products",
+          "level": "note",
+          "effect": "These often contain potassium. Count the total.",
+          "matches_ids": [
+            "electrolytes"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with kidney disease",
+        "People with Addison's disease or heart failure, unless a clinician agrees"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "For salt substitutes, check the potassium chloride content and the warning label",
+      "For powders, a clear dose in mg of elemental potassium and an accurate scoop",
+      "Do not pay extra for 99 mg pills",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "ravichagua-2026",
+        "citation": "Ravichagua Ashiyama J, et al. Oral potassium supplementation lowers clinic blood pressure in untreated primary hypertension-systematic review and meta-analysis of randomized trials. J Am Heart Assoc. 2026;15(21):e048590.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42960746/"
+      },
+      {
+        "id": "granal-2025",
+        "citation": "Granal M, et al. Effect of changes in potassium intake on blood pressure: a dose-response meta-analysis of randomized clinical trials (2000-2024). Clin Kidney J. 2025;18(7):sfaf173.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40612568/"
+      },
+      {
+        "id": "neal-2021",
+        "citation": "Neal B, et al. Effect of salt substitution on cardiovascular events and death. N Engl J Med. 2021;385(12):1067–1077.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34459569/"
+      },
+      {
+        "id": "phillips-2015",
+        "citation": "Phillips R, et al. Citrate salts for preventing and treating calcium containing kidney stones in adults. Cochrane Database Syst Rev. 2015;(10):CD010057.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26439475/"
+      },
+      {
+        "id": "merschmann-2025",
+        "citation": "Merschmann R, et al. Bioavailability of magnesium and potassium salts used as potential substitutes for sodium chloride in human nutrition - a review. Mol Nutr Food Res. 2025;69(22):e70227.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40931546/"
+      }
+    ]
+  },
+  {
+    "id": "copper",
+    "name": "Copper",
+    "aliases": [
+      "Copper bisglycinate",
+      "Copper gluconate",
+      "Copper citrate",
+      "Cupric oxide"
+    ],
+    "categories": [
+      "vitamins"
+    ],
+    "primary_tags": [
+      "Enzyme Cofactor",
+      "Antioxidant"
+    ],
+    "evidence_tier": "Tier C (Preliminary/Anecdotal)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Correcting copper deficiency",
+        "finding": "Deficiency can cause anemia and spinal cord damage. A 2024 review stresses early testing after weight-loss surgery, with malabsorption or after heavy zinc use, because nerve damage may not reverse even with copper.",
+        "strength": "Moderate",
+        "refs": [
+          "chen-2024"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Stronger bones",
+        "reality": "Higher copper intake is linked to slightly better spine bone density in population studies. That does not prove that supplements help.",
+        "refs": [
+          "gutierrez-2025"
+        ]
+      },
+      {
+        "use": "Copper bracelets for arthritis",
+        "reality": "Not a source of dietary copper, and no better than a placebo in trials.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Copper helps you use iron, build connective tissue and protect cells. True deficiency is uncommon and usually follows weight-loss surgery or too much zinc. Most people do not need a supplement.",
+      "physiology": "Copper is a cofactor for ceruloplasmin (iron transport), lysyl oxidase (collagen cross-linking), cytochrome c oxidase (energy) and superoxide dismutase. The liver controls balance by releasing excess into bile.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Enzyme cofactor",
+          "effect": "Runs enzymes for iron use, energy and collagen."
+        },
+        {
+          "pathway": "Antioxidant defense",
+          "effect": "Part of superoxide dismutase."
+        },
+        {
+          "pathway": "Structural protein synthesis",
+          "effect": "Helps cross-link collagen and elastin."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Copper bisglycinate or gluconate",
+        "rating": "Top-Tier",
+        "bioavailability": "Good",
+        "why": "Soluble and reliable. Choose 1–2 mg.",
+        "refs": []
+      },
+      {
+        "rank": 2,
+        "form": "Copper citrate or sulfate",
+        "rating": "Good",
+        "bioavailability": "Good",
+        "why": "Well absorbed. Sulfate can upset the stomach.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Food (shellfish, nuts, seeds, dark chocolate, liver)",
+        "rating": "Good",
+        "bioavailability": "Good; the share absorbed rises when intake is low",
+        "why": "A small handful of cashews covers most of a day's needs.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Cupric oxide",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Very poor",
+        "why": "Common in cheap multivitamins. A nutrition journal review argued it should not be used as a supplement at all.",
+        "refs": [
+          "baker-1999"
+        ]
+      }
+    ],
+    "typical_dosage": {
+      "range": "0.9 mg per day covers normal needs. Add 1–2 mg if you take 25 mg or more of zinc daily for longer than a few weeks.",
+      "food": "With food",
+      "timing_notes": "Take it at a different time from zinc.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "1–2 mg",
+          "note": "Only if you are low or taking high-dose zinc."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Nausea and stomach pain at higher doses",
+        "Liver damage with long-term excess"
+      ],
+      "upper_limit": "10 mg per day for adults in the US.",
+      "interactions": [
+        {
+          "with": "Zinc",
+          "level": "caution",
+          "effect": "High-dose zinc blocks copper absorption. Long-term use can cause copper deficiency.",
+          "matches_ids": [
+            "zinc"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Penicillamine",
+          "level": "avoid",
+          "effect": "This medicine removes copper, or is taken to do so.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Vitamin C in very high doses",
+          "level": "note",
+          "effect": "May slightly reduce copper status.",
+          "matches_ids": [
+            "vitamin-c"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with Wilson's disease must never take copper",
+        "People with liver disease, unless a clinician agrees"
+      ],
+      "cycling": "Stop once zinc use ends or levels are normal."
+    },
+    "quality_checklist": [
+      "Not cupric oxide",
+      "2 mg or less per serving",
+      "Balanced with zinc at roughly 1 mg of copper for every 10–15 mg of zinc",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "chen-2024",
+        "citation": "Chen JW, et al. Copper deficiency myelopathy mimicking cervical spondylitic myelopathy: a systematic review of the literature with case report. Spine J. 2024;24(11):2026–2034.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38909910/"
+      },
+      {
+        "id": "gutierrez-2025",
+        "citation": "Gutiérrez-Guerra MA, et al. Dietary copper intake and bone health: a systematic review and meta-analysis of observational studies. Calcif Tissue Int. 2025;116(1):149.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41361655/"
+      },
+      {
+        "id": "baker-1999",
+        "citation": "Baker DH. Cupric oxide should not be used as a copper supplement for either animals or humans. J Nutr. 1999;129(12):2278–2279.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10573563/"
+      }
+    ]
+  },
+  {
+    "id": "boron",
+    "name": "Boron",
+    "aliases": [
+      "Calcium fructoborate",
+      "Boron citrate",
+      "Boron glycinate",
+      "Boric acid"
+    ],
+    "categories": [
+      "vitamins",
+      "muscle"
+    ],
+    "primary_tags": [
+      "Bone Health",
+      "Joint & Skin"
+    ],
+    "evidence_tier": "Tier C (Preliminary/Anecdotal)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Easing knee discomfort (calcium fructoborate)",
+        "finding": "In a 2-week placebo-controlled trial, 110 mg of calcium fructoborate twice daily improved knee discomfort scores. An older trial of 6 mg of boron in 20 people with osteoarthritis also favored boron. Both are small.",
+        "strength": "Limited",
+        "refs": [
+          "pietrzkowski-2014",
+          "newnham-1994"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Raising testosterone",
+        "reality": "One small study saw higher free testosterone after a week. A 7-week placebo-controlled trial in bodybuilders found no effect on testosterone, muscle or strength.",
+        "refs": [
+          "naghii-2011",
+          "ferrando-1993"
+        ]
+      },
+      {
+        "use": "Building bone",
+        "reality": "A 2020 narrative review argues that 3 mg per day may help. A 2026 review concluded that human data are too thin to recommend supplements.",
+        "refs": [
+          "rondanelli-2020",
+          "melenikioti-2026"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Boron is a trace element found in fruit, nuts and beans. It may affect how you use calcium, vitamin D and sex hormones. It is not officially considered essential, and the human studies are small.",
+      "physiology": "Boron binds molecules with neighboring hydroxyl groups and may slow the breakdown of vitamin D and estradiol. The importance of this in people is not established.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Hormonal signaling",
+          "effect": "May affect vitamin D and sex hormone levels in small studies."
+        },
+        {
+          "pathway": "Inflammation signaling",
+          "effect": "Lowered some inflammation markers in small studies."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Calcium fructoborate",
+        "rating": "Top-Tier",
+        "bioavailability": "High",
+        "why": "The plant-type form with the best joint data. EFSA found it safe at the proposed uses.",
+        "refs": [
+          "pietrzkowski-2014",
+          "efsa-bo-2021"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Boron citrate or glycinate",
+        "rating": "Good",
+        "bioavailability": "High; nearly all boron is absorbed",
+        "why": "Cheaper, and supplies the same element.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Food (prunes, raisins, avocado, nuts)",
+        "rating": "Good",
+        "bioavailability": "High",
+        "why": "A handful of prunes or raisins gives 1–3 mg.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Borax or boric acid powder",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "High, but not made to be eaten",
+        "why": "Household chemicals that can poison you. Never use them as a supplement.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "3 mg per day in most supplements. Trials used 3–10 mg.",
+      "food": "With or without food",
+      "timing_notes": "Any time of day.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "3 mg",
+          "note": "Optional. Food may already supply 1–3 mg."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Well tolerated at 3 mg",
+        "Nausea and skin problems at high doses"
+      ],
+      "upper_limit": "20 mg per day for adults in the US and 10 mg in Europe.",
+      "interactions": [
+        {
+          "with": "Hormone therapy or hormone-sensitive conditions",
+          "level": "caution",
+          "effect": "Boron may raise estrogen or testosterone slightly.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Magnesium",
+          "level": "note",
+          "effect": "Boron may reduce magnesium losses in urine.",
+          "matches_ids": [
+            "magnesium"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with kidney disease, because boron leaves through the kidneys",
+        "People with hormone-sensitive cancers",
+        "Anyone pregnant or breastfeeding, because safety data are lacking"
+      ],
+      "cycling": "No evidence for or against cycling."
+    },
+    "quality_checklist": [
+      "3–6 mg of elemental boron per serving",
+      "Fructoborate if you are buying it for joints",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "pietrzkowski-2014",
+        "citation": "Pietrzkowski Z, et al. Short-term efficacy of calcium fructoborate on subjects with knee discomfort: a comparative, double-blind, placebo-controlled clinical study. Clin Interv Aging. 2014;9:895–899.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24940052/"
+      },
+      {
+        "id": "newnham-1994",
+        "citation": "Newnham RE. Essentiality of boron for healthy bones and joints. Environ Health Perspect. 1994;102(Suppl 7):83–85.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7889887/"
+      },
+      {
+        "id": "naghii-2011",
+        "citation": "Naghii MR, et al. Comparative effects of daily and weekly boron supplementation on plasma steroid hormones and proinflammatory cytokines. J Trace Elem Med Biol. 2011;25(1):54–58.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21129941/"
+      },
+      {
+        "id": "ferrando-1993",
+        "citation": "Ferrando AA, Green NR. The effect of boron supplementation on lean body mass, plasma testosterone levels, and strength in male bodybuilders. Int J Sport Nutr. 1993;3(2):140–149.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8508192/"
+      },
+      {
+        "id": "rondanelli-2020",
+        "citation": "Rondanelli M, et al. Pivotal role of boron supplementation on bone health: a narrative review. J Trace Elem Med Biol. 2020;62:126577.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32540741/"
+      },
+      {
+        "id": "melenikioti-2026",
+        "citation": "Melenikioti E, et al. Dietary lithium, silicon, and boron: an updated critical review of their roles in metabolic regulation, neurobiology, bone health, and the gut microbiome. Nutrients. 2026;18(3):386.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41683210/"
+      },
+      {
+        "id": "efsa-bo-2021",
+        "citation": "EFSA Panel on Nutrition, Novel Foods and Food Allergens. Safety of calcium fructoborate as a novel food pursuant to Regulation (EU) 2015/2283. EFSA J. 2021;19(7):e06661.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34257728/"
+      }
+    ]
+  },
+  {
+    "id": "chromium",
+    "name": "Chromium",
+    "aliases": [
+      "Chromium picolinate",
+      "Chromium polynicotinate",
+      "Chromium chloride",
+      "GTF chromium"
+    ],
+    "categories": [
+      "vitamins",
+      "health"
+    ],
+    "primary_tags": [
+      "Glucose Lowering"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Better long-term blood sugar in type 2 diabetes",
+        "finding": "Two meta-analyses found lower HbA1c. One reported a drop of 0.7 points but extreme disagreement between trials. The other found no change in fasting glucose or cholesterol.",
+        "strength": "Limited",
+        "refs": [
+          "asbaghi-2020",
+          "zhao-2022"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Meaningful weight loss",
+        "reality": "A meta-analysis found about 0.5 kg more loss than placebo, too little to notice. In type 2 diabetes, body weight and fat did not change.",
+        "refs": [
+          "onakpoya-2013",
+          "vajdi-2024"
+        ]
+      },
+      {
+        "use": "Curbing sugar cravings",
+        "reality": "Popular claim, weak evidence.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Chromium is thought to help insulin work. It may slightly help blood sugar in some people with type 2 diabetes, but results conflict. If your blood sugar is normal, it is unlikely to do anything.",
+      "physiology": "Chromium is proposed to strengthen insulin receptor signaling. European regulators no longer consider it an essential nutrient, because no deficiency has been shown in healthy people.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Glucose & AMPK signaling",
+          "effect": "May make insulin signaling slightly stronger."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Chromium picolinate",
+        "rating": "Top-Tier",
+        "bioavailability": "Low (a few percent), but better than chloride",
+        "why": "The form used in most trials.",
+        "refs": [
+          "vajdi-2024"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Chromium polynicotinate or yeast",
+        "rating": "Good",
+        "bioavailability": "Low; similar or slightly less than picolinate",
+        "why": "Acceptable, with fewer trials.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Chromium chloride",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Very low, often under 1%",
+        "why": "The cheap form in many multivitamins.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "200–400 mcg per day in most trials. Food supplies 25–35 mcg, which is considered adequate.",
+      "food": "With food",
+      "timing_notes": "Give it about 3 months, and check HbA1c with your doctor.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "200 mcg",
+          "note": "Only for type 2 diabetes, with your doctor's agreement."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Stomach upset, headache and dizziness",
+        "Rare reports of kidney or liver injury at high doses"
+      ],
+      "upper_limit": "No upper limit has been set. Staying at or below 400 mcg per day is sensible.",
+      "interactions": [
+        {
+          "with": "Insulin and diabetes medicines",
+          "level": "caution",
+          "effect": "Blood sugar may drop too low. Monitor it closely.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Levothyroxine",
+          "level": "caution",
+          "effect": "Chromium blocks absorption. Keep them at least 4 hours apart.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with kidney or liver disease",
+        "Anyone pregnant or breastfeeding, because safety data are lacking"
+      ],
+      "cycling": "Stop if there is no change after 3 months."
+    },
+    "quality_checklist": [
+      "Says chromium picolinate",
+      "200 mcg per serving",
+      "Never hexavalent chromium, which is an industrial toxin",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "asbaghi-2020",
+        "citation": "Asbaghi O, et al. Effects of chromium supplementation on glycemic control in patients with type 2 diabetes: a systematic review and meta-analysis of randomized controlled trials. Pharmacol Res. 2020;161:105098.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32730903/"
+      },
+      {
+        "id": "zhao-2022",
+        "citation": "Zhao F, et al. Effect of chromium supplementation on blood glucose and lipid levels in patients with type 2 diabetes mellitus: a systematic review and meta-analysis. Biol Trace Elem Res. 2022;200(2):516–525.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33783683/"
+      },
+      {
+        "id": "onakpoya-2013",
+        "citation": "Onakpoya I, et al. Chromium supplementation in overweight and obesity: a systematic review and meta-analysis of randomized clinical trials. Obes Rev. 2013;14(6):496–507.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23495911/"
+      },
+      {
+        "id": "vajdi-2024",
+        "citation": "Vajdi M, et al. Effects of chromium supplementation on body composition in patients with type 2 diabetes: a dose-response systematic review and meta-analysis of randomized controlled trials. J Trace Elem Med Biol. 2024;81:127338.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37952433/"
       }
     ]
   }
