@@ -15,12 +15,13 @@ npm run build          # typecheck, validate data, then build to dist/
 ## Status
 
 - [x] **Phase 1:** app shell, schema, filters, compare, stack builder, two sample entries
-- [ ] **Phase 2:** researched entries, one aisle at a time
+- [x] **Phase 2:** researched entries, one aisle at a time
   - [x] `muscle`: creatine, whey, casein, plant protein, EAA, BCAA, HMB, betaine, phosphatidic acid, ecdysteroids, tongkat ali and fenugreek done
   - [x] `endurance`: citrulline, beetroot nitrate, beta-alanine, sodium bicarbonate, electrolytes, taurine, cordyceps, L-carnitine and glycerol done
   - [x] `vitamins`: A, C, D3, E, K, all eight B vitamins, magnesium, zinc, iron, calcium, selenium, iodine, potassium, copper, boron and chromium done
   - [x] `health`: collagen, omega-3, evening primrose oil, CoQ10, curcumin, berberine, NAC, resveratrol, quercetin, astaxanthin, spermidine, NMN and NR, fiber and probiotics done
-  - [ ] `cognitive`, `mood`
+  - [x] `cognitive`: alpha-GPC, citicoline, choline, lion's mane, bacopa, L-tyrosine, caffeine with L-theanine, ginkgo, huperzine A, ALCAR and phosphatidylserine done
+  - [x] `mood`: ashwagandha, rhodiola, L-theanine, saffron, St. John's wort, apigenin, glycine, magnesium L-threonate, valerian, chamomile, lemon balm, inositol, melatonin, 5-HTP, SAMe, lavender oil, holy basil and ZMA done
 
 ## Layout
 
