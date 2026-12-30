@@ -5,7 +5,7 @@ import endurance from './endurance.json';
 import health from './health.json';
 import mood from './mood.json';
 import muscle from './muscle.json';
-import vitamins from './vitamins.json';
+import vitamins from './vitamins_minerals.json';
 
 /**
  * One file per aisle. A compound lives only in the file of its first category; its other

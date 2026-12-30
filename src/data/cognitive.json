@@ -567,22 +567,17 @@
     "best_forms": [
       {
         "rank": 1,
-        "form": "Eggs and other food",
+        "form": "Eggs",
         "rating": "Top-Tier",
-        "bioavailability": "High",
-        "why": "Two eggs supply about 300 mg, along with protein. The simplest option.",
-        "refs": []
+        "bioavailability": "High; raised blood choline without raising TMAO",
+        "why": "Two eggs supply about 300 mg, along with protein. In a trial, 4 eggs a day did not raise TMAO, a compound linked to clotting.",
+        "refs": [
+          "choline-tmao-2021",
+          "eggs-2017"
+        ]
       },
       {
         "rank": 2,
-        "form": "Choline bitartrate",
-        "rating": "Good",
-        "bioavailability": "High",
-        "why": "Cheap, and common in prenatal vitamins. About 40% choline by weight. Can cause a fishy smell at high doses.",
-        "refs": []
-      },
-      {
-        "rank": 3,
         "form": "Phosphatidylcholine or lecithin",
         "rating": "Good",
         "bioavailability": "High, slower",
@@ -590,7 +585,25 @@
         "refs": []
       },
       {
+        "rank": 3,
+        "form": "Choline bitartrate",
+        "rating": "Good",
+        "bioavailability": "High",
+        "why": "Cheap, and common in prenatal vitamins. About 40% choline by weight. It raised TMAO and platelet activity in the same trial, and can cause a fishy smell at high doses.",
+        "refs": [
+          "choline-tmao-2021"
+        ]
+      },
+      {
         "rank": 4,
+        "form": "Alpha-GPC or citicoline",
+        "rating": "Situational",
+        "bioavailability": "High",
+        "why": "Sold for focus rather than for meeting daily needs. See their own entries.",
+        "refs": []
+      },
+      {
+        "rank": 5,
         "form": "Multivitamins with a token amount",
         "rating": "Avoid / Low-Bioavailability",
         "bioavailability": "Good, but the dose is tiny",
@@ -709,6 +722,16 @@
         "id": "wiedeman-2018",
         "citation": "Wiedeman AM, et al. Dietary Choline Intake: Current State of Knowledge Across the Life Cycle. Nutrients. 2018;10(10):E1513.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30332744/"
+      },
+      {
+        "id": "choline-tmao-2021",
+        "citation": "Wilcox J, et al. Dietary Choline Supplements, but Not Eggs, Raise Fasting TMAO Levels in Participants with Normal Renal Function: A Randomized Clinical Trial. Am J Med. 2021;134(9):1160–1169.e3.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33872583/"
+      },
+      {
+        "id": "eggs-2017",
+        "citation": "DiMarco DM, et al. Intake of up to 3 Eggs/Day Increases HDL Cholesterol and Plasma Choline While Plasma Trimethylamine-N-oxide is Unchanged in a Healthy Population. Lipids. 2017;52(3):255–263.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28091798/"
       }
     ]
   },
