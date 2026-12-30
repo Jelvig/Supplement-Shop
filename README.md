@@ -19,7 +19,8 @@ npm run build          # typecheck, validate data, then build to dist/
   - [x] `muscle`: creatine, whey, casein, plant protein, EAA, BCAA, HMB, betaine, phosphatidic acid, ecdysteroids, tongkat ali and fenugreek done
   - [x] `endurance`: citrulline, beetroot nitrate, beta-alanine, sodium bicarbonate, electrolytes, taurine, cordyceps, L-carnitine and glycerol done
   - [x] `vitamins`: A, C, D3, E, K, all eight B vitamins, magnesium, zinc, iron, calcium, selenium, iodine, potassium, copper, boron and chromium done
-  - [ ] `health` (collagen done), `cognitive`, `mood`
+  - [x] `health`: collagen, omega-3, evening primrose oil, CoQ10, curcumin, berberine, NAC, resveratrol, quercetin, astaxanthin, spermidine, NMN and NR, fiber and probiotics done
+  - [ ] `cognitive`, `mood`
 
 ## Layout
 
