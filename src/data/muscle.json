@@ -2,9 +2,23 @@
   {
     "id": "creatine-monohydrate",
     "name": "Creatine Monohydrate",
-    "aliases": ["Creatine", "CrM", "Micronized creatine"],
-    "categories": ["muscle", "endurance", "cognitive", "health"],
-    "primary_tags": ["Muscle Building", "ATP/Power", "Cell Volumizer", "Cognitive"],
+    "aliases": [
+      "Creatine",
+      "CrM",
+      "Micronized creatine"
+    ],
+    "categories": [
+      "muscle",
+      "endurance",
+      "cognitive",
+      "health"
+    ],
+    "primary_tags": [
+      "Muscle Building",
+      "ATP/Power",
+      "Cell Volumizer",
+      "Cognitive"
+    ],
     "evidence_tier": "Tier A (Strong Human RCTs)",
     "research_status": "sample",
     "proven_uses": [
@@ -12,31 +26,60 @@
         "use": "Strength gains with resistance training",
         "finding": "A 2024 meta-analysis of adults under 50 found that creatine plus resistance training increased upper- and lower-body strength more than training alone. The gain was significant in men but not in women.",
         "strength": "Strong",
-        "refs": ["wang-2024", "kreider-2017"]
+        "refs": [
+          "wang-2024",
+          "kreider-2017"
+        ]
       },
       {
         "use": "High-intensity exercise performance and training adaptations",
         "finding": "The ISSN position stand concludes that creatine consistently raises muscle creatine and can improve both performance and training adaptations. The benefit is for short, repeated, hard efforts rather than steady endurance pace.",
         "strength": "Strong",
-        "refs": ["kreider-2017"]
+        "refs": [
+          "kreider-2017"
+        ]
+      },
+      {
+        "use": "Lean mass and strength in older adults who lift",
+        "finding": "Meta-analyses in older adults found about 1.2 kg more lean mass, plus greater strength, than training with placebo. EFSA accepts a strength claim for adults over 55 who take creatine daily and do resistance training.",
+        "strength": "Strong",
+        "refs": [
+          "forbes-2021",
+          "efsa-2016"
+        ]
       },
       {
         "use": "Memory",
         "finding": "A meta-analysis of 8 trials found a small improvement in memory (SMD 0.29), clearest in adults aged 66 to 76. In 2024 EFSA reviewed the evidence and judged that cause and effect was not established for cognitive function, so this remains unsettled.",
         "strength": "Limited",
-        "refs": ["prokopidis-2023", "efsa-2024"]
+        "refs": [
+          "prokopidis-2023",
+          "efsa-2024"
+        ]
       }
     ],
     "anecdotal_uses": [
       {
         "use": "Sharper everyday focus in rested young adults",
         "reality": "The memory effect was much weaker in younger adults, and regulators have not accepted a cognitive claim.",
-        "refs": ["prokopidis-2023", "efsa-2024"]
+        "refs": [
+          "prokopidis-2023",
+          "efsa-2024"
+        ]
       },
       {
         "use": "Instant pre-workout boost",
         "reality": "Creatine works by saturating muscle over days to weeks. A single scoop before training has no meaningful acute effect.",
-        "refs": ["hultman-1996"]
+        "refs": [
+          "hultman-1996"
+        ]
+      },
+      {
+        "use": "Causes hair loss",
+        "reality": "In a 12-week trial of 45 lifting men, 5 g per day did not change DHT or hair measures. The worry comes from a single 2009 study that did not measure hair. Longer trials are lacking.",
+        "refs": [
+          "lak-2025"
+        ]
       }
     ],
     "mechanism_of_action": {
@@ -47,8 +90,14 @@
         "note": "Neither a vasodilator nor a vasoconstrictor in any practical sense. Fuller-looking muscles come from water held inside the cell, not from increased blood flow."
       },
       "pathways": [
-        { "pathway": "ATP & phosphocreatine buffering", "effect": "Raises phosphocreatine, which speeds ATP regeneration in short, maximal efforts." },
-        { "pathway": "Cell hydration", "effect": "Draws water into muscle cells, which explains most early weight gain." }
+        {
+          "pathway": "ATP & phosphocreatine buffering",
+          "effect": "Raises phosphocreatine, which speeds ATP regeneration in short, maximal efforts."
+        },
+        {
+          "pathway": "Cell hydration",
+          "effect": "Draws water into muscle cells, which explains most early weight gain."
+        }
       ]
     },
     "best_forms": [
@@ -57,35 +106,64 @@
         "form": "Creatine monohydrate (including micronized)",
         "rating": "Top-Tier",
         "bioavailability": "Almost completely absorbed",
-        "why": "The form used in nearly all successful trials, and the cheapest. Micronizing helps it mix but does not make it more effective."
+        "why": "The form used in nearly all successful trials, and the cheapest. Micronizing helps it mix but does not make it more effective.",
+        "refs": [
+          "kreider-2017",
+          "kreider-2022"
+        ]
       },
       {
         "rank": 2,
         "form": "Creatine hydrochloride (HCl)",
         "rating": "Situational",
         "bioavailability": "Absorbed, with no good evidence that it beats monohydrate",
-        "why": "Dissolves more easily, which may suit people who dislike the grit. It costs more and has far fewer trials behind it."
+        "why": "Dissolves more easily, which may suit people who dislike the grit. It costs more and has far fewer trials behind it.",
+        "refs": [
+          "kreider-2022"
+        ]
       },
       {
         "rank": 3,
         "form": "Buffered creatine (Kre-Alkalyn)",
         "rating": "Situational",
         "bioavailability": "No demonstrated advantage",
-        "why": "A direct comparison found no greater benefit and no fewer side effects than monohydrate."
+        "why": "A direct comparison found no greater benefit and no fewer side effects than monohydrate.",
+        "refs": [
+          "kreider-2022"
+        ]
       },
       {
         "rank": 4,
+        "form": "Creatine gummies",
+        "rating": "Situational",
+        "bioavailability": "Fine if the creatine is really there",
+        "why": "Several brands have failed label tests, with some of the creatine broken down to creatinine. Buy only with a finished-product test.",
+        "refs": [
+          "now-gummies-2024"
+        ]
+      },
+      {
+        "rank": 5,
         "form": "Creatine ethyl ester",
         "rating": "Avoid / Low-Bioavailability",
         "bioavailability": "Partly degrades to creatinine during digestion",
-        "why": "Raises muscle creatine less than monohydrate, so you pay more for a weaker product."
+        "why": "Raises muscle creatine less than monohydrate, so you pay more for a weaker product.",
+        "refs": [
+          "kreider-2022"
+        ]
       }
     ],
     "typical_dosage": {
       "range": "3–5 g daily. Optional loading phase: about 0.3 g/kg per day (roughly 20 g), split into 4 doses, for 5–7 days.",
       "food": "With or without food",
       "timing_notes": "Consistency matters far more than time of day. Loading fills muscle in about a week; 3 g daily reaches a similar level in about 4 weeks.",
-      "schedule": [{ "slot": "With Meals", "dose": "3–5 g", "note": "Any meal works. Take it on rest days too." }]
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "3–5 g",
+          "note": "Any meal works. Take it on rest days too."
+        }
+      ]
     },
     "safety_and_interactions": {
       "side_effects": [
@@ -99,7 +177,9 @@
           "with": "Caffeine",
           "level": "note",
           "effect": "Some studies suggest that high caffeine intake blunts creatine's benefit during loading, but the evidence is weak. The combination may also upset the stomach.",
-          "matches_ids": ["caffeine"],
+          "matches_ids": [
+            "caffeine"
+          ],
           "matches_tags": []
         },
         {
@@ -110,7 +190,10 @@
           "matches_tags": []
         }
       ],
-      "who_should_avoid": ["People with kidney disease, unless a clinician agrees", "Anyone pregnant or breastfeeding, unless a clinician agrees, because human data are limited"],
+      "who_should_avoid": [
+        "People with kidney disease, unless a clinician agrees",
+        "Anyone pregnant or breastfeeding, unless a clinician agrees, because human data are limited"
+      ],
       "cycling": "No need to cycle."
     },
     "quality_checklist": [
@@ -121,14 +204,1269 @@
       "No proprietary blend hiding the creatine dose"
     ],
     "references": [
-      { "id": "kreider-2017", "citation": "Kreider RB, et al. ISSN position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18.", "url": "https://pubmed.ncbi.nlm.nih.gov/28615996/" },
-      { "id": "wang-2024", "citation": "Wang Z, et al. Effects of creatine supplementation and resistance training on muscle strength gains in adults <50 years of age. Nutrients. 2024;16(21):3665.", "url": "https://pubmed.ncbi.nlm.nih.gov/39519498/" },
-      { "id": "hultman-1996", "citation": "Hultman E, et al. Muscle creatine loading in men. J Appl Physiol. 1996;81(1):232–237.", "url": "https://pubmed.ncbi.nlm.nih.gov/8828669/" },
-      { "id": "prokopidis-2023", "citation": "Prokopidis K, et al. Effects of creatine supplementation on memory in healthy individuals. Nutr Rev. 2023;81(4).", "url": "https://pubmed.ncbi.nlm.nih.gov/35984306/" },
-      { "id": "efsa-2024", "citation": "EFSA NDA Panel. Creatine and improvement in cognitive function: evaluation of a health claim. EFSA Journal. 2024;22(11):e9100.", "url": "https://doi.org/10.2903/j.efsa.2024.9100" },
-      { "id": "kreider-2022", "citation": "Kreider RB, Jäger R, Purpura M. Bioavailability, efficacy, safety, and regulatory status of creatine and related compounds. Nutrients. 2022;14(5):1035.", "url": "https://mdpi.com/2072-6643/14/5/1035" },
-      { "id": "kidney-2025", "citation": "Kabiri Naeini, et al. Effect of creatine supplementation on kidney function: a systematic review and meta-analysis. BMC Nephrol. 2025.", "url": "https://pubmed.ncbi.nlm.nih.gov/41199218/" },
-      { "id": "trexler-2015", "citation": "Trexler ET, Smith-Ryan AE. Creatine and caffeine: considerations for concurrent supplementation. Int J Sport Nutr Exerc Metab. 2015;25(6):607–623.", "url": "https://pubmed.ncbi.nlm.nih.gov/26219105/" }
+      {
+        "id": "kreider-2017",
+        "citation": "Kreider RB, et al. ISSN position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28615996/"
+      },
+      {
+        "id": "wang-2024",
+        "citation": "Wang Z, et al. Effects of creatine supplementation and resistance training on muscle strength gains in adults <50 years of age. Nutrients. 2024;16(21):3665.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39519498/"
+      },
+      {
+        "id": "hultman-1996",
+        "citation": "Hultman E, et al. Muscle creatine loading in men. J Appl Physiol. 1996;81(1):232–237.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8828669/"
+      },
+      {
+        "id": "prokopidis-2023",
+        "citation": "Prokopidis K, et al. Effects of creatine supplementation on memory in healthy individuals. Nutr Rev. 2023;81(4).",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35984306/"
+      },
+      {
+        "id": "efsa-2024",
+        "citation": "EFSA NDA Panel. Creatine and improvement in cognitive function: evaluation of a health claim. EFSA Journal. 2024;22(11):e9100.",
+        "url": "https://doi.org/10.2903/j.efsa.2024.9100"
+      },
+      {
+        "id": "kreider-2022",
+        "citation": "Kreider RB, Jäger R, Purpura M. Bioavailability, efficacy, safety, and regulatory status of creatine and related compounds. Nutrients. 2022;14(5):1035.",
+        "url": "https://mdpi.com/2072-6643/14/5/1035"
+      },
+      {
+        "id": "kidney-2025",
+        "citation": "Kabiri Naeini, et al. Effect of creatine supplementation on kidney function: a systematic review and meta-analysis. BMC Nephrol. 2025.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41199218/"
+      },
+      {
+        "id": "trexler-2015",
+        "citation": "Trexler ET, Smith-Ryan AE. Creatine and caffeine: considerations for concurrent supplementation. Int J Sport Nutr Exerc Metab. 2015;25(6):607–623.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26219105/"
+      },
+      {
+        "id": "forbes-2021",
+        "citation": "Forbes SC, et al. Meta-analysis examining the importance of creatine ingestion strategies on lean tissue mass and strength in older adults. Nutrients. 2021;13(6):1912.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8229907/"
+      },
+      {
+        "id": "efsa-2016",
+        "citation": "EFSA NDA Panel. Creatine in combination with resistance training and improvement in muscle strength: evaluation of a health claim. EFSA Journal. 2016;14(2):4400.",
+        "url": "https://www.efsa.europa.eu/en/efsajournal/pub/4400"
+      },
+      {
+        "id": "lak-2025",
+        "citation": "Lak M, et al. Does creatine cause hair loss? A 12-week randomized controlled trial. J Int Soc Sports Nutr. 2025;22(sup1):2495229.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40265319/"
+      },
+      {
+        "id": "now-gummies-2024",
+        "citation": "NOW raises red flags after creatine gummy testing (industry test by a competing brand). NutraIngredients. March 2024.",
+        "url": "https://www.nutraingredients.com/Article/2024/03/01/NOW-raises-red-flags-after-creatine-gummy-testing"
+      }
+    ]
+  },
+  {
+    "id": "whey-protein",
+    "name": "Whey Protein",
+    "aliases": [
+      "Whey",
+      "WPC",
+      "WPI",
+      "Whey isolate",
+      "Whey concentrate",
+      "Whey hydrolysate"
+    ],
+    "categories": [
+      "muscle"
+    ],
+    "primary_tags": [
+      "Muscle Building",
+      "Protein Source"
+    ],
+    "evidence_tier": "Tier A (Strong Human RCTs)",
+    "research_status": "sample",
+    "proven_uses": [
+      {
+        "use": "Small extra gains in muscle and strength with resistance training",
+        "finding": "Across 49 trials and 1,863 people, protein supplements of all types added about 0.3 kg of fat-free mass and improved one-rep-max strength beyond training alone. The added muscle levelled off once total protein reached about 1.6 g/kg per day.",
+        "strength": "Strong",
+        "refs": [
+          "morton-2018"
+        ]
+      },
+      {
+        "use": "Lean mass and strength from whey specifically",
+        "finding": "A meta-analysis of 9 trials (192 people) found a small lean mass advantage for whey, alone or in multi-ingredient products. A larger analysis of 21 trials found a 0.46 kg lean mass difference in healthy people, but its confidence interval included zero.",
+        "strength": "Moderate",
+        "refs": [
+          "naclerio-2016",
+          "whey-2019"
+        ]
+      },
+      {
+        "use": "Stimulating muscle protein synthesis after training",
+        "finding": "In young men, whey raised muscle protein synthesis after lifting by about 31% more than soy and 122% more than casein over the few hours measured. Short-term synthesis does not reliably predict long-term growth.",
+        "strength": "Moderate",
+        "refs": [
+          "tang-2009"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "You must drink it within 30 minutes of training",
+        "reality": "Total daily protein matters much more than a narrow window. Larger doses also keep supporting muscle for many hours.",
+        "refs": [
+          "morton-2018",
+          "trommelen-2023"
+        ]
+      },
+      {
+        "use": "Your body can only use 30 g at a time",
+        "reality": "A trial comparing 25 g and 100 g of milk protein after exercise found a larger response lasting more than 12 hours with 100 g. Spreading protein across meals is still practical.",
+        "refs": [
+          "trommelen-2023"
+        ]
+      },
+      {
+        "use": "Whey builds more muscle than real food",
+        "reality": "It is a convenient way to reach a protein target. If meals already supply enough protein, a shake adds little.",
+        "refs": [
+          "morton-2018"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Whey is a fast-digesting milk protein. It delivers the building blocks of muscle plus plenty of leucine, the amino acid that switches muscle building on. Lifting makes muscle more responsive to that signal.",
+      "physiology": "Whey empties quickly from the stomach and causes a rapid rise in blood essential amino acids. Leucine activates mTORC1, which starts translation of new muscle protein, while the other essential amino acids supply the material. Resistance exercise makes muscle more sensitive to this for at least a day.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No direct vascular effect at normal doses. Any pump after a shake comes from the training."
+      },
+      "pathways": [
+        {
+          "pathway": "mTOR signaling",
+          "effect": "High leucine content triggers muscle protein synthesis."
+        },
+        {
+          "pathway": "Structural protein synthesis",
+          "effect": "Supplies all nine essential amino acids needed to build muscle protein."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Whey protein isolate (WPI)",
+        "rating": "Top-Tier",
+        "bioavailability": "Very high; DIAAS above 100 for people older than 3",
+        "why": "About 90% protein with little lactose or fat. Best choice if regular whey upsets your stomach.",
+        "refs": [
+          "herreman-2020"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Whey protein concentrate (WPC 80)",
+        "rating": "Top-Tier",
+        "bioavailability": "Very high; same amino acids as isolate",
+        "why": "The best value. It keeps more lactose, so it can cause gas in people who are lactose intolerant.",
+        "refs": [
+          "herreman-2020"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Whey hydrolysate",
+        "rating": "Situational",
+        "bioavailability": "Very high; absorbed slightly faster",
+        "why": "Pre-digested, bitter and expensive. Faster absorption has not been shown to build more muscle.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Proprietary or \"amino-spiked\" whey blends",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Lower true protein than the label suggests",
+        "why": "Cheap amino acids such as glycine or taurine can inflate the protein reading without supporting muscle.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "20–40 g per serving, as needed to reach about 1.6 g/kg of total protein per day.",
+      "food": "With or without food",
+      "timing_notes": "Timing is flexible. After training is convenient, and spreading protein over 3–5 meals is a sensible default.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "20–40 g",
+          "note": "Use it at the meal or snack that is lowest in protein."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Bloating, gas or diarrhea, mostly from lactose in concentrate",
+        "Acne flare-ups are reported by some users"
+      ],
+      "upper_limit": "No official upper limit for healthy adults.",
+      "interactions": [
+        {
+          "with": "Tetracycline and quinolone antibiotics",
+          "level": "caution",
+          "effect": "Calcium in dairy protein binds these antibiotics and reduces absorption. Ask your pharmacist how far apart to take them.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Levothyroxine (thyroid medicine)",
+          "level": "caution",
+          "effect": "Calcium in dairy protein can reduce absorption. Take the medicine on an empty stomach, well apart from the shake.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Levodopa (Parkinson disease medicine)",
+          "level": "caution",
+          "effect": "Amino acids compete with levodopa for absorption and entry to the brain, which can weaken its effect. Ask the prescriber how to time protein around doses.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Other protein powders",
+          "level": "note",
+          "effect": "These do the same job. Count them toward one daily protein target instead of stacking them.",
+          "matches_ids": [
+            "casein-protein",
+            "plant-protein"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "Anyone with a milk protein allergy (lactose-free isolate is not safe for them)",
+        "People with chronic kidney disease who are not on dialysis, unless a clinician agrees, because protein is often restricted"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "At least 20 g of protein per 25–30 g scoop",
+      "Whey isolate or concentrate listed first, with no \"protein blend\" that hides the split",
+      "No added glycine, taurine or creatine counted as protein",
+      "Third-party tested (NSF Certified for Sport or Informed Sport), with heavy metal results",
+      "Vanilla or unflavored if metals concern you, since chocolate powders have tested higher"
+    ],
+    "references": [
+      {
+        "id": "morton-2018",
+        "citation": "Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. Br J Sports Med. 2018;52(6):376–384.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+      },
+      {
+        "id": "naclerio-2016",
+        "citation": "Naclerio F, Larumbe-Zabala E. Effects of whey protein alone or as part of a multi-ingredient formulation on strength, fat-free mass, or lean body mass in resistance-trained individuals: a meta-analysis. Sports Med. 2016;46(1):125–137.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26403469/"
+      },
+      {
+        "id": "whey-2019",
+        "citation": "Whey protein supplementation during resistance training and lean body mass, fat mass and strength: a meta-analysis of 21 randomized trials. Food Funct. 2019.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31041966/"
+      },
+      {
+        "id": "tang-2009",
+        "citation": "Tang JE, et al. Ingestion of whey hydrolysate, casein, or soy protein isolate: effects on mixed muscle protein synthesis at rest and following resistance exercise in young men. J Appl Physiol. 2009;107(3):987–992.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19589961/"
+      },
+      {
+        "id": "trommelen-2023",
+        "citation": "Trommelen J, et al. The anabolic response to protein ingestion during recovery from exercise has no upper limit in magnitude and duration in vivo in humans. Cell Rep Med. 2023;4(12):101324.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38118410/"
+      },
+      {
+        "id": "herreman-2020",
+        "citation": "Herreman L, et al. Comprehensive overview of the quality of plant- and animal-sourced proteins based on the digestible indispensable amino acid score. Food Sci Nutr. 2020;8(10):5379–5391.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33133540/"
+      },
+      {
+        "id": "consumer-reports-2025",
+        "citation": "Consumer Reports. Protein powders and shakes contain high levels of lead. October 2025.",
+        "url": "https://www.consumerreports.org/lead/protein-powders-and-shakes-contain-high-levels-of-lead-a4206364640/"
+      }
+    ]
+  },
+  {
+    "id": "casein-protein",
+    "name": "Casein Protein",
+    "aliases": [
+      "Micellar casein",
+      "Calcium caseinate",
+      "Night-time protein"
+    ],
+    "categories": [
+      "muscle"
+    ],
+    "primary_tags": [
+      "Muscle Building",
+      "Protein Source"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "sample",
+    "proven_uses": [
+      {
+        "use": "Raising overnight muscle protein synthesis",
+        "finding": "In young men who trained in the evening, 40 g of casein before sleep raised overnight muscle protein synthesis by about 22% compared with placebo. A later study using 30 g found no increase, so dose seems to matter.",
+        "strength": "Moderate",
+        "refs": [
+          "res-2012",
+          "trommelen-2018"
+        ]
+      },
+      {
+        "use": "Supporting muscle and strength as part of total protein",
+        "finding": "Protein supplements as a group modestly improve gains from lifting. In a head-to-head test after exercise, casein and whey gave a similar overall muscle-building response.",
+        "strength": "Moderate",
+        "refs": [
+          "morton-2018",
+          "reitelseder-2011"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Casein at night builds more muscle than other protein",
+        "reality": "Long-term evidence is thin. The benefit in training studies may come from eating more total protein, not from casein or bedtime itself.",
+        "refs": [
+          "snijders-2019"
+        ]
+      },
+      {
+        "use": "Preventing muscle loss overnight",
+        "reality": "Muscle breakdown overnight is normal and is replaced by daytime meals. It is not a problem that must be solved with a shake.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Casein is the slow protein in milk. It thickens in the stomach and releases amino acids for hours, which suits long gaps without food, such as sleep.",
+      "physiology": "Micellar casein clots in stomach acid, which slows gastric emptying and gives a lower but longer rise in blood amino acids than whey. It supplies all essential amino acids, though with less leucine than whey, and supports muscle protein synthesis through mTORC1.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No direct vascular effect at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "mTOR signaling",
+          "effect": "Leucine triggers muscle protein synthesis, with a slower and flatter rise than whey."
+        },
+        {
+          "pathway": "Structural protein synthesis",
+          "effect": "Provides a prolonged supply of essential amino acids."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Micellar casein",
+        "rating": "Top-Tier",
+        "bioavailability": "High; digested slowly over several hours",
+        "why": "The intact, natural form and the one that gives the slow release people buy casein for.",
+        "refs": []
+      },
+      {
+        "rank": 2,
+        "form": "Milk protein isolate",
+        "rating": "Good",
+        "bioavailability": "High; about 80% casein and 20% whey",
+        "why": "Combines both proteins and is often cheaper. A good all-purpose option.",
+        "refs": [
+          "trommelen-2023"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Calcium or sodium caseinate",
+        "rating": "Situational",
+        "bioavailability": "High, but digested faster than micellar casein",
+        "why": "Complete protein that mixes well, but it loses much of the slow-release advantage.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Casein hydrolysate",
+        "rating": "Situational",
+        "bioavailability": "High; digested quickly",
+        "why": "Pre-digesting it removes the slow release, so there is little reason to pay extra.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "30–40 g per serving. Pre-sleep studies that worked generally used about 40 g.",
+      "food": "With or without food",
+      "timing_notes": "About 30 minutes before bed if you train in the evening or fall short on protein. Otherwise use it at any time.",
+      "schedule": [
+        {
+          "slot": "Evening",
+          "dose": "30–40 g",
+          "note": "About 30 minutes before bed."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Fullness or bloating, because it is thick and slow to digest",
+        "Constipation or gas in some people"
+      ],
+      "upper_limit": "No official upper limit for healthy adults.",
+      "interactions": [
+        {
+          "with": "Tetracycline and quinolone antibiotics",
+          "level": "caution",
+          "effect": "Calcium in dairy protein binds these antibiotics and reduces absorption. Ask your pharmacist how far apart to take them.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Levothyroxine (thyroid medicine)",
+          "level": "caution",
+          "effect": "Calcium in dairy protein can reduce absorption. Take the medicine on an empty stomach, well apart from the shake.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Levodopa (Parkinson disease medicine)",
+          "level": "caution",
+          "effect": "Amino acids compete with levodopa for absorption and entry to the brain, which can weaken its effect. Ask the prescriber how to time protein around doses.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Other protein powders",
+          "level": "note",
+          "effect": "These do the same job. Count them toward one daily protein target instead of stacking them.",
+          "matches_ids": [
+            "plant-protein"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "Anyone with a milk protein allergy",
+        "People with chronic kidney disease who are not on dialysis, unless a clinician agrees, because protein is often restricted"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "Micellar casein listed as the first ingredient, not caseinate",
+      "At least 24 g of protein per serving",
+      "Few added gums if thick shakes upset your stomach",
+      "Third-party tested, with heavy metal results"
+    ],
+    "references": [
+      {
+        "id": "res-2012",
+        "citation": "Res PT, et al. Protein ingestion before sleep improves postexercise overnight recovery. Med Sci Sports Exerc. 2012;44(8):1560–1569.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22330017/"
+      },
+      {
+        "id": "trommelen-2018",
+        "citation": "Trommelen J, et al. Casein ingestion before sleep (30 g, with or without free leucine) and overnight muscle protein synthesis.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28536184/"
+      },
+      {
+        "id": "snijders-2019",
+        "citation": "Snijders T, et al. The impact of pre-sleep protein ingestion on the skeletal muscle adaptive response to exercise in humans: an update. Front Nutr. 2019;6:17.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6415027/"
+      },
+      {
+        "id": "reitelseder-2011",
+        "citation": "Reitelseder S, et al. Whey and casein labeled with L-[1-13C]leucine and muscle protein synthesis: effect of resistance exercise and protein ingestion. Am J Physiol Endocrinol Metab. 2011;300(1):E231–E242.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21045172/"
+      },
+      {
+        "id": "morton-2018",
+        "citation": "Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. Br J Sports Med. 2018;52(6):376–384.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+      },
+      {
+        "id": "trommelen-2023",
+        "citation": "Trommelen J, et al. The anabolic response to protein ingestion during recovery from exercise has no upper limit in magnitude and duration in vivo in humans. Cell Rep Med. 2023;4(12):101324.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38118410/"
+      }
+    ]
+  },
+  {
+    "id": "plant-protein",
+    "name": "Plant Protein",
+    "aliases": [
+      "Soy protein",
+      "Pea protein",
+      "Rice protein",
+      "Vegan protein"
+    ],
+    "categories": [
+      "muscle",
+      "health"
+    ],
+    "primary_tags": [
+      "Muscle Building",
+      "Protein Source",
+      "Heart Health"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "sample",
+    "proven_uses": [
+      {
+        "use": "Building strength as well as animal protein",
+        "finding": "A 2025 meta-analysis of randomized trials found no significant difference between plant and animal protein for muscle strength. Animal protein had a small edge for muscle mass (SMD 0.20), but soy matched milk protein.",
+        "strength": "Moderate",
+        "refs": [
+          "reid-mccann-2025"
+        ]
+      },
+      {
+        "use": "Muscle thickness from pea protein",
+        "finding": "In 161 men training for 12 weeks, 25 g of pea protein twice daily increased biceps thickness more than placebo and about as much as whey. Strength gains did not differ between groups. A pea protein maker helped fund the trial.",
+        "strength": "Limited",
+        "refs": [
+          "babault-2015"
+        ]
+      },
+      {
+        "use": "Small LDL cholesterol reduction (soy)",
+        "finding": "In the 46 trials reviewed by the FDA, about 25 g of soy protein per day lowered LDL by roughly 4.8 mg/dL. European regulators judged that cause and effect was not established for isolated soy protein.",
+        "strength": "Moderate",
+        "refs": [
+          "blanco-mejia-2019"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Soy lowers testosterone in men",
+        "reality": "A meta-analysis found that neither soy protein nor isoflavones changed testosterone or estrogen in men, at any dose or duration studied.",
+        "refs": [
+          "reed-2021"
+        ]
+      },
+      {
+        "use": "Plant protein is useless for muscle because it is incomplete",
+        "reality": "Lower leucine or lysine can be offset with a slightly larger serving, soy, or a pea and rice blend.",
+        "refs": [
+          "reid-mccann-2025"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Plant proteins give muscle the same amino acids as dairy, but often less leucine or too little of one essential amino acid. A bigger serving or a mix of plants fills the gap.",
+      "physiology": "Pea protein is limited by methionine and cysteine, and rice protein by lysine, so a blend covers both. Soy is close to complete. Lower leucine and digestibility give a smaller mTORC1 signal per gram than whey, which a larger dose can compensate for.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No direct vascular effect at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "mTOR signaling",
+          "effect": "Leucine triggers muscle protein synthesis, but there is less of it per gram than in whey."
+        },
+        {
+          "pathway": "Structural protein synthesis",
+          "effect": "Supplies essential amino acids; blends cover the gaps of single plants."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Soy protein isolate",
+        "rating": "Top-Tier",
+        "bioavailability": "High; DIAAS about 90",
+        "why": "The best-studied plant option, and it matches milk protein for muscle mass in pooled trials.",
+        "refs": [
+          "reid-mccann-2025",
+          "herreman-2020"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Pea and rice blend",
+        "rating": "Top-Tier",
+        "bioavailability": "Good; each covers the amino acid the other lacks",
+        "why": "The best soy-free choice. Direct long-term trials of blends are few.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Pea protein isolate",
+        "rating": "Good",
+        "bioavailability": "Moderate to good; DIAAS about 66–82 depending on the source",
+        "why": "One 12-week trial supports it. Low in methionine and cysteine.",
+        "refs": [
+          "babault-2015",
+          "herreman-2020"
+        ]
+      },
+      {
+        "rank": 4,
+        "form": "Rice protein alone",
+        "rating": "Situational",
+        "bioavailability": "Low; DIAAS about 37, limited by lysine",
+        "why": "Needs a large serving to match other proteins. Better inside a blend.",
+        "refs": [
+          "herreman-2020"
+        ]
+      },
+      {
+        "rank": 5,
+        "form": "Collagen sold as muscle protein",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Absorbed, but contains no tryptophan and little leucine",
+        "why": "Not a plant protein, though often shelved beside it. It is a poor choice for building muscle.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "25–40 g per serving, as needed to reach about 1.6 g/kg of total protein per day.",
+      "food": "With or without food",
+      "timing_notes": "Timing is flexible. Aim for the higher end of the range with pea or rice.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "25–40 g",
+          "note": "Use it at the meal or snack that is lowest in protein."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Gas or bloating, especially with pea protein or added fibers and gums",
+        "High sodium in some pea and soy isolates"
+      ],
+      "upper_limit": "No official upper limit for healthy adults. Heavy metals are the more practical limit for heavy daily use.",
+      "interactions": [
+        {
+          "with": "Levothyroxine (thyroid medicine)",
+          "level": "caution",
+          "effect": "Soy can reduce absorption. Take the medicine on an empty stomach, well apart from the shake.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Levodopa (Parkinson disease medicine)",
+          "level": "caution",
+          "effect": "Amino acids compete with levodopa for absorption and entry to the brain, which can weaken its effect. Ask the prescriber how to time protein around doses.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "Anyone allergic to soy, or to peanuts or other legumes if using pea protein, unless an allergist agrees",
+        "People with chronic kidney disease who are not on dialysis, unless a clinician agrees, because protein is often restricted"
+      ],
+      "cycling": "No need to cycle. Rotating brands or protein sources limits exposure to any one contaminant."
+    },
+    "quality_checklist": [
+      "Published heavy metal results for the exact lot. In 2025 Consumer Reports found about nine times more lead in plant powders than in dairy ones, on average",
+      "Soy isolate, or a pea and rice blend, with the amounts shown",
+      "At least 20 g of protein per serving",
+      "Full amino acid profile on the label, ideally with 2.5 g or more of leucine",
+      "Vanilla or unflavored, since chocolate powders have tested higher for metals"
+    ],
+    "references": [
+      {
+        "id": "reid-mccann-2025",
+        "citation": "Reid-McCann RJ, et al. Effect of plant versus animal protein on muscle mass, strength, physical performance, and sarcopenia: a systematic review and meta-analysis of randomized controlled trials. Nutr Rev. 2025.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39813010/"
+      },
+      {
+        "id": "babault-2015",
+        "citation": "Babault N, et al. Pea proteins oral supplementation promotes muscle thickness gains during resistance training: a double-blind, randomized, placebo-controlled clinical trial vs. whey protein. J Int Soc Sports Nutr. 2015;12:3.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25628520/"
+      },
+      {
+        "id": "blanco-mejia-2019",
+        "citation": "Blanco Mejia S, et al. A meta-analysis of 46 studies identified by the FDA demonstrates that soy protein decreases circulating LDL and total cholesterol concentrations in adults. J Nutr. 2019;149(6):968–981.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31006811/"
+      },
+      {
+        "id": "reed-2021",
+        "citation": "Reed KE, et al. Neither soy nor isoflavone intake affects male reproductive hormones: an expanded and updated meta-analysis of clinical studies. Reprod Toxicol. 2021;100:60–67.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33383165/"
+      },
+      {
+        "id": "herreman-2020",
+        "citation": "Herreman L, et al. Comprehensive overview of the quality of plant- and animal-sourced proteins based on the digestible indispensable amino acid score. Food Sci Nutr. 2020;8(10):5379–5391.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33133540/"
+      },
+      {
+        "id": "consumer-reports-2025",
+        "citation": "Consumer Reports. Protein powders and shakes contain high levels of lead. October 2025.",
+        "url": "https://www.consumerreports.org/lead/protein-powders-and-shakes-contain-high-levels-of-lead-a4206364640/"
+      }
+    ]
+  },
+  {
+    "id": "essential-amino-acids",
+    "name": "Essential Amino Acids (EAA)",
+    "aliases": [
+      "EAA",
+      "EAAs",
+      "Free-form amino acids"
+    ],
+    "categories": [
+      "muscle"
+    ],
+    "primary_tags": [
+      "Muscle Building"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "sample",
+    "proven_uses": [
+      {
+        "use": "Stimulating muscle protein synthesis",
+        "finding": "The ISSN position stand reports that free-form EAAs stimulate muscle protein synthesis more than the same amount of intact protein. The effect starts at 1.5–3 g and levels off at about 15–18 g. Several of its authors have financial ties to EAA products.",
+        "strength": "Moderate",
+        "refs": [
+          "ferrando-2023"
+        ]
+      },
+      {
+        "use": "Preserving function in older or anabolically resistant adults",
+        "finding": "The same position stand concludes that EAAs can improve functional outcomes in these groups even without exercise.",
+        "strength": "Limited",
+        "refs": [
+          "ferrando-2023"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Extra muscle for people who already eat enough protein",
+        "reality": "Long-term evidence of more muscle is weak. Protein foods and powders already contain EAAs, usually at a lower price.",
+        "refs": [
+          "morton-2018"
+        ]
+      },
+      {
+        "use": "Drinking EAAs through the workout prevents muscle loss",
+        "reality": "Not needed if you ate protein within a few hours of training. It is most reasonable when training fasted or when eating is difficult.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Your body cannot make nine of the amino acids that muscle needs. EAA powders provide just those nine, ready to absorb, with few calories. That signals muscle to build and supplies the parts.",
+      "physiology": "Free amino acids need no digestion, so they peak in blood faster than intact protein. Leucine activates mTORC1 while the other eight prevent any one amino acid from limiting synthesis, which is the key advantage over BCAAs.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No direct vascular effect at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "mTOR signaling",
+          "effect": "Leucine-rich mixtures strongly trigger muscle protein synthesis."
+        },
+        {
+          "pathway": "Structural protein synthesis",
+          "effect": "Supplies all nine essential amino acids, so synthesis can be sustained."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Full-spectrum EAA with about 40% leucine",
+        "rating": "Top-Tier",
+        "bioavailability": "Very high; absorbed quickly with no digestion",
+        "why": "Contains all nine essentials, with the leucine share used in studies of older adults.",
+        "refs": [
+          "ferrando-2023"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Whole protein (whey) as the EAA source",
+        "rating": "Good",
+        "bioavailability": "High; about half of whey is EAAs",
+        "why": "Slower but cheaper, more filling, and backed by many more training studies.",
+        "refs": [
+          "morton-2018"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "EAA blends that are mostly BCAAs",
+        "rating": "Situational",
+        "bioavailability": "High, but short on the other six amino acids",
+        "why": "Often just BCAAs with a token amount of the rest. Check that lysine and threonine are present in gram amounts.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Proprietary EAA blends with hidden amounts",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Cannot be judged",
+        "why": "Without individual amounts you cannot tell whether the dose is useful.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "6–15 g per serving, containing 2–3 g of leucine.",
+      "food": "With or without food",
+      "timing_notes": "Most useful around fasted training or between low-protein meals. There is little reason to take it with a protein-rich meal.",
+      "schedule": [
+        {
+          "slot": "Pre-Workout",
+          "dose": "6–15 g",
+          "note": "Useful if you train fasted. Skip it if you have eaten protein in the last few hours."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Nausea or stomach upset with large doses on an empty stomach",
+        "Bitter taste"
+      ],
+      "upper_limit": "No official upper limit. The muscle-building effect levels off at about 15–18 g per dose.",
+      "interactions": [
+        {
+          "with": "Levodopa (Parkinson disease medicine)",
+          "level": "caution",
+          "effect": "Amino acids compete with levodopa for absorption and entry to the brain, which can weaken its effect. Ask the prescriber how to time protein around doses.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Protein powders and BCAAs",
+          "level": "note",
+          "effect": "Protein already contains these amino acids, so taking both adds cost more than benefit.",
+          "matches_ids": [
+            "bcaa"
+          ],
+          "matches_tags": [
+            "Protein Source"
+          ]
+        }
+      ],
+      "who_should_avoid": [
+        "People with phenylketonuria (PKU), because EAAs contain phenylalanine",
+        "People with maple syrup urine disease, because EAAs contain BCAAs",
+        "People with advanced kidney or liver disease, unless a clinician agrees"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "Amount of each of the nine amino acids is listed",
+      "2–3 g of leucine per serving",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)",
+      "Sweeteners you tolerate, since powders are heavily flavored"
+    ],
+    "references": [
+      {
+        "id": "ferrando-2023",
+        "citation": "Ferrando AA, et al. International Society of Sports Nutrition position stand: essential amino acid supplementation on skeletal muscle and performance. J Int Soc Sports Nutr. 2023;20(1):2263409.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37800468/"
+      },
+      {
+        "id": "morton-2018",
+        "citation": "Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. Br J Sports Med. 2018;52(6):376–384.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+      },
+      {
+        "id": "wolfe-2017",
+        "citation": "Wolfe RR. Branched-chain amino acids and muscle protein synthesis in humans: myth or reality? J Int Soc Sports Nutr. 2017;14:30.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5568273/"
+      }
+    ]
+  },
+  {
+    "id": "bcaa",
+    "name": "BCAAs",
+    "aliases": [
+      "Branched-chain amino acids",
+      "Leucine, isoleucine and valine"
+    ],
+    "categories": [
+      "muscle"
+    ],
+    "primary_tags": [
+      "Muscle Building"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "sample",
+    "proven_uses": [
+      {
+        "use": "Slightly less soreness and muscle-damage markers after hard exercise",
+        "finding": "A 2024 meta-analysis of 18 studies found lower creatine kinase right after exercise and at 72 hours, plus less soreness. An overview of reviews rated the soreness effect as small and found no benefit for recovery of muscle performance.",
+        "strength": "Moderate",
+        "refs": [
+          "salem-2024",
+          "bcaa-overview-2024"
+        ]
+      },
+      {
+        "use": "Hepatic encephalopathy in people with cirrhosis (medical use)",
+        "finding": "A Cochrane review of 16 trials (827 people) found that oral or intravenous BCAAs improved this brain complication of liver disease, without a clear effect on survival. This is treatment under medical care, not self-care.",
+        "strength": "Moderate",
+        "refs": [
+          "gluud-2017"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Building muscle",
+        "reality": "BCAAs alone cannot sustain muscle building because six other essential amino acids are missing. Reviews find no convincing benefit for size or strength when protein intake is adequate.",
+        "refs": [
+          "wolfe-2017",
+          "plotkin-2021"
+        ]
+      },
+      {
+        "use": "Protecting muscle during fasted training or dieting",
+        "reality": "Enough total protein does this job better. BCAAs contain calories, so they also break a strict fast.",
+        "refs": [
+          "plotkin-2021"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "BCAAs include leucine, the signal that tells muscle to grow. But a signal is not enough: without the other six essential amino acids, there is little to build with.",
+      "physiology": "Leucine activates mTORC1, but with only three amino acids supplied, the rest must come from muscle breakdown, which limits net gain. Unlike most amino acids, BCAAs are used largely by muscle instead of the liver. In cirrhosis they may help muscle clear ammonia.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No direct vascular effect at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "mTOR signaling",
+          "effect": "Leucine triggers the growth signal, but only briefly and incompletely without the other amino acids."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "BCAAs from complete protein (whey, food)",
+        "rating": "Top-Tier",
+        "bioavailability": "High",
+        "why": "About a quarter of whey protein is BCAAs, delivered with the other amino acids needed to use them.",
+        "refs": [
+          "wolfe-2017"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Full EAA powder",
+        "rating": "Good",
+        "bioavailability": "Very high",
+        "why": "Includes all three BCAAs plus the six missing essentials. A better buy if you want a drink during training.",
+        "refs": [
+          "wolfe-2017"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "BCAA powder, 2:1:1 ratio",
+        "rating": "Situational",
+        "bioavailability": "Very high",
+        "why": "The ratio used in most studies. It may ease soreness slightly but does not replace protein.",
+        "refs": [
+          "salem-2024"
+        ]
+      },
+      {
+        "rank": 4,
+        "form": "High-leucine BCAA (8:1:1 and similar)",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "High, but unbalanced",
+        "why": "More leucine is marketing here. There is no good evidence that it beats 2:1:1.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "5–10 g per day in soreness studies, often for several days before and after hard exercise.",
+      "food": "With or without food",
+      "timing_notes": "If you use them for soreness, take them daily around hard sessions. Skip them if you already eat enough protein.",
+      "schedule": [
+        {
+          "slot": "Pre-Workout",
+          "dose": "5–10 g",
+          "note": "Around hard or unfamiliar training."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Nausea or stomach upset",
+        "Fatigue or poor coordination with very large doses"
+      ],
+      "upper_limit": "No official upper limit for supplements.",
+      "interactions": [
+        {
+          "with": "Levodopa (Parkinson disease medicine)",
+          "level": "caution",
+          "effect": "Amino acids compete with levodopa for absorption and entry to the brain, which can weaken its effect. Ask the prescriber how to time protein around doses.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Protein powders",
+          "level": "note",
+          "effect": "Whey, casein and plant proteins already contain BCAAs, so adding more has little benefit.",
+          "matches_ids": [],
+          "matches_tags": [
+            "Protein Source"
+          ]
+        },
+        {
+          "with": "Diabetes medicines",
+          "level": "caution",
+          "effect": "BCAAs can affect insulin release and blood sugar. Monitor glucose if you use them.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with maple syrup urine disease, who cannot break BCAAs down",
+        "People with ALS, because of past safety concerns in trials",
+        "People with liver disease, except under medical care"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "2:1:1 ratio with gram amounts of each amino acid",
+      "No proprietary blend",
+      "Vegan (fermented) source stated if that matters to you",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "salem-2024",
+        "citation": "Salem A, et al. Attenuating muscle damage biomarkers and muscle soreness after an exercise-induced muscle damage with branched-chain amino acid (BCAA) supplementation: a systematic review and meta-analysis with meta-regression. Sports Med Open. 2024;10:42.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38625669/"
+      },
+      {
+        "id": "bcaa-overview-2024",
+        "citation": "Branched-chain amino acids supplementation and post-exercise recovery: an overview of systematic reviews. 2024.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38241335/"
+      },
+      {
+        "id": "wolfe-2017",
+        "citation": "Wolfe RR. Branched-chain amino acids and muscle protein synthesis in humans: myth or reality? J Int Soc Sports Nutr. 2017;14:30.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5568273/"
+      },
+      {
+        "id": "plotkin-2021",
+        "citation": "Plotkin DL, et al. Isolated leucine and branched-chain amino acid supplementation for enhancing muscular strength and hypertrophy: a narrative review. Int J Sport Nutr Exerc Metab. 2021;31(3):292–301.",
+        "url": "https://doi.org/10.1123/ijsnem.2020-0356"
+      },
+      {
+        "id": "gluud-2017",
+        "citation": "Gluud LL, et al. Branched-chain amino acids for people with hepatic encephalopathy. Cochrane Database Syst Rev. 2017;CD001939.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481897/"
+      }
+    ]
+  },
+  {
+    "id": "hmb",
+    "name": "HMB",
+    "aliases": [
+      "Beta-hydroxy-beta-methylbutyrate",
+      "HMB-FA",
+      "Calcium HMB",
+      "CaHMB"
+    ],
+    "categories": [
+      "muscle",
+      "health"
+    ],
+    "primary_tags": [
+      "Muscle Building"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "sample",
+    "proven_uses": [
+      {
+        "use": "Preserving muscle in older adults",
+        "finding": "A meta-analysis of 7 trials in people aged 65 and over found slightly more muscle mass with HMB. A 2025 analysis of 21 trials in people over 50 suggests that 3 g per day for more than 12 weeks works best. Adding HMB to exercise gave little or no extra benefit in several reviews.",
+        "strength": "Moderate",
+        "refs": [
+          "wu-2015",
+          "hmb-2025",
+          "courel-2019"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Building muscle in trained lifters",
+        "reality": "Meta-analyses find no meaningful effect on strength or body composition in trained or competitive athletes, or in young adults who lift.",
+        "refs": [
+          "sanchez-2018",
+          "jakubowski-2020"
+        ]
+      },
+      {
+        "use": "Steroid-like gains",
+        "reality": "A few studies reported dramatic results that independent groups have not reproduced. Pooled evidence shows trivial effects.",
+        "refs": [
+          "jakubowski-2020"
+        ]
+      },
+      {
+        "use": "Preventing muscle loss during bed rest or dieting",
+        "reality": "Plausible and studied in small trials, but not settled. Enough protein and some resistance work come first.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "HMB is what your body makes from a small share of the leucine you eat. It nudges muscle to build slightly more and break down slightly less, which matters mainly when muscle is being lost.",
+      "physiology": "About 5% of leucine is converted to HMB. It activates mTORC1 and appears to reduce protein breakdown by the ubiquitin-proteasome system. It may also support the muscle cell membrane as a precursor for cholesterol synthesis.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No direct vascular effect at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "mTOR signaling",
+          "effect": "Modestly stimulates muscle protein synthesis."
+        },
+        {
+          "pathway": "Structural protein synthesis",
+          "effect": "May slow muscle protein breakdown, tipping the balance toward keeping muscle."
+        },
+        {
+          "pathway": "Cell membrane integrity",
+          "effect": "May supply raw material for cholesterol in muscle cell membranes."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Calcium HMB (CaHMB)",
+        "rating": "Top-Tier",
+        "bioavailability": "High; absorbed fastest when dissolved in water",
+        "why": "Used in most trials, cheap and stable. A 2024 crossover study found it more bioavailable than the free acid.",
+        "refs": [
+          "hmb-pk-2024"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "HMB free acid (HMB-FA)",
+        "rating": "Good",
+        "bioavailability": "Disputed; better in 2011 and 2015 studies, worse in 2024",
+        "why": "Costs more. Human studies conflict, and neither form has proved better for muscle.",
+        "refs": [
+          "fuller-2011",
+          "hmb-pk-2024"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Leucine or whey instead of HMB",
+        "rating": "Situational",
+        "bioavailability": "Only about 5% of leucine becomes HMB",
+        "why": "You would need about 60 g of leucine to make 3 g of HMB. Even so, protein is the better first purchase for most lifters.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Underdosed HMB in pre-workout blends",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Absorbed, but far below 3 g",
+        "why": "Blends often contain 1 g or less, which trials do not support.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "3 g per day, usually split into 3 doses of 1 g.",
+      "food": "With or without food",
+      "timing_notes": "Take it daily. Studies showing a benefit in older adults generally ran for 12 weeks or more.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "1 g",
+          "note": "With breakfast."
+        },
+        {
+          "slot": "With Meals",
+          "dose": "1 g",
+          "note": "With lunch."
+        },
+        {
+          "slot": "Evening",
+          "dose": "1 g",
+          "note": "With dinner."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Well tolerated at 3 g per day in trials",
+        "Occasional mild stomach upset"
+      ],
+      "upper_limit": "No official upper limit. Most safety data are for 3 g per day.",
+      "interactions": [
+        {
+          "with": "Leucine-rich supplements",
+          "level": "note",
+          "effect": "HMB is made from leucine and works on the same pathway, so benefits are unlikely to add up.",
+          "matches_ids": [
+            "bcaa",
+            "essential-amino-acids"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "3 g of HMB per day at the labelled serving",
+      "States whether it is calcium HMB or free acid",
+      "Counts the calcium it adds if you also take a calcium supplement",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "wu-2015",
+        "citation": "Wu H, et al. Effect of beta-hydroxy-beta-methylbutyrate supplementation on muscle loss in older adults: a systematic review and meta-analysis. Arch Gerontol Geriatr. 2015;61(2):168–175.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26169182/"
+      },
+      {
+        "id": "hmb-2025",
+        "citation": "HMB supplementation and muscle health in adults over 50: a systematic review and meta-analysis of 21 randomized trials. Front Nutr. 2025;12:1522287.",
+        "url": "https://www.frontiersin.org/articles/10.3389/fnut.2025.1522287/full"
+      },
+      {
+        "id": "courel-2019",
+        "citation": "Courel-Ibáñez J, et al. Supplementation with HMB in addition to exercise in adults aged 50 to 80: a systematic review. Nutrients. 2019.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6769498/"
+      },
+      {
+        "id": "sanchez-2018",
+        "citation": "Sanchez-Martinez J, et al. Effects of beta-hydroxy-beta-methylbutyrate supplementation on strength and body composition in trained and competitive athletes: a meta-analysis of randomized controlled trials. J Sci Med Sport. 2018;21(7):727–735.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29249685/"
+      },
+      {
+        "id": "jakubowski-2020",
+        "citation": "Jakubowski JS, et al. Supplementation with the leucine metabolite HMB does not improve resistance exercise-induced changes in body composition or strength in young subjects: a systematic review and meta-analysis. Nutrients. 2020;12(5):1523.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7285233/"
+      },
+      {
+        "id": "fuller-2011",
+        "citation": "Fuller JC Jr, et al. Free acid gel form of HMB improves HMB clearance from plasma in human subjects compared with the calcium HMB salt. Br J Nutr. 2011;105(3):367–372.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21134325/"
+      },
+      {
+        "id": "hmb-pk-2024",
+        "citation": "Superior bioavailability of the calcium salt form of HMB compared with the free acid form. Amino Acids. 2024.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38564019/"
+      }
     ]
   }
 ]

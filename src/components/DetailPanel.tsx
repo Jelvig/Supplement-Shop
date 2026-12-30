@@ -154,7 +154,10 @@ export function DetailPanel({ item, actions, onClose }: { item: Supplement; acti
                     {f.rank}. {f.form}
                   </p>
                   <p>{f.bioavailability}.</p>
-                  <p className="text-soft">{f.why}</p>
+                  <p className="text-soft">
+                    {f.why}
+                    {cite(f.refs)}
+                  </p>
                 </div>
               </li>
             ))}

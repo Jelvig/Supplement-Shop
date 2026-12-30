@@ -58,6 +58,7 @@ export const supplementSchema = z
           rating: z.enum(FORM_RATINGS),
           bioavailability: text,
           why: text,
+          refs: z.array(slug),
         }),
       )
       .min(1),
@@ -127,7 +128,7 @@ export const supplementSchema = z
 
     const refIds = s.references.map((r) => r.id);
     if (new Set(refIds).size !== refIds.length) issue(['references'], 'contains duplicate ids');
-    for (const key of ['proven_uses', 'anecdotal_uses'] as const) {
+    for (const key of ['proven_uses', 'anecdotal_uses', 'best_forms'] as const) {
       s[key].forEach((u, i) =>
         u.refs.forEach((r) => {
           if (!refIds.includes(r)) issue([key, i, 'refs'], `unknown reference "${r}"`);
