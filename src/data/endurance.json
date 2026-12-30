@@ -1,1 +1,2039 @@
-[]
+[
+  {
+    "id": "l-citrulline",
+    "name": "L-Citrulline",
+    "aliases": [
+      "Citrulline malate",
+      "CitMal",
+      "CM"
+    ],
+    "categories": [
+      "endurance",
+      "muscle",
+      "health"
+    ],
+    "primary_tags": [
+      "Vasodilator",
+      "Endurance",
+      "Heart Health"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "More reps when lifting",
+        "finding": "A 2021 meta-analysis of 8 studies (137 people) found that 6–8 g of citrulline malate before lifting added about 3 reps, or 6%, across a whole session. A broader 2026 meta-analysis of 30 trials also found a small benefit, but rated the certainty low to very low.",
+        "strength": "Moderate",
+        "refs": [
+          "varvik-2021",
+          "wang-2026"
+        ]
+      },
+      {
+        "use": "Less soreness after training",
+        "finding": "A 2020 meta-analysis of 13 studies found that exercise felt a little easier and soreness was lower at 24 hours, but not at 72 hours.",
+        "strength": "Limited",
+        "refs": [
+          "rhim-2020"
+        ]
+      },
+      {
+        "use": "Lowering blood pressure in middle-aged and older adults",
+        "finding": "A 2025 meta-analysis covering citrulline and watermelon (415 participants) found drops of about 4 mmHg systolic and 2.5 mmHg diastolic.",
+        "strength": "Moderate",
+        "refs": [
+          "luo-2025"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Better running or cycling endurance",
+        "reality": "Two meta-analyses found no significant benefit for time to exhaustion, time trials or oxygen use in healthy adults.",
+        "refs": [
+          "harnden-2023",
+          "viribay-2022"
+        ]
+      },
+      {
+        "use": "Bigger strength gains",
+        "reality": "A meta-analysis of 4 studies in trained lifters found no improvement in strength.",
+        "refs": [
+          "aguiar-2022"
+        ]
+      },
+      {
+        "use": "Helping mild erectile dysfunction",
+        "reality": "In a single-blind study of 24 men, 1.5 g per day improved erection hardness in half of them, against 8% on placebo. It is promising but small, and the authors noted that prescription drugs work better.",
+        "refs": [
+          "cormio-2011"
+        ]
+      },
+      {
+        "use": "A bigger pump means more growth",
+        "reality": "More blood flow during a session has not been shown to add muscle over time.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Your kidneys turn citrulline into arginine, which your body uses to make nitric oxide, a signal that relaxes blood vessels. It raises blood arginine better than swallowing arginine does. The result can be a fuller pump and sometimes a few extra reps.",
+      "physiology": "Citrulline avoids breakdown by arginase in the gut and liver, is absorbed, and is converted to arginine mainly in the kidneys. That supplies endothelial nitric oxide synthase and raises cyclic GMP, which relaxes vascular smooth muscle.",
+      "vascular_effect": {
+        "type": "vasodilator",
+        "note": "Vasodilator. It raises arginine, which your blood vessels use to make nitric oxide."
+      },
+      "pathways": [
+        {
+          "pathway": "Nitric oxide & blood flow",
+          "effect": "Raises arginine, the raw material for nitric oxide, which widens blood vessels."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "L-citrulline (free form)",
+        "rating": "Top-Tier",
+        "bioavailability": "High; raises blood arginine more than arginine itself",
+        "why": "All of the dose is citrulline, so labels are easy to compare. Best choice for blood pressure and general use.",
+        "refs": [
+          "schwedhelm-2008"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Citrulline malate 2:1, ratio verified",
+        "rating": "Good",
+        "bioavailability": "High; about 55–60% of the weight is citrulline",
+        "why": "The form used in most lifting studies. Malate has no proven benefit of its own, and tests have found products that miss their stated ratio.",
+        "refs": [
+          "varvik-2021",
+          "gough-2021"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Watermelon juice",
+        "rating": "Situational",
+        "bioavailability": "Good, but a low dose per glass",
+        "why": "A pleasant source. Matching trial doses takes a lot of juice and sugar.",
+        "refs": [
+          "luo-2025"
+        ]
+      },
+      {
+        "rank": 4,
+        "form": "L-arginine, or blends that hide the citrulline dose",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Low; much of the arginine is broken down in the gut and liver",
+        "why": "Arginine is the less efficient route to the same goal, and undisclosed blends are often underdosed.",
+        "refs": [
+          "schwedhelm-2008"
+        ]
+      }
+    ],
+    "typical_dosage": {
+      "range": "6–8 g of citrulline malate or about 4–6 g of L-citrulline before lifting. For blood pressure, 3–6 g of L-citrulline per day.",
+      "food": "With or without food",
+      "timing_notes": "Take it about 60 minutes before training.",
+      "schedule": [
+        {
+          "slot": "Pre-Workout",
+          "dose": "6–8 g citrulline malate",
+          "note": "Or 4–6 g of plain L-citrulline, about an hour before."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Generally well tolerated",
+        "Stomach upset at high doses",
+        "Lightheadedness if your blood pressure is already low"
+      ],
+      "upper_limit": "No official upper limit. Trials have used up to 12 g of citrulline malate in a single dose.",
+      "interactions": [
+        {
+          "with": "Nitrate heart medicines (such as nitroglycerin)",
+          "level": "avoid",
+          "effect": "Both act through nitric oxide, so blood pressure could fall too far.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Erectile dysfunction medicines (such as sildenafil)",
+          "level": "caution",
+          "effect": "Blood-pressure-lowering effects can add up. Ask your prescriber first.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Blood pressure medicines",
+          "level": "caution",
+          "effect": "May add to the blood-pressure-lowering effect. Monitor your readings.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Caffeine",
+          "level": "note",
+          "effect": "In one trial of 35 lifters, adding citrulline malate to caffeine gave no benefit beyond caffeine alone.",
+          "matches_ids": [
+            "caffeine"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with very low blood pressure",
+        "People with a urea cycle disorder, unless prescribed by a specialist",
+        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "States grams of L-citrulline, or the citrulline-to-malate ratio",
+      "At least 6 g of citrulline malate or 4 g of L-citrulline per serving",
+      "No hidden amounts in a \"pump blend\"",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "varvik-2021",
+        "citation": "Vårvik FT, et al. Acute effect of citrulline malate on repetition performance during strength training: a systematic review and meta-analysis. Int J Sport Nutr Exerc Metab. 2021;31(4):350–358.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34010809/"
+      },
+      {
+        "id": "wang-2026",
+        "citation": "Wang X, et al. Effects of citrulline malate supplementation on exercise performance: a systematic review and three-level meta-analysis. Nutrients. 2026;18(12):1881.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42356270/"
+      },
+      {
+        "id": "rhim-2020",
+        "citation": "Rhim HC, et al. Effect of citrulline on post-exercise rating of perceived exertion, muscle soreness, and blood lactate levels: a systematic review and meta-analysis. J Sport Health Sci. 2020;9(6):553–561.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33308806/"
+      },
+      {
+        "id": "luo-2025",
+        "citation": "Luo P, et al. Does L-citrulline supplementation and watermelon intake reduce blood pressure in middle-aged and older adults? A systematic review and meta-analysis of randomized controlled trials. Clin Nutr ESPEN. 2025;69:653–664.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40789388/"
+      },
+      {
+        "id": "harnden-2023",
+        "citation": "Harnden CS, et al. Effects of citrulline on endurance performance in young healthy adults: a systematic review and meta-analysis. J Int Soc Sports Nutr. 2023;20(1):2209056.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37155582/"
+      },
+      {
+        "id": "viribay-2022",
+        "citation": "Viribay A, et al. Effects of citrulline supplementation on different aerobic exercise performance outcomes: a systematic review and meta-analysis. Nutrients. 2022;14(17):3479.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36079738/"
+      },
+      {
+        "id": "aguiar-2022",
+        "citation": "Aguiar AF, Casonatto J. Effects of citrulline malate supplementation on muscle strength in resistance-trained adults: a systematic review and meta-analysis of randomized controlled trials. J Diet Suppl. 2022;19(6):772–790.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34176406/"
+      },
+      {
+        "id": "cormio-2011",
+        "citation": "Cormio L, et al. Oral L-citrulline supplementation improves erection hardness in men with mild erectile dysfunction. Urology. 2011;77(1):119–122.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21195829/"
+      },
+      {
+        "id": "schwedhelm-2008",
+        "citation": "Schwedhelm E, et al. Pharmacokinetic and pharmacodynamic properties of oral L-citrulline and L-arginine: impact on nitric oxide metabolism. Br J Clin Pharmacol. 2008;65(1):51–59.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17662090/"
+      },
+      {
+        "id": "gough-2021",
+        "citation": "Gough LA, et al. A critical review of citrulline malate supplementation and exercise performance. Eur J Appl Physiol. 2021;121(12):3283–3295.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34417881/"
+      },
+      {
+        "id": "haugen-2023",
+        "citation": "Haugen ME, et al. Effect of isolated and combined ingestion of caffeine and citrulline malate on resistance exercise and jumping performance: a randomized double-blind placebo-controlled crossover study. Eur J Nutr. 2023;62(7):2963–2975.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37450275/"
+      }
+    ]
+  },
+  {
+    "id": "beetroot-nitrate",
+    "name": "Beetroot & Nitrate",
+    "aliases": [
+      "Beetroot juice",
+      "Beet juice",
+      "Dietary nitrate",
+      "Inorganic nitrate",
+      "Nitrates"
+    ],
+    "categories": [
+      "endurance",
+      "health"
+    ],
+    "primary_tags": [
+      "Vasodilator",
+      "Endurance",
+      "Heart Health"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Longer time to exhaustion in recreational exercisers",
+        "finding": "A 2025 umbrella review of 20 meta-analyses (2,672 people) found small improvements in time to exhaustion, muscular endurance and peak power. Benefits were clearer with at least 6 mmol (372 mg) per day for more than 3 days.",
+        "strength": "Moderate",
+        "refs": [
+          "poon-2025"
+        ]
+      },
+      {
+        "use": "More reps with weights",
+        "finding": "A 2026 meta-analysis found that beetroot nitrate improved the number of reps people could complete, with no clear gain in maximal strength.",
+        "strength": "Moderate",
+        "refs": [
+          "lin-2026"
+        ]
+      },
+      {
+        "use": "Lowering systolic blood pressure",
+        "finding": "In 11 trials of 349 people with hypertension, 200–800 mg of nitrate per day from beetroot juice lowered clinic systolic pressure by about 5 mmHg. Diastolic and 24-hour readings did not change, and certainty was low.",
+        "strength": "Moderate",
+        "refs": [
+          "gronroos-2024"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "An edge for highly trained athletes",
+        "reality": "A 2026 meta-analysis of 45 trials in 659 athletes found no significant benefit. An expert panel agreed that the effect shrinks as aerobic fitness rises.",
+        "refs": [
+          "xie-2026",
+          "shannon-2022"
+        ]
+      },
+      {
+        "use": "Any beet product will do",
+        "reality": "Many beet powders and capsules supply little nitrate. In a test of 50 supplements, most daily portions held less than a serving of fresh beetroot.",
+        "refs": [
+          "brzezinska-2023"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Beets are rich in nitrate. Bacteria in your mouth turn it into nitrite, and your body turns that into nitric oxide, which widens blood vessels and helps muscles use oxygen more efficiently.",
+      "physiology": "Swallowed nitrate is concentrated in saliva, reduced to nitrite by oral bacteria, then converted to nitric oxide, especially when oxygen is low. This lowers the oxygen cost of moderate exercise and may improve contraction in fast-twitch fibers.",
+      "vascular_effect": {
+        "type": "vasodilator",
+        "note": "Vasodilator. Nitrate becomes nitric oxide, which relaxes blood vessels."
+      },
+      "pathways": [
+        {
+          "pathway": "Nitric oxide & blood flow",
+          "effect": "Provides a route to nitric oxide that does not depend on arginine."
+        },
+        {
+          "pathway": "Mitochondrial function",
+          "effect": "May lower the oxygen needed for a given amount of work."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Concentrated beetroot shot with stated nitrate",
+        "rating": "Top-Tier",
+        "bioavailability": "High; about 400 mg of nitrate per shot in leading products",
+        "why": "The best-studied form, in a small volume with a known dose.",
+        "refs": [
+          "shannon-2022",
+          "poon-2025"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Beetroot juice or nitrate-rich greens (arugula, spinach)",
+        "rating": "Good",
+        "bioavailability": "High, but the amount varies",
+        "why": "Cheap and nutritious. Nitrate in plain juice varies by season, and homemade juice lost all of its nitrate after 3 days at room temperature.",
+        "refs": [
+          "bescos-2023"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Nitrate salts (potassium or sodium nitrate)",
+        "rating": "Situational",
+        "bioavailability": "High",
+        "why": "Precise doses without the beet taste, but easy to overdo and not suited to casual use.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Beet powders and capsules with no nitrate listed",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Often too little nitrate to matter",
+        "why": "You cannot tell whether you are getting an effective dose. Even the strongest of 50 products tested gave only 169 mg a day.",
+        "refs": [
+          "brzezinska-2023"
+        ]
+      }
+    ],
+    "typical_dosage": {
+      "range": "8–16 mmol of nitrate (about 500–1,000 mg) before exercise, or 4–16 mmol daily for several days.",
+      "food": "With or without food",
+      "timing_notes": "Take the last dose 2–4 hours before exercise. Avoid antibacterial mouthwash that day, because it kills the bacteria that activate nitrate.",
+      "schedule": [
+        {
+          "slot": "Pre-Workout",
+          "dose": "500–800 mg nitrate",
+          "note": "About 2–3 hours before. That is 1–2 concentrated shots."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Pink or red urine and stools, which is harmless",
+        "Stomach upset, especially from concentrated shots"
+      ],
+      "upper_limit": "The European acceptable daily intake is 3.7 mg of nitrate per kg (about 260 mg for a 70 kg adult), which performance doses exceed. An expert panel considered single doses up to about 16 mmol safe, but said long-term use needs more study.",
+      "interactions": [
+        {
+          "with": "Nitrate heart medicines (such as nitroglycerin)",
+          "level": "avoid",
+          "effect": "Both act through nitric oxide, so blood pressure could fall too far.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Erectile dysfunction medicines (such as sildenafil)",
+          "level": "caution",
+          "effect": "Blood-pressure-lowering effects can add up. Ask your prescriber first.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Blood pressure medicines",
+          "level": "caution",
+          "effect": "May add to the blood-pressure-lowering effect. Monitor your readings.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Antibacterial mouthwash (chlorhexidine)",
+          "level": "note",
+          "effect": "Impairs the mouth bacteria that turn nitrate into nitrite, so the effect may be lost.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People prone to calcium oxalate kidney stones, because beets are high in oxalate",
+        "People with very low blood pressure",
+        "Infants, who are sensitive to nitrate",
+        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+      ],
+      "cycling": "No need to cycle. Use it for key sessions or for a few days before an event."
+    },
+    "quality_checklist": [
+      "States nitrate in mg or mmol per serving",
+      "At least 370 mg (6 mmol) of nitrate per day at the suggested use",
+      "Concentrated juice rather than plain beet powder",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "poon-2025",
+        "citation": "Poon ET, et al. Dietary nitrate supplementation and exercise performance: an umbrella review of 20 published systematic reviews with meta-analyses. Sports Med. 2025;55(5):1213–1231.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40085422/"
+      },
+      {
+        "id": "lin-2026",
+        "citation": "Lin R, et al. Effects of beetroot-derived nitrate on resistance exercise performance: a three-level meta-analysis and exploratory load-response analysis. Front Nutr. 2026;13:2024798.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43157291/"
+      },
+      {
+        "id": "gronroos-2024",
+        "citation": "Grönroos R, et al. Effects of beetroot juice on blood pressure in hypertension according to European Society of Hypertension guidelines: a systematic review and meta-analysis. Nutr Metab Cardiovasc Dis. 2024;34(10):2240–2256.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39069465/"
+      },
+      {
+        "id": "xie-2026",
+        "citation": "Xie Y, et al. Dietary nitrate supplementation and exercise performance in athletes: a systematic review and meta-analysis of randomised controlled trials. Sports (Basel). 2026;14(10):466.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42931603/"
+      },
+      {
+        "id": "shannon-2022",
+        "citation": "Shannon OM, et al. Dietary inorganic nitrate as an ergogenic aid: an expert consensus derived via the modified Delphi technique. Sports Med. 2022;52(10):2537–2558.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35604567/"
+      },
+      {
+        "id": "brzezinska-2023",
+        "citation": "Brzezińska-Rojek J, et al. Antioxidant capacity, nitrite and nitrate content in beetroot-based dietary supplements. Foods. 2023;12(5):1017.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36900534/"
+      },
+      {
+        "id": "bescos-2023",
+        "citation": "Bescos R, et al. Content of nitrate and nitrite in commercial and self-made beetroot juices and the effect of storage temperature. Food Sci Nutr. 2023;11(10):6376–6383.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37823101/"
+      },
+      {
+        "id": "bescos-2025",
+        "citation": "Bescos R, et al. The comparative effect of propolis and chlorhexidine mouthwash on oral nitrite-producing bacteria and blood pressure regulation. J Oral Microbiol. 2025;17(1):2439636.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39691165/"
+      }
+    ]
+  },
+  {
+    "id": "beta-alanine",
+    "name": "Beta-Alanine",
+    "aliases": [
+      "β-alanine",
+      "CarnoSyn"
+    ],
+    "categories": [
+      "endurance",
+      "muscle"
+    ],
+    "primary_tags": [
+      "pH Buffer",
+      "Endurance"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Hard efforts lasting about 1 to 10 minutes",
+        "finding": "A meta-analysis of 40 studies (1,461 people) found a small overall benefit, larger in tests that run to exhaustion within 0.5–10 minutes. The ISSN reports the clearest effects at 1 to 4 minutes.",
+        "strength": "Moderate",
+        "refs": [
+          "saunders-2017",
+          "trexler-2015"
+        ]
+      },
+      {
+        "use": "Performance in trained young men",
+        "finding": "A 2024 meta-analysis of 18 studies (331 men) found a small to moderate benefit for maximal efforts, clearest at 4 to 10 minutes and at 5.6–6.4 g per day.",
+        "strength": "Moderate",
+        "refs": [
+          "georgiou-2024"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Repeated short sprints",
+        "reality": "A 2026 meta-analysis of 17 trials found no benefit for repeated-sprint performance or fatigue.",
+        "refs": [
+          "liang-2026"
+        ]
+      },
+      {
+        "use": "The tingling means it is working",
+        "reality": "Tingling is a harmless nerve effect of a large single dose. It says nothing about performance, which depends on weeks of build-up.",
+        "refs": [
+          "trexler-2015"
+        ]
+      },
+      {
+        "use": "Taking it right before training matters",
+        "reality": "Benefits come from filling muscle carnosine over at least 2 to 4 weeks. A single pre-workout scoop does not do that.",
+        "refs": [
+          "trexler-2015"
+        ]
+      },
+      {
+        "use": "Combining it with creatine works better",
+        "reality": "A 2026 network meta-analysis found no added benefit over creatine alone.",
+        "refs": [
+          "bai-2026"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Beta-alanine builds up a compound called carnosine in your muscles. Carnosine soaks up the acid that makes muscles burn during hard efforts, so you can keep going a little longer.",
+      "physiology": "Beta-alanine supply limits how fast muscle can make carnosine. Four weeks at 4–6 g per day raises muscle carnosine and with it the buffering of hydrogen ions inside the cell. Tingling comes from activation of sensory nerve receptors in the skin.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No known effect on blood vessels. The skin tingling is a nerve effect, not a change in blood flow."
+      },
+      "pathways": [
+        {
+          "pathway": "Acid buffering",
+          "effect": "Raises muscle carnosine, which buffers acid inside muscle cells."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Sustained-release beta-alanine",
+        "rating": "Top-Tier",
+        "bioavailability": "High; raised muscle carnosine by about 50% in one trial",
+        "why": "Causes much less tingling, so full daily doses are easier to take. In one trial it was the only form that beat placebo for carnosine.",
+        "refs": [
+          "varanoske-2019"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Plain powder in small split doses",
+        "rating": "Good",
+        "bioavailability": "High",
+        "why": "Cheaper and used in most studies. Keep single doses to about 1.6 g or less to limit tingling.",
+        "refs": [
+          "trexler-2015"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Carnosine supplements",
+        "rating": "Situational",
+        "bioavailability": "Broken down in the gut and blood into beta-alanine and histidine",
+        "why": "A costlier way to deliver beta-alanine.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Pre-workouts with 1–2 g, used only on training days",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Absorbed, but far too little in total",
+        "why": "You get the tingle without the carnosine build-up.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "4–6 g per day for at least 4 weeks, split into doses of 1.6 g or less unless sustained-release.",
+      "food": "With food",
+      "timing_notes": "Daily use matters, not timing. Taking it with meals makes it easier to split.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "1.6 g",
+          "note": "With breakfast."
+        },
+        {
+          "slot": "With Meals",
+          "dose": "1.6 g",
+          "note": "With lunch."
+        },
+        {
+          "slot": "Evening",
+          "dose": "1.6 g",
+          "note": "With dinner."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Tingling or prickling of the skin, which is harmless and fades",
+        "A small rise in the liver enzyme ALT, within the normal range, in pooled data"
+      ],
+      "upper_limit": "No official upper limit. A 2019 risk assessment covering 101 human studies found tingling to be the only reported side effect.",
+      "interactions": [
+        {
+          "with": "Taurine",
+          "level": "note",
+          "effect": "They share a transporter, but pooled human data show no drop in muscle taurine at normal doses.",
+          "matches_ids": [
+            "taurine"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Sodium bicarbonate",
+          "level": "note",
+          "effect": "They buffer acid in different places. One meta-analysis found that the pair helped where neither did alone.",
+          "matches_ids": [
+            "sodium-bicarbonate"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People who find the tingling distressing",
+        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+      ],
+      "cycling": "No need to cycle. Muscle carnosine falls slowly over weeks after you stop."
+    },
+    "quality_checklist": [
+      "3.2–6.4 g per day at the labelled use",
+      "Sustained-release if you dislike tingling",
+      "Dose stated separately, not hidden in a pre-workout blend",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "saunders-2017",
+        "citation": "Saunders B, et al. β-alanine supplementation to improve exercise capacity and performance: a systematic review and meta-analysis. Br J Sports Med. 2017;51(8):658–669.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27797728/"
+      },
+      {
+        "id": "trexler-2015",
+        "citation": "Trexler ET, et al. International Society of Sports Nutrition position stand: beta-alanine. J Int Soc Sports Nutr. 2015;12:30.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26175657/"
+      },
+      {
+        "id": "georgiou-2024",
+        "citation": "Georgiou GD, et al. Effect of beta-alanine supplementation on maximal intensity exercise in trained young male individuals: a systematic review and meta-analysis. Int J Sport Nutr Exerc Metab. 2024;34(6):397–412.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39032921/"
+      },
+      {
+        "id": "liang-2026",
+        "citation": "Liang W, et al. No ergogenic effect of β-alanine on repeated sprint ability: a systematic review and multilevel meta-analysis of randomized controlled trials. Front Nutr. 2026;13:1818755.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41971372/"
+      },
+      {
+        "id": "bai-2026",
+        "citation": "Bai X, Xu T. Effects of combined versus single supplementation of creatine and beta-alanine on aerobic and anaerobic performance: a systematic review and network meta-analysis. J Int Soc Sports Nutr. 2026;23(1):2695133.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42384726/"
+      },
+      {
+        "id": "curran-bowen-2024",
+        "citation": "Curran-Bowen T, et al. Sodium bicarbonate and beta-alanine supplementation: is combining both better than either alone? A systematic review and meta-analysis. Biol Sport. 2024;41(3):79–87.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38952910/"
+      },
+      {
+        "id": "dolan-2019",
+        "citation": "Dolan E, et al. A systematic risk assessment and meta-analysis on the use of oral β-alanine supplementation. Adv Nutr. 2019;10(3):452–463.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30980076/"
+      },
+      {
+        "id": "varanoske-2019",
+        "citation": "Varanoske AN, et al. Comparison of sustained-release and rapid-release β-alanine formulations on changes in skeletal muscle carnosine and histidine content and isometric performance following a muscle-damaging protocol. Amino Acids. 2019;51(1):49–60.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30003336/"
+      }
+    ]
+  },
+  {
+    "id": "sodium-bicarbonate",
+    "name": "Sodium Bicarbonate",
+    "aliases": [
+      "Baking soda",
+      "Bicarb",
+      "NaHCO3"
+    ],
+    "categories": [
+      "endurance"
+    ],
+    "primary_tags": [
+      "pH Buffer",
+      "Endurance"
+    ],
+    "evidence_tier": "Tier A (Strong Human RCTs)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "High-intensity efforts from about 30 seconds to 12 minutes",
+        "finding": "The ISSN concludes that 0.2–0.5 g/kg improves high-intensity cycling, running, swimming, rowing and combat sports. An umbrella review of moderate- to high-quality meta-analyses agrees for efforts of about 45 seconds to 8 minutes.",
+        "strength": "Strong",
+        "refs": [
+          "issn-2021",
+          "grgic-umbrella-2021"
+        ]
+      },
+      {
+        "use": "More reps to failure",
+        "finding": "A meta-analysis found a small to moderate gain in muscular endurance, with no effect on maximal strength.",
+        "strength": "Moderate",
+        "refs": [
+          "grgic-2020"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Long, steady endurance",
+        "reality": "In 11 trials of continuous running, the benefit was negligible once stomach-related dropouts and publication bias were accounted for. Men appeared to benefit more.",
+        "refs": [
+          "miller-2025"
+        ]
+      },
+      {
+        "use": "\"Alkalizing\" your body for health",
+        "reality": "Your lungs and kidneys tightly control blood acidity. Large daily doses for unproven health claims have caused life-threatening poisoning.",
+        "refs": [
+          "inokuchi-2026"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "This is ordinary baking soda. Taken before a hard effort, it makes your blood slightly less acidic, which helps pull acid out of working muscles. It works well for short, brutal efforts, if your stomach can take it.",
+      "physiology": "Bicarbonate raises blood pH and buffering capacity. The steeper gradient speeds the export of hydrogen ions and lactate from muscle, delaying the acid build-up linked to fatigue. Muscle takes up little bicarbonate directly.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No direct effect on blood vessels, but the large sodium load can raise blood pressure in sensitive people."
+      },
+      "pathways": [
+        {
+          "pathway": "Acid buffering",
+          "effect": "Raises blood bicarbonate, which draws acid out of working muscle."
+        },
+        {
+          "pathway": "Ion channels & electrolytes",
+          "effect": "Delivers a large sodium load, which also holds on to water."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Mini-tablets in a carbohydrate hydrogel",
+        "rating": "Top-Tier",
+        "bioavailability": "High; peaks sooner than capsules",
+        "why": "In a small resting trial, it raised blood bicarbonate slightly more than capsules with far less stomach upset. It is expensive.",
+        "refs": [
+          "gough-2024"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Enteric-coated or gelatin capsules",
+        "rating": "Good",
+        "bioavailability": "High; peaks after about 2.5 hours",
+        "why": "Avoid the taste, and coated versions may be easier on the stomach. A full dose means many capsules.",
+        "refs": [
+          "winter-2026",
+          "gough-2024"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Plain baking soda in water, split over 2–3 hours",
+        "rating": "Good",
+        "bioavailability": "High",
+        "why": "Very cheap and just as real. Splitting the dose and taking it with a carb-rich snack helps the stomach.",
+        "refs": [
+          "winter-2026"
+        ]
+      },
+      {
+        "rank": 4,
+        "form": "One large dose of baking soda, untested, on race day",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "High, but often lost to the bathroom",
+        "why": "Stomach symptoms hit about 30% of people in running trials. Never try it first in competition.",
+        "refs": [
+          "miller-2025"
+        ]
+      }
+    ],
+    "typical_dosage": {
+      "range": "0.2–0.3 g per kg of body weight (14–21 g for a 70 kg person). More adds side effects, not benefit.",
+      "food": "With food",
+      "timing_notes": "Take it 60–180 minutes before the effort. Practice in training to find your own best timing.",
+      "schedule": [
+        {
+          "slot": "Pre-Workout",
+          "dose": "0.2–0.3 g/kg",
+          "note": "Split over 1–3 hours before key sessions, with a carb-rich snack and plenty of water."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Bloating, nausea, cramps and diarrhea, which are common",
+        "Belching",
+        "Short-term water retention"
+      ],
+      "upper_limit": "Do not exceed 0.3 g/kg in one dose. A 21 g dose contains about 5.7 g of sodium, more than twice the daily limit most guidelines advise. Massive doses have caused stomach rupture and death.",
+      "interactions": [
+        {
+          "with": "High blood pressure, heart failure or kidney disease medicines",
+          "level": "avoid",
+          "effect": "The sodium load can raise blood pressure and cause fluid retention.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Other medicines taken at the same time",
+          "level": "caution",
+          "effect": "It changes stomach acidity and urine pH, which can alter how many medicines are absorbed or cleared. Ask your pharmacist.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Beta-alanine",
+          "level": "note",
+          "effect": "They buffer acid in different places. One meta-analysis found that the pair helped where neither did alone.",
+          "matches_ids": [
+            "beta-alanine"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Caffeine",
+          "level": "note",
+          "effect": "Each helps a little on its own. Pooled trials show no clear advantage from combining them.",
+          "matches_ids": [
+            "caffeine"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Electrolyte products",
+          "level": "caution",
+          "effect": "Both add sodium. Count the total.",
+          "matches_ids": [
+            "electrolytes"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with high blood pressure, heart failure, kidney disease or a low-sodium diet",
+        "Anyone who has just eaten a very large meal, because gas can build up in a full stomach",
+        "Anyone pregnant or breastfeeding, because safety data are lacking"
+      ],
+      "cycling": "Use it only for key sessions or events, not daily."
+    },
+    "quality_checklist": [
+      "Pure sodium bicarbonate, with grams per serving stated",
+      "Food-grade baking soda is fine; do not use baking powder, which has other ingredients",
+      "For capsules, count how many make up 0.2–0.3 g/kg",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "issn-2021",
+        "citation": "Grgic J, et al. International Society of Sports Nutrition position stand: sodium bicarbonate and exercise performance. J Int Soc Sports Nutr. 2021;18(1):61.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34503527/"
+      },
+      {
+        "id": "grgic-umbrella-2021",
+        "citation": "Grgic J, et al. Effects of sodium bicarbonate supplementation on exercise performance: an umbrella review. J Int Soc Sports Nutr. 2021;18(1):71.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34794476/"
+      },
+      {
+        "id": "grgic-2020",
+        "citation": "Grgic J, et al. Effects of sodium bicarbonate supplementation on muscular strength and endurance: a systematic review and meta-analysis. Sports Med. 2020;50(7):1361–1375.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32096113/"
+      },
+      {
+        "id": "miller-2025",
+        "citation": "Miller LE, et al. Negligible benefit of oral single-dose sodium bicarbonate on continuous running performance: systematic review with meta-analysis of randomized, double-blind, placebo-controlled trials. J Int Soc Sports Nutr. 2025;22(1):2538606.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41416636/"
+      },
+      {
+        "id": "inokuchi-2026",
+        "citation": "Inokuchi R, et al. Severe metabolic alkalosis and hypernatremia induced by excessive sodium bicarbonate intake: a case report and literature review. Am J Emerg Med. 2026;103:45–49.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41650758/"
+      },
+      {
+        "id": "gough-2024",
+        "citation": "Gough LA, Sparks SA. The effects of a carbohydrate hydrogel system for the delivery of bicarbonate mini-tablets on acid-base buffering and gastrointestinal symptoms in resting well-trained male cyclists. Sports Med Open. 2024;10(1):17.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38356036/"
+      },
+      {
+        "id": "winter-2026",
+        "citation": "Winter IP, et al. Gastrointestinal symptoms associated with sodium bicarbonate supplementation protocols: a systematic review. Eur J Sport Sci. 2026;26(8):e70225.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42499192/"
+      },
+      {
+        "id": "curran-bowen-2024",
+        "citation": "Curran-Bowen T, et al. Sodium bicarbonate and beta-alanine supplementation: is combining both better than either alone? A systematic review and meta-analysis. Biol Sport. 2024;41(3):79–87.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38952910/"
+      },
+      {
+        "id": "liu-2026",
+        "citation": "Liu S, et al. Individual and combined effects of acute caffeine and sodium bicarbonate supplementation on exercise performance and metabolic responses: a Bayesian network meta-analysis of co-supplementation trials. Metabolites. 2026;16(9):658.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42783782/"
+      }
+    ]
+  },
+  {
+    "id": "electrolytes",
+    "name": "Electrolytes",
+    "aliases": [
+      "Sodium",
+      "Potassium",
+      "Salt tablets",
+      "Hydration mix",
+      "Oral rehydration solution",
+      "ORS"
+    ],
+    "categories": [
+      "endurance",
+      "health"
+    ],
+    "primary_tags": [
+      "Electrolyte",
+      "Endurance"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Holding on to the fluid you drink",
+        "finding": "In a trial of 72 men, an oral rehydration solution kept about 50% more fluid in the body at 2 hours than plain water. A regular sports drink did no better than water over 4 hours, and milk worked as well as the rehydration solution.",
+        "strength": "Moderate",
+        "refs": [
+          "maughan-2016"
+        ]
+      },
+      {
+        "use": "Rehydrating after heavy sweating",
+        "finding": "The American College of Sports Medicine advises replacing fluid and electrolyte losses after exercise, and says drinks with electrolytes and carbohydrate can beat water in some situations. Normal meals and water are often enough.",
+        "strength": "Moderate",
+        "refs": [
+          "acsm-2007"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Preventing muscle cramps",
+        "reality": "Marathon and ultra-trail runners who cramped had the same sodium levels and hydration as those who did not. They had more signs of muscle damage.",
+        "refs": [
+          "martinez-2022",
+          "martinez-2026"
+        ]
+      },
+      {
+        "use": "Making you faster",
+        "reality": "In a 72 km cycling time trial, 700 mg of sodium per hour made no difference in cool conditions.",
+        "refs": [
+          "cosgrove-2013"
+        ]
+      },
+      {
+        "use": "Salt tablets prevent low blood sodium",
+        "reality": "In an Ironman trial, extra sodium did not change blood sodium. Drinking too much is the main cause, so drink to thirst.",
+        "refs": [
+          "hewbutler-2006",
+          "nata-2017"
+        ]
+      },
+      {
+        "use": "Everyone needs a daily electrolyte drink",
+        "reality": "Most people already eat more sodium than recommended. Without heavy sweating or illness, water and food cover your needs.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Electrolytes are minerals that carry electrical charge, mainly sodium, potassium, magnesium and calcium. You lose them in sweat, especially sodium. Sodium also helps your body absorb water and keep it.",
+      "physiology": "Sodium and glucose are absorbed together in the small intestine and draw water in with them. Sodium keeps blood concentrated enough to limit urine losses, while potassium and magnesium support nerve signals and muscle contraction.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No direct effect in the short term. Regular high sodium intake raises blood pressure, while potassium tends to lower it."
+      },
+      "pathways": [
+        {
+          "pathway": "Ion channels & electrolytes",
+          "effect": "Replaces the minerals that nerves and muscles use to fire."
+        },
+        {
+          "pathway": "Cell hydration",
+          "effect": "Sodium helps the gut absorb water and the body retain it."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Oral rehydration solution (sodium plus a little glucose)",
+        "rating": "Top-Tier",
+        "bioavailability": "High; sodium and glucose speed each other's absorption",
+        "why": "Retains the most fluid of any purpose-made drink tested. Best after heavy sweat loss, vomiting or diarrhea.",
+        "refs": [
+          "maughan-2016"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Electrolyte powder with 300–1,000 mg of sodium",
+        "rating": "Good",
+        "bioavailability": "High",
+        "why": "Convenient for long, hot sessions. Pick the sodium level to match how heavily you sweat.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Standard sports drink",
+        "rating": "Situational",
+        "bioavailability": "High, but low in sodium",
+        "why": "Useful as fuel in long sessions because of the sugar. For fluid retention alone it did no better than water.",
+        "refs": [
+          "maughan-2016"
+        ]
+      },
+      {
+        "rank": 4,
+        "form": "\"Hydration\" waters and tablets with trace minerals",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Absorbed, but far too little",
+        "why": "A few milligrams of electrolytes do nothing. Check that sodium is in the hundreds of milligrams.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "For sessions over about 90 minutes or in high heat: roughly 300–600 mg of sodium per hour, more for very salty sweaters. Short sessions do not need it.",
+      "food": "With or without food",
+      "timing_notes": "Weigh yourself before and after a long session to learn your sweat rate. Gaining weight means you drank too much.",
+      "schedule": [
+        {
+          "slot": "Pre-Workout",
+          "dose": "300–600 mg sodium",
+          "note": "For long or hot sessions, then sip through exercise. Skip it on easy days."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Stomach upset or bloating from strong mixes",
+        "Water retention",
+        "Higher blood pressure with regular high sodium intake"
+      ],
+      "upper_limit": "Most guidelines advise under 2,300 mg of sodium per day from all sources, although heavy sweat losses raise your needs on that day. Do not take high-dose potassium without medical advice.",
+      "interactions": [
+        {
+          "with": "ACE inhibitors, ARBs and potassium-sparing diuretics",
+          "level": "avoid",
+          "effect": "These medicines raise blood potassium. Extra potassium can reach dangerous levels and affect the heart.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Blood pressure medicines",
+          "level": "caution",
+          "effect": "Extra sodium works against treatment.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Lithium",
+          "level": "caution",
+          "effect": "Sudden changes in sodium intake can change lithium levels.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Sodium bicarbonate",
+          "level": "caution",
+          "effect": "Both add sodium. Count the total.",
+          "matches_ids": [
+            "sodium-bicarbonate"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Glycerol",
+          "level": "note",
+          "effect": "Sodium is often paired with glycerol to hold more fluid before hot events. It adds to water weight.",
+          "matches_ids": [
+            "glycerol"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with high blood pressure, heart failure or kidney disease, unless a clinician agrees",
+        "Anyone on a low-sodium diet"
+      ],
+      "cycling": "No need to cycle. Match use to sweat losses."
+    },
+    "quality_checklist": [
+      "Sodium per serving stated, in the hundreds of milligrams",
+      "Potassium, magnesium and sugar amounts all listed",
+      "Little or no sugar for daily use, or a planned amount for long exercise",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "maughan-2016",
+        "citation": "Maughan RJ, et al. A randomized trial to assess the potential of different beverages to affect hydration status: development of a beverage hydration index. Am J Clin Nutr. 2016;103(3):717–723.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26702122/"
+      },
+      {
+        "id": "acsm-2007",
+        "citation": "Sawka MN, et al. American College of Sports Medicine position stand. Exercise and fluid replacement. Med Sci Sports Exerc. 2007;39(2):377–390.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17277604/"
+      },
+      {
+        "id": "nata-2017",
+        "citation": "McDermott BP, et al. National Athletic Trainers' Association position statement: fluid replacement for the physically active. J Athl Train. 2017;52(9):877–895.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28985128/"
+      },
+      {
+        "id": "martinez-2022",
+        "citation": "Martínez-Navarro I, et al. Muscle cramping in the marathon: dehydration and electrolyte depletion vs. muscle damage. J Strength Cond Res. 2022;36(6):1629–1635.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32796418/"
+      },
+      {
+        "id": "martinez-2026",
+        "citation": "Martinez-Navarro I, et al. Muscle cramping in ultra-trail: dehydration and electrolyte depletion versus muscle damage. J Strength Cond Res. 2026;40(8):e894–e900.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42172290/"
+      },
+      {
+        "id": "cosgrove-2013",
+        "citation": "Cosgrove SD, Black KE. Sodium supplementation has no effect on endurance performance during a cycling time-trial in cool conditions: a randomised cross-over trial. J Int Soc Sports Nutr. 2013;10:30.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23731903/"
+      },
+      {
+        "id": "hewbutler-2006",
+        "citation": "Hew-Butler TD, et al. Sodium supplementation is not required to maintain serum sodium concentrations during an Ironman triathlon. Br J Sports Med. 2006;40(3):255–259.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16505084/"
+      }
+    ]
+  },
+  {
+    "id": "taurine",
+    "name": "Taurine",
+    "aliases": [
+      "2-aminoethanesulfonic acid",
+      "L-taurine"
+    ],
+    "categories": [
+      "endurance",
+      "health"
+    ],
+    "primary_tags": [
+      "Vasodilator",
+      "Endurance",
+      "Heart Health",
+      "Cell Volumizer"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Endurance performance",
+        "finding": "A 2018 meta-analysis of 10 studies found a small to moderate benefit from 1–6 g, with a single dose working as well as longer use. Most were small lab studies.",
+        "strength": "Moderate",
+        "refs": [
+          "waldron-2018"
+        ]
+      },
+      {
+        "use": "Blood pressure and metabolic health",
+        "finding": "A 2024 meta-analysis of 25 trials (1,024 people) found lower systolic pressure (4 mmHg), fasting glucose (6 mg/dL) and triglycerides (18 mg/dL).",
+        "strength": "Moderate",
+        "refs": [
+          "tzang-2024"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Slowing aging",
+        "reality": "Interest came from the idea that taurine falls with age. A 2025 study in Science found that blood taurine stayed the same or rose with age in three human groups, and called it an unreliable marker of aging.",
+        "refs": [
+          "fernandez-2025"
+        ]
+      },
+      {
+        "use": "It is the stimulant in energy drinks",
+        "reality": "Taurine is not a stimulant. The energy comes from caffeine, and trials of the pair cannot show what taurine adds.",
+        "refs": [
+          "he-2026"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Taurine is an amino acid found in meat and fish and stored in muscle, heart and brain. It helps cells control water and calcium. It is not a stimulant, despite its place in energy drinks.",
+      "physiology": "Taurine acts as an osmolyte and supports calcium handling in muscle and heart cells. It also forms bile salts and stabilizes mitochondria. Lower sympathetic activity and better vessel relaxation are the proposed reasons for its effect on blood pressure.",
+      "vascular_effect": {
+        "type": "vasodilator",
+        "note": "Mild vasodilator. It lowers blood pressure slightly in pooled trials, more gently than citrulline or nitrate."
+      },
+      "pathways": [
+        {
+          "pathway": "Cell hydration",
+          "effect": "Acts as an osmolyte that helps cells hold water."
+        },
+        {
+          "pathway": "Ion channels & electrolytes",
+          "effect": "Helps regulate calcium inside muscle and heart cells."
+        },
+        {
+          "pathway": "Nitric oxide & blood flow",
+          "effect": "May help vessels relax, which fits the small fall in blood pressure."
+        },
+        {
+          "pathway": "Antioxidant defense",
+          "effect": "Supports mitochondria and limits oxidative stress."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Taurine powder",
+        "rating": "Top-Tier",
+        "bioavailability": "High; blood levels peak within about 1–2 hours",
+        "why": "Very cheap, nearly tasteless and easy to dose in grams.",
+        "refs": []
+      },
+      {
+        "rank": 2,
+        "form": "Taurine capsules",
+        "rating": "Good",
+        "bioavailability": "Same compound as the powder",
+        "why": "Equally good, with more pills per dose.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Food (shellfish, dark poultry meat, fish)",
+        "rating": "Situational",
+        "bioavailability": "High, but well under 1 g per day from most diets",
+        "why": "Healthy sources, though below trial doses.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Energy drinks as a taurine source",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Absorbed well, but bundled with caffeine and often sugar",
+        "why": "You get a stimulant along with it. Plain taurine is cheaper and cleaner.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "1–3 g per day, or 1–6 g before endurance exercise.",
+      "food": "With or without food",
+      "timing_notes": "For exercise, take it 1–2 hours before. A single dose was as effective as longer use.",
+      "schedule": [
+        {
+          "slot": "Pre-Workout",
+          "dose": "1–3 g",
+          "note": "One to two hours before. On rest days, take it with any meal."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Well tolerated in trials",
+        "Occasional mild stomach upset"
+      ],
+      "upper_limit": "A risk assessment found strong evidence of safety up to 3 g per day in supplements. Higher doses have been used in short trials.",
+      "interactions": [
+        {
+          "with": "Blood pressure medicines",
+          "level": "caution",
+          "effect": "May add slightly to the blood-pressure-lowering effect.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Diabetes medicines",
+          "level": "note",
+          "effect": "May lower blood sugar slightly.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Lithium",
+          "level": "caution",
+          "effect": "Taurine may affect how the kidneys clear lithium. Ask your prescriber.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Beta-alanine",
+          "level": "note",
+          "effect": "They share a transporter, but pooled human data show no drop in muscle taurine at normal doses.",
+          "matches_ids": [
+            "beta-alanine"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with leukemia or another blood cancer, unless their care team agrees. A 2025 lab study found that aggressive myeloid leukemia cells use taurine as fuel. Whether supplements matter is unknown",
+        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "Plain taurine with grams per serving stated",
+      "At least 1 g per serving",
+      "No added caffeine unless you want it",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "waldron-2018",
+        "citation": "Waldron M, et al. The effects of an oral taurine dose and supplementation period on endurance exercise performance in humans: a meta-analysis. Sports Med. 2018;48(5):1247–1253.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29546641/"
+      },
+      {
+        "id": "tzang-2024",
+        "citation": "Tzang CC, et al. Taurine reduces the risk for metabolic syndrome: a systematic review and meta-analysis of randomized controlled trials. Nutr Diabetes. 2024;14(1):29.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38755142/"
+      },
+      {
+        "id": "fernandez-2025",
+        "citation": "Fernandez ME, et al. Is taurine an aging biomarker? Science. 2025;388(6751):eadl2116.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40472098/"
+      },
+      {
+        "id": "he-2026",
+        "citation": "He B, et al. Effects of caffeine-taurine co-supplementation on exercise performance: a systematic review and meta-analysis. Nutrients. 2026;18(20):3434.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42943005/"
+      },
+      {
+        "id": "shao-2008",
+        "citation": "Shao A, Hathcock JN. Risk assessment for the amino acids taurine, L-glutamine and L-arginine. Regul Toxicol Pharmacol. 2008;50(3):376–399.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18325648/"
+      },
+      {
+        "id": "sharma-2025",
+        "citation": "Sharma S, et al. Taurine from tumour niche drives glycolysis to promote leukaemogenesis. Nature. 2025;644(8075):263–272.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40369079/"
+      },
+      {
+        "id": "dolan-2019",
+        "citation": "Dolan E, et al. A systematic risk assessment and meta-analysis on the use of oral β-alanine supplementation. Adv Nutr. 2019;10(3):452–463.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30980076/"
+      }
+    ]
+  },
+  {
+    "id": "cordyceps",
+    "name": "Cordyceps",
+    "aliases": [
+      "Cordyceps militaris",
+      "Cordyceps sinensis",
+      "Ophiocordyceps sinensis",
+      "Cs-4",
+      "Caterpillar fungus"
+    ],
+    "categories": [
+      "endurance"
+    ],
+    "primary_tags": [
+      "Endurance"
+    ],
+    "evidence_tier": "Tier C (Preliminary/Anecdotal)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Fitness markers in older or untrained adults",
+        "finding": "In a pilot trial of 20 adults aged 50 to 75, 1 g per day of Cs-4 for 12 weeks raised the exercise intensity at which lactate builds up by about 10%. Maximal oxygen uptake did not change.",
+        "strength": "Limited",
+        "refs": [
+          "chen-2010"
+        ]
+      },
+      {
+        "use": "Tolerating high-intensity exercise",
+        "finding": "In 28 young adults, 4 g per day of a mushroom blend showed no significant benefit after 1 week. In the 10 who continued to 3 weeks, maximal oxygen uptake improved.",
+        "strength": "Limited",
+        "refs": [
+          "hirsch-2017"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Boosting endurance in trained athletes",
+        "reality": "Five weeks at 3 g per day did nothing for 22 trained cyclists. A formula with cordyceps and rhodiola also failed in a separate trial of 17 cyclists.",
+        "refs": [
+          "parcell-2004",
+          "earnest-2004"
+        ]
+      },
+      {
+        "use": "Reliable benefits from Cordyceps militaris",
+        "reality": "A 2026 review found inconsistent results from small trials, many of them unregistered or using mixed ingredients.",
+        "refs": [
+          "jedrejko-2026"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Cordyceps is a fungus used in traditional Chinese medicine. It is sold as a natural endurance booster. A few small studies hint at a benefit for older or less-trained people, but trained athletes have seen none.",
+      "physiology": "Cordycepin and adenosine-like compounds are proposed to affect AMPK signaling and energy production. After a normal dose, cordycepin in human blood stays very low, so it is unclear whether effects seen in cells apply to people.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No blood vessel effect is established in humans."
+      },
+      "pathways": [
+        {
+          "pathway": "Mitochondrial function",
+          "effect": "Proposed to support energy production; shown mainly in animals and cells."
+        },
+        {
+          "pathway": "Glucose & AMPK signaling",
+          "effect": "Cordycepin activates AMPK in lab studies."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Cordyceps militaris fruiting body extract with stated cordycepin",
+        "rating": "Situational",
+        "bioavailability": "Low; blood levels of cordycepin stay very small",
+        "why": "Can be grown and standardized, and has some of the more recent human research.",
+        "refs": [
+          "panossian-2026",
+          "jedrejko-2026"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Cs-4 (fermented mycelium)",
+        "rating": "Situational",
+        "bioavailability": "Not well characterized",
+        "why": "The form with the older trials, which gave mixed results.",
+        "refs": [
+          "chen-2010",
+          "parcell-2004"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Wild \"caterpillar fungus\"",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Not established",
+        "why": "Extremely expensive, often counterfeited, and known to accumulate arsenic. Not needed for any proven benefit.",
+        "refs": [
+          "ma-2025"
+        ]
+      },
+      {
+        "rank": 4,
+        "form": "Mycelium grown on grain, sold as \"full spectrum\"",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Diluted by leftover grain starch",
+        "why": "Much of the powder can be rice or oats rather than mushroom.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "1–4 g per day in trials. No dose is established.",
+      "food": "With food",
+      "timing_notes": "Trials that saw a benefit ran for 3 to 12 weeks. Single doses are not supported.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "1–3 g",
+          "note": "Take it daily with breakfast."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Mild stomach upset",
+        "Dry mouth"
+      ],
+      "upper_limit": "No official upper limit. Trials lasted up to 12 weeks.",
+      "interactions": [
+        {
+          "with": "Blood thinners",
+          "level": "caution",
+          "effect": "Lab studies suggest that it may slow clotting.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Diabetes medicines",
+          "level": "caution",
+          "effect": "It may lower blood sugar, based mainly on animal data.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Medicines that suppress the immune system",
+          "level": "caution",
+          "effect": "It may stimulate immune activity and work against them.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with an autoimmune condition, unless a clinician agrees",
+        "People allergic to mushrooms or molds",
+        "Anyone due for surgery within 2 weeks",
+        "Anyone pregnant or breastfeeding, because safety data are lacking"
+      ],
+      "cycling": "No evidence for or against cycling."
+    },
+    "quality_checklist": [
+      "Names the species and the part used (fruiting body or mycelium)",
+      "States cordycepin or beta-glucan content, not just \"polysaccharides\"",
+      "Batch report for arsenic, lead and other heavy metals",
+      "No grain or starch filler"
+    ],
+    "references": [
+      {
+        "id": "chen-2010",
+        "citation": "Chen S, et al. Effect of Cs-4 (Cordyceps sinensis) on exercise performance in healthy older subjects: a double-blind, placebo-controlled trial. J Altern Complement Med. 2010;16(5):585–590.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20804368/"
+      },
+      {
+        "id": "hirsch-2017",
+        "citation": "Hirsch KR, et al. Cordyceps militaris improves tolerance to high-intensity exercise after acute and chronic supplementation. J Diet Suppl. 2017;14(1):42–53.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27408987/"
+      },
+      {
+        "id": "parcell-2004",
+        "citation": "Parcell AC, et al. Cordyceps sinensis (CordyMax Cs-4) supplementation does not improve endurance exercise performance. Int J Sport Nutr Exerc Metab. 2004;14(2):236–242.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15118196/"
+      },
+      {
+        "id": "earnest-2004",
+        "citation": "Earnest CP, et al. Effects of a commercial herbal-based formula on exercise performance in cyclists. Med Sci Sports Exerc. 2004;36(3):504–509.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15076794/"
+      },
+      {
+        "id": "jedrejko-2026",
+        "citation": "Jędrejko M, et al. Current evidence of ergogenic and post-exercise recovery effects of dietary supplementation with Cordyceps militaris in humans: a narrative review. Nutrients. 2026;18(5):781.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41829950/"
+      },
+      {
+        "id": "panossian-2026",
+        "citation": "Panossian A. Pleiotropic bioactivity of caterpillar fungus, orange cordyceps, and cordycepin: insight from integrated network pharmacology and food and drug regulatory framework. Pharmaceuticals (Basel). 2026;19(3):519.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41901364/"
+      },
+      {
+        "id": "ma-2025",
+        "citation": "Ma W, et al. Rapid metabolic profiling and authentication of Cordyceps using ambient ionization mass spectrometry and machine learning. Anal Bioanal Chem. 2025;417(9):1935–1945.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39934578/"
+      }
+    ]
+  },
+  {
+    "id": "l-carnitine",
+    "name": "L-Carnitine",
+    "aliases": [
+      "LCLT",
+      "L-carnitine L-tartrate",
+      "Levocarnitine",
+      "Carnitine"
+    ],
+    "categories": [
+      "endurance",
+      "health"
+    ],
+    "primary_tags": [
+      "Endurance",
+      "Heart Health"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Less soreness after hard training",
+        "finding": "A 2020 meta-analysis found less muscle soreness for up to 4 days and lower markers of muscle damage at 24 hours. The benefit was seen in resistance training and in untrained people.",
+        "strength": "Moderate",
+        "refs": [
+          "yarizadh-2020"
+        ]
+      },
+      {
+        "use": "Some endurance and high-intensity tests",
+        "finding": "A systematic review of 18 trials reported improvements in some endurance tests. None of the trials was rated at low risk of bias.",
+        "strength": "Limited",
+        "refs": [
+          "eryigit-2027"
+        ]
+      },
+      {
+        "use": "Small weight loss",
+        "finding": "A 2020 meta-analysis of 37 trials (2,292 people) found 1.2 kg less body weight, mostly in people with overweight. The effect peaked at 2 g per day.",
+        "strength": "Moderate",
+        "refs": [
+          "talenezhad-2020"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Burning more fat during exercise",
+        "reality": "The same review of 18 trials found no change in fat burning after single doses or 2 to 4 weeks of use.",
+        "refs": [
+          "eryigit-2027"
+        ]
+      },
+      {
+        "use": "Quick results",
+        "reality": "Muscle carnitine rises only slowly. In one study it took 24 weeks of carnitine taken with large amounts of carbohydrate.",
+        "refs": [
+          "wall-2011"
+        ]
+      },
+      {
+        "use": "Building muscle in older women",
+        "reality": "Twenty-four weeks of carnitine plus leucine did not improve results from strength training.",
+        "refs": [
+          "sawicka-2022"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Carnitine carries fat into your cells' power plants to be burned. That sounds like a fat burner, but your body already makes enough, and very little of a supplement reaches your muscles.",
+      "physiology": "Carnitine shuttles long-chain fatty acids into mitochondria and buffers excess acetyl groups during hard exercise. Uptake into muscle is slow and depends on insulin. Unabsorbed carnitine is turned by gut bacteria into trimethylamine, which the liver converts to TMAO.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect at normal doses. A different form, glycine propionyl-L-carnitine, is marketed for blood flow."
+      },
+      "pathways": [
+        {
+          "pathway": "Mitochondrial function",
+          "effect": "Moves fatty acids into mitochondria and buffers acetyl groups."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "L-carnitine L-tartrate (LCLT)",
+        "rating": "Top-Tier",
+        "bioavailability": "Low, like all carnitine: about 5–18% of a 1–6 g dose",
+        "why": "The usual form in exercise and recovery trials. About two-thirds of its weight is carnitine.",
+        "refs": [
+          "evans-2003",
+          "wall-2011"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Plain L-carnitine",
+        "rating": "Good",
+        "bioavailability": "About 5–18%",
+        "why": "Works the same way, but absorbs moisture and clumps, so it is often sold as a liquid.",
+        "refs": [
+          "evans-2003"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Acetyl-L-carnitine (ALCAR)",
+        "rating": "Situational",
+        "bioavailability": "Lower than plain carnitine in a 2025 comparison",
+        "why": "Sold mainly for the brain, not for sport. Not the best choice for this purpose.",
+        "refs": [
+          "krims-davis-2025"
+        ]
+      },
+      {
+        "rank": 4,
+        "form": "D-carnitine or DL-carnitine",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Absorbed, but it is the wrong mirror image",
+        "why": "The D form competes with the L form and can cause a deficiency. Avoid any product that contains it.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "2 g per day. Studies that raised muscle carnitine paired it with a high-carb drink twice daily for months.",
+      "food": "With food",
+      "timing_notes": "Take it with a meal that contains carbohydrate, because insulin helps muscle take it up.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "2 g",
+          "note": "With your most carb-rich meal."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Nausea, stomach cramps and diarrhea at 3 g per day or more",
+        "Fishy body odor"
+      ],
+      "upper_limit": "No official upper limit. Up to 2 g per day is generally considered safe. It raises TMAO about tenfold, a compound linked to heart disease, though a 24-week trial found no change in other heart risk markers.",
+      "interactions": [
+        {
+          "with": "Warfarin and similar blood thinners",
+          "level": "caution",
+          "effect": "Case reports describe stronger thinning. INR should be checked.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Thyroid hormone medicines",
+          "level": "caution",
+          "effect": "Carnitine may block some of the action of thyroid hormone.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Valproate and similar epilepsy medicines",
+          "level": "note",
+          "effect": "These can lower carnitine. Your doctor may prescribe it, but do not start it alone.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Choline supplements",
+          "level": "note",
+          "effect": "Gut bacteria turn both into TMAO, so levels can add up.",
+          "matches_ids": [
+            "choline",
+            "alpha-gpc",
+            "citicoline"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with a seizure disorder, unless a doctor prescribes it",
+        "People with chronic kidney disease, because TMAO builds up",
+        "People with hypothyroidism, unless a clinician agrees",
+        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "Says L-carnitine or L-carnitine L-tartrate, never DL-carnitine",
+      "States the amount of actual carnitine, not just the tartrate salt",
+      "Carnipure or another named source is a plus",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "yarizadh-2020",
+        "citation": "Yarizadh H, et al. The effect of L-carnitine supplementation on exercise-induced muscle damage: a systematic review and meta-analysis of randomized clinical trials. J Am Coll Nutr. 2020;39(5):457–468.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32154768/"
+      },
+      {
+        "id": "eryigit-2027",
+        "citation": "Eryiğit H, et al. Acute and chronic L-carnitine supplementation enhances endurance performance without consistent effects on substrate oxidation in active individuals: a systematic review. Int J Sport Nutr Exerc Metab. 2027;37(1):44–56.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42887880/"
+      },
+      {
+        "id": "talenezhad-2020",
+        "citation": "Talenezhad N, et al. Effects of L-carnitine supplementation on weight loss and body composition: a systematic review and meta-analysis of 37 randomized controlled clinical trials with dose-response analysis. Clin Nutr ESPEN. 2020;37:9–23.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32359762/"
+      },
+      {
+        "id": "wall-2011",
+        "citation": "Wall BT, et al. Chronic oral ingestion of L-carnitine and carbohydrate increases muscle carnitine content and alters muscle fuel metabolism during exercise in humans. J Physiol. 2011;589(Pt 4):963–973.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21224234/"
+      },
+      {
+        "id": "sawicka-2022",
+        "citation": "Sawicka AK, et al. L-carnitine combined with leucine supplementation does not improve the effectiveness of progressive resistance training in healthy aged women. J Nutr Health Aging. 2022;26(10):945–953.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36259583/"
+      },
+      {
+        "id": "evans-2003",
+        "citation": "Evans AM, Fornasini G. Pharmacokinetics of L-carnitine. Clin Pharmacokinet. 2003;42(11):941–967.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12908852/"
+      },
+      {
+        "id": "krims-davis-2025",
+        "citation": "Krims-Davis K, et al. Low bioavailability and high TMAO production: novel insights into acetylcarnitine and carnitine metabolism. Mol Nutr Food Res. 2025;69(24):e70316.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41243468/"
+      },
+      {
+        "id": "samulak-2019",
+        "citation": "Samulak JJ, et al. L-carnitine supplementation increases trimethylamine-N-oxide but not markers of atherosclerosis in healthy aged women. Ann Nutr Metab. 2019;74(1):11–17.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30485835/"
+      }
+    ]
+  },
+  {
+    "id": "glycerol",
+    "name": "Glycerol",
+    "aliases": [
+      "Glycerin",
+      "Glycerol monostearate",
+      "GMS",
+      "HydroMax",
+      "GlycerPump"
+    ],
+    "categories": [
+      "endurance"
+    ],
+    "primary_tags": [
+      "Cell Volumizer",
+      "Endurance"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Storing extra water before exercise",
+        "finding": "A meta-analysis found that glycerol with a large drink held about 7.7 mL/kg more fluid than water alone, roughly half a liter for a 70 kg person.",
+        "strength": "Strong",
+        "refs": [
+          "goulet-2007"
+        ]
+      },
+      {
+        "use": "Better running economy",
+        "finding": "In a 2025 crossover trial, runners used less oxygen and found the pace easier 2 hours after 1.2 g/kg of glycerol. This has not translated into faster races.",
+        "strength": "Limited",
+        "refs": [
+          "herrera-2025"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Faster races in the heat",
+        "reality": "Recent trials found no improvement in a half marathon, a 5 km run or time to exhaustion in warm conditions, despite clear gains in body water.",
+        "refs": [
+          "jardine-2025",
+          "jolicoeur-2023",
+          "otsuka-2025"
+        ]
+      },
+      {
+        "use": "Bigger pumps and more muscle",
+        "reality": "We found no published trial of glycerol for pumps or muscle growth. The fuller feeling is extra water, not new tissue.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Glycerol acts like a sponge. Taken with a lot of water, it makes your body hold on to more fluid for a few hours. That can delay dehydration in hot conditions, but it also adds water weight.",
+      "physiology": "Glycerol spreads through body water and raises its concentration, which reduces urine output as the kidneys reabsorb glycerol and water together. Plasma volume rises by up to about 10%. The effect fades over several hours.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "Not a vasodilator. The pump comes from extra blood volume, not wider vessels."
+      },
+      "pathways": [
+        {
+          "pathway": "Cell hydration",
+          "effect": "Raises the concentration of body fluids so that you retain more water."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Food-grade liquid glycerol (vegetable glycerin)",
+        "rating": "Top-Tier",
+        "bioavailability": "High; absorbed quickly",
+        "why": "The form behind the hydration research. Cheap, sweet and easy to measure, but it must be well diluted.",
+        "refs": [
+          "goulet-2007",
+          "vanrosendal-2010"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Stabilized 65% glycerol powder",
+        "rating": "Good",
+        "bioavailability": "High, but only about 65% glycerol by weight",
+        "why": "Mixes into pre-workouts better. Allow for the lower glycerol content when dosing.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Glycerol monostearate (GMS)",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Low glycerol content",
+        "why": "A fat-based compound that is only around 10–25% glycerol. It is an outdated pre-workout ingredient.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Any form taken without plenty of water",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Absorbed, but it pulls water the wrong way",
+        "why": "Without fluid it can cause headache and stomach upset, and it cannot improve hydration.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "For hot endurance events: 1.0–1.2 g/kg with about 26 mL/kg of fluid, finished 30 minutes or more before the start. Pump products use far less (2–5 g), without good evidence.",
+      "food": "With or without food",
+      "timing_notes": "Sip the drink over 60 minutes. Rehearse it in training, never for the first time on race day.",
+      "schedule": [
+        {
+          "slot": "Pre-Workout",
+          "dose": "1.0–1.2 g/kg",
+          "note": "With about 26 mL/kg of fluid, sipped over an hour. Save it for long, hot events."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Nausea or stomach discomfort",
+        "Headache or lightheadedness",
+        "Added water weight of 0.5–1 kg"
+      ],
+      "upper_limit": "No official upper limit. Do not exceed the studied dose of 1.2 g/kg. Drinking far more fluid than advised risks dangerously low blood sodium.",
+      "interactions": [
+        {
+          "with": "Diuretics and heart failure medicines",
+          "level": "avoid",
+          "effect": "Extra fluid in the blood adds strain and works against treatment.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Diabetes medicines",
+          "level": "caution",
+          "effect": "Your body can turn glycerol into glucose, which may raise blood sugar.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Electrolytes",
+          "level": "note",
+          "effect": "Sodium is often paired with glycerol to hold more fluid before hot events. It adds to water weight.",
+          "matches_ids": [
+            "electrolytes"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Creatine",
+          "level": "note",
+          "effect": "Both increase body water by different routes, so expect more scale weight.",
+          "matches_ids": [
+            "creatine-monohydrate"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Anti-doping rules",
+          "level": "note",
+          "effect": "Glycerol was once banned as a plasma expander and came off the prohibited list in 2018. Tested athletes should check the current list.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with heart failure, kidney disease or liver disease",
+        "People with diabetes, unless a clinician agrees",
+        "People prone to migraines",
+        "Anyone pregnant or breastfeeding, because safety data are lacking"
+      ],
+      "cycling": "Use it only for specific long, hot events."
+    },
+    "quality_checklist": [
+      "States grams of actual glycerol, not just powder weight",
+      "Food-grade or USP-grade; never industrial or \"antifreeze\" products",
+      "Comes from a tested supplier, because glycerin has been contaminated with toxic diethylene glycol in the past",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "goulet-2007",
+        "citation": "Goulet ED, et al. A meta-analysis of the effects of glycerol-induced hyperhydration on fluid retention and endurance performance. Int J Sport Nutr Exerc Metab. 2007;17(4):391–410.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17962713/"
+      },
+      {
+        "id": "vanrosendal-2010",
+        "citation": "van Rosendal SP, et al. Guidelines for glycerol use in hyperhydration and rehydration associated with exercise. Sports Med. 2010;40(2):113–129.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20092365/"
+      },
+      {
+        "id": "jardine-2025",
+        "citation": "Jardine WT, et al. The addition of glycerol and sodium chloride to a hyperhydration protocol does not improve half-marathon time-trial performance in trained runners in warm conditions. Int J Sports Physiol Perform. 2025;20(6):770–778.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40139199/"
+      },
+      {
+        "id": "jolicoeur-2023",
+        "citation": "Jolicoeur Desroches A, et al. Effect of glycerol-induced hyperhydration on a 5-kilometer running time-trial performance in the heat in recreationally active individuals. Nutrients. 2023;15(3):599.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36771308/"
+      },
+      {
+        "id": "otsuka-2025",
+        "citation": "Otsuka J, et al. Hyperhydration with glycerol, sodium, and isomaltulose or sucrose on fluid balance, thermoregulation, and exercise capacity in the heat. Med Sci Sports Exerc. 2025;57(11):2550–2563.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40472198/"
+      },
+      {
+        "id": "herrera-2025",
+        "citation": "Herrera-Amante CA, et al. Effects of glycerol hyperhydration on the running economy of long-distance runners: a randomized crossover clinical trial. Front Nutr. 2025;12:1630462.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40880737/"
+      }
+    ]
+  }
+]
