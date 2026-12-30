@@ -127,8 +127,10 @@
     ],
     "typical_dosage": {
       "range": "The recommended intake is 900 mcg RAE per day for men and 700 mcg for women, food included. Most people need no supplement.",
+      "range_refs": [],
       "food": "With fat",
       "timing_notes": "Take it with a meal that contains fat. A multivitamin dose is plenty.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -139,23 +141,42 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Headache, nausea, dry skin and hair loss with long-term excess",
-        "Liver damage at high doses",
-        "Orange skin from too much carotene, which is harmless"
+        {
+          "text": "Headache, nausea, dry skin and hair loss with long-term excess",
+          "refs": []
+        },
+        {
+          "text": "Liver damage at high doses",
+          "refs": [
+            "pestalardo-2025"
+          ]
+        },
+        {
+          "text": "Orange skin from too much carotene, which is harmless",
+          "refs": []
+        }
       ],
       "upper_limit": "3,000 mcg (10,000 IU) of preformed vitamin A per day for adults. A US evidence review also noted a possible link to hip fracture.",
+      "upper_limit_refs": [
+        "efsa-a-2024",
+        "rothman-1995"
+      ],
       "interactions": [
         {
           "with": "Isotretinoin, acitretin and other retinoid medicines",
           "level": "avoid",
           "effect": "These act like vitamin A. Together they can cause toxicity.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Orlistat and bile acid binders",
           "level": "note",
-          "effect": "These reduce absorption of fat-soluble vitamins.",
+          "effect": "These reduce absorption of fat-soluble vitamins. In one study of teenagers, orlistat cut vitamin E absorption, though vitamin A held steady.",
+          "refs": [
+            "mcduffie-2002"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -163,14 +184,31 @@
           "with": "Warfarin and similar blood thinners",
           "level": "caution",
           "effect": "High doses may increase bleeding risk.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "Anyone pregnant or trying to conceive should avoid high-dose retinol. In one study, more than 10,000 IU per day from supplements was linked to birth defects",
-        "Smokers, former smokers and asbestos workers should avoid beta-carotene supplements",
-        "People with liver disease"
+        {
+          "text": "Anyone pregnant or trying to conceive should avoid high-dose retinol. In one study, more than 10,000 IU per day from supplements was linked to birth defects",
+          "refs": [
+            "rothman-1995",
+            "efsa-a-2024"
+          ]
+        },
+        {
+          "text": "Smokers, former smokers and asbestos workers should avoid beta-carotene supplements",
+          "refs": [
+            "kordiak-2022",
+            "oconnor-2022",
+            "efsa-a-2024"
+          ]
+        },
+        {
+          "text": "People with liver disease",
+          "refs": []
+        }
       ],
       "cycling": "Do not take high doses long term."
     },
@@ -210,6 +248,21 @@
         "id": "oconnor-2022",
         "citation": "O'Connor EA, et al. Vitamin and mineral supplements for the primary prevention of cardiovascular disease and cancer: updated evidence report and systematic review for the US Preventive Services Task Force. JAMA. 2022;327(23):2334–2347.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35727272/"
+      },
+      {
+        "id": "efsa-a-2024",
+        "citation": "European Food Safety Authority (EFSA). Scientific opinion on the tolerable upper intake level for preformed vitamin A and β-carotene. EFSA J. 2024;22(6):e8814.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38846679/"
+      },
+      {
+        "id": "mcduffie-2002",
+        "citation": "McDuffie JR, et al. Effects of orlistat on fat-soluble vitamins in obese adolescents. Pharmacotherapy. 2002;22(7):814–822.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12126214/"
+      },
+      {
+        "id": "pestalardo-2025",
+        "citation": "Pestalardo ML, et al. Vitamin A toxicity and hepatic pathology: A comprehensive review. World J Hepatol. 2025;17(8):107738.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40901583/"
       }
     ]
   },
@@ -343,8 +396,13 @@
     ],
     "typical_dosage": {
       "range": "100–200 mg per day covers most needs. Trials for colds used 1 g or more per day.",
+      "range_refs": [
+        "levine-1996",
+        "hemila-2023"
+      ],
       "food": "With or without food",
       "timing_notes": "Split doses above 500 mg. Take it with plant-based iron to improve iron absorption.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -355,15 +413,23 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Diarrhea and cramps at high doses",
-        "More oxalate in urine from about 1,000 mg per day"
+        {
+          "text": "Diarrhea and cramps at high doses",
+          "refs": []
+        },
+        {
+          "text": "More oxalate in urine from about 1,000 mg per day",
+          "refs": []
+        }
       ],
       "upper_limit": "2,000 mg per day for adults. In men, supplement use was linked to a higher risk of kidney stones; the link was not seen in women.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Iron supplements",
           "level": "note",
           "effect": "Improves absorption of plant-based and supplemental iron. Helpful if you are low, harmful if you have iron overload.",
+          "refs": [],
           "matches_ids": [
             "iron"
           ],
@@ -372,14 +438,22 @@
         {
           "with": "Chemotherapy and radiation",
           "level": "caution",
-          "effect": "High-dose antioxidants may interfere. Ask your oncology team.",
+          "effect": "In studies of cancer patients, taking antioxidants during treatment was linked to worse outcomes. Ask your oncology team.",
+          "refs": [
+            "ambrosone-2020",
+            "jung-2019",
+            "limbrunner-2025"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Warfarin and similar blood thinners",
           "level": "caution",
-          "effect": "Very high doses may weaken the medicine's effect.",
+          "effect": "High doses may weaken the medicine. In a 2024 case report, INR rose back to target only after vitamin C was stopped.",
+          "refs": [
+            "gao-warfarin-2024"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -387,6 +461,7 @@
           "with": "Vitamin B12",
           "level": "note",
           "effect": "Some older lab work suggested that large doses degrade B12. Separating them is a simple precaution.",
+          "refs": [],
           "matches_ids": [
             "vitamin-b12"
           ],
@@ -394,9 +469,22 @@
         }
       ],
       "who_should_avoid": [
-        "People with a history of kidney stones, especially men",
-        "People with hemochromatosis or other iron overload",
-        "People with G6PD deficiency should avoid high doses"
+        {
+          "text": "People with a history of kidney stones, especially men",
+          "refs": [
+            "jiang-2019"
+          ]
+        },
+        {
+          "text": "People with hemochromatosis or other iron overload",
+          "refs": []
+        },
+        {
+          "text": "People with G6PD deficiency should avoid high doses",
+          "refs": [
+            "ahorlu-2026"
+          ]
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -456,6 +544,31 @@
         "id": "jiang-2019",
         "citation": "Jiang K, et al. Ascorbic acid supplements and kidney stones incidence among men and women: a systematic review and meta-analysis. Urol J. 2019;16(2):115–120.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30178451/"
+      },
+      {
+        "id": "ambrosone-2020",
+        "citation": "Ambrosone CB, et al. Dietary Supplement Use During Chemotherapy and Survival Outcomes of Patients With Breast Cancer Enrolled in a Cooperative Group Clinical Trial (SWOG S0221). J Clin Oncol. 2020;38(8):804–814.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31855498/"
+      },
+      {
+        "id": "jung-2019",
+        "citation": "Jung AY, et al. Antioxidant supplementation and breast cancer prognosis in postmenopausal women undergoing chemotherapy and radiation therapy. Am J Clin Nutr. 2019;109(1):69–78.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30668630/"
+      },
+      {
+        "id": "limbrunner-2025",
+        "citation": "Limbrunner J, et al. The influence of antioxidant supplementation on adverse effects and tumor interaction during radiotherapy: a systematic review. Clin Exp Med. 2025;25(1):258.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40691411/"
+      },
+      {
+        "id": "gao-warfarin-2024",
+        "citation": "Gao P, et al. Ascorbic acid-induced warfarin resistance after breast cancer surgery: a case report and literature review. Front Pharmacol. 2024;15:1390996.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38738175/"
+      },
+      {
+        "id": "ahorlu-2026",
+        "citation": "Ahorlu EK, et al. Vitamin C Use and Severe Haemolysis in Pediatric G6PD Deficiency: A Case Report. Clin Case Rep. 2026;14(11):e73968.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43061689/"
       }
     ]
   },
@@ -609,8 +722,13 @@
     ],
     "typical_dosage": {
       "range": "600–800 IU (15–20 mcg) per day is the standard intake. 1,000–2,000 IU per day is a common supplement dose. Higher doses should follow a blood test.",
+      "range_refs": [
+        "leboff-2022",
+        "pilz-2026"
+      ],
       "food": "With fat",
       "timing_notes": "Take it with your largest meal. Consistency matters more than time of day.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -621,15 +739,30 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Rare at normal doses",
-        "Nausea, thirst, confusion and kidney stones from high blood calcium when overdosed"
+        {
+          "text": "Rare at normal doses",
+          "refs": []
+        },
+        {
+          "text": "Nausea, thirst, confusion and kidney stones from high blood calcium when overdosed",
+          "refs": [
+            "efsa-d-2023"
+          ]
+        }
       ],
       "upper_limit": "4,000 IU (100 mcg) per day for adults, confirmed by European regulators in 2023.",
+      "upper_limit_refs": [
+        "efsa-d-2023"
+      ],
       "interactions": [
         {
           "with": "Thiazide diuretics",
           "level": "caution",
           "effect": "Both raise calcium. Levels can climb too high.",
+          "refs": [
+            "crowe-1984",
+            "boulard-1994"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -637,6 +770,9 @@
           "with": "Digoxin",
           "level": "caution",
           "effect": "High calcium from too much vitamin D can cause dangerous heart rhythms.",
+          "refs": [
+            "vella-1999"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -644,6 +780,9 @@
           "with": "Orlistat, some epilepsy medicines and steroids",
           "level": "note",
           "effect": "These lower vitamin D levels, so you may need more.",
+          "refs": [
+            "mcduffie-2002"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -651,6 +790,7 @@
           "with": "Magnesium",
           "level": "note",
           "effect": "Your body needs magnesium to activate vitamin D, so low magnesium can blunt the response.",
+          "refs": [],
           "matches_ids": [
             "magnesium"
           ],
@@ -660,6 +800,7 @@
           "with": "Calcium supplements",
           "level": "caution",
           "effect": "Vitamin D raises calcium absorption. Count your total calcium.",
+          "refs": [],
           "matches_ids": [
             "calcium"
           ],
@@ -667,8 +808,14 @@
         }
       ],
       "who_should_avoid": [
-        "People with high blood calcium, sarcoidosis or an overactive parathyroid gland",
-        "People with kidney disease or kidney stones, unless a clinician agrees"
+        {
+          "text": "People with high blood calcium, sarcoidosis or an overactive parathyroid gland",
+          "refs": []
+        },
+        {
+          "text": "People with kidney disease or kidney stones, unless a clinician agrees",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle. Recheck your blood level after about 3 months if you were low."
     },
@@ -718,6 +865,26 @@
         "id": "efsa-d-2023",
         "citation": "EFSA Panel on Nutrition, Novel Foods and Food Allergens. Scientific opinion on the tolerable upper intake level for vitamin D, including the derivation of a conversion factor for calcidiol monohydrate. EFSA J. 2023;21(8):e08145.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37560437/"
+      },
+      {
+        "id": "crowe-1984",
+        "citation": "Crowe M, et al. Hypercalcaemia following vitamin D and thiazide therapy in the elderly. Practitioner. 1984;228(1389):312–313.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6709583/"
+      },
+      {
+        "id": "boulard-1994",
+        "citation": "Boulard JC, et al. Symptomatic hypercalcemia after vitamin D-thiazide diuretics combination. Two cases in elderly women. Presse Med. 1994;23(2):96.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8140079/"
+      },
+      {
+        "id": "vella-1999",
+        "citation": "Vella A, et al. Digoxin, hypercalcaemia, and cardiac conduction. Postgrad Med J. 1999;75(887):554–556.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10616693/"
+      },
+      {
+        "id": "mcduffie-2002",
+        "citation": "McDuffie JR, et al. Effects of orlistat on fat-soluble vitamins in obese adolescents. Pharmacotherapy. 2002;22(7):814–822.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12126214/"
       }
     ]
   },
@@ -852,8 +1019,10 @@
     ],
     "typical_dosage": {
       "range": "The recommended intake is 15 mg per day, food included. A handful of almonds or sunflower seeds covers about half. Most people need no supplement.",
+      "range_refs": [],
       "food": "With fat",
       "timing_notes": "Take it with a meal that contains fat.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -864,15 +1033,30 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Easy bruising or bleeding at high doses",
-        "Nausea and diarrhea at high doses"
+        {
+          "text": "Easy bruising or bleeding at high doses",
+          "refs": [
+            "efsa-e-2024"
+          ]
+        },
+        {
+          "text": "Nausea and diarrhea at high doses",
+          "refs": []
+        }
       ],
       "upper_limit": "European regulators set 300 mg per day for adults. The US limit is 1,000 mg. Neither applies if you take blood thinners.",
+      "upper_limit_refs": [
+        "efsa-e-2024"
+      ],
       "interactions": [
         {
           "with": "Warfarin and similar blood thinners",
           "level": "avoid",
           "effect": "High doses add to the thinning effect and raise bleeding risk.",
+          "refs": [
+            "pastori-2013",
+            "efsa-e-2024"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -880,6 +1064,9 @@
           "with": "Aspirin, clopidogrel and other antiplatelet medicines",
           "level": "caution",
           "effect": "Both reduce platelet clumping, so bleeding risk adds up.",
+          "refs": [
+            "efsa-e-2024"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -887,6 +1074,7 @@
           "with": "Vitamin K",
           "level": "note",
           "effect": "High-dose vitamin E can work against vitamin K.",
+          "refs": [],
           "matches_ids": [
             "vitamin-k"
           ],
@@ -896,6 +1084,9 @@
           "with": "Selenium",
           "level": "caution",
           "effect": "In SELECT, men with high vitamin E levels who took selenium had more high-grade prostate cancer.",
+          "refs": [
+            "albanes-2014"
+          ],
           "matches_ids": [
             "selenium"
           ],
@@ -903,9 +1094,23 @@
         }
       ],
       "who_should_avoid": [
-        "Men with prostate cancer or a high risk of it should avoid high doses",
-        "People with a bleeding disorder or a past bleeding stroke",
-        "Anyone having surgery within 2 weeks"
+        {
+          "text": "Men with prostate cancer or a high risk of it should avoid high doses",
+          "refs": [
+            "klein-2011"
+          ]
+        },
+        {
+          "text": "People with a bleeding disorder or a past bleeding stroke",
+          "refs": [
+            "schurks-2010",
+            "maggio-2024"
+          ]
+        },
+        {
+          "text": "Anyone having surgery within 2 weeks",
+          "refs": []
+        }
       ],
       "cycling": "Do not take high doses long term without medical advice."
     },
@@ -955,6 +1160,16 @@
         "id": "efsa-e-2024",
         "citation": "EFSA Panel on Nutrition, Novel Foods and Food Allergens. Scientific opinion on the tolerable upper intake level for vitamin E. EFSA J. 2024;22(8):e8953.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/39099617/"
+      },
+      {
+        "id": "pastori-2013",
+        "citation": "Pastori D, et al. Vitamin E serum levels and bleeding risk in patients receiving oral anticoagulant therapy: a retrospective cohort study. J Am Heart Assoc. 2013;2(6):e000364.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24166490/"
+      },
+      {
+        "id": "schurks-2010",
+        "citation": "Schürks M, et al. Effects of vitamin E on stroke subtypes: meta-analysis of randomised controlled trials. BMJ. 2010;341:c5702.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21051774/"
       }
     ]
   },
@@ -1084,8 +1299,14 @@
     ],
     "typical_dosage": {
       "range": "90–180 mcg of MK-7 per day is typical. Artery trials used 360–720 mcg. Adequate intake of all vitamin K is 90–120 mcg per day.",
+      "range_refs": [
+        "vossen-2026",
+        "hasific-2026",
+        "tan-2024"
+      ],
       "food": "With fat",
       "timing_notes": "Take it with a meal that contains fat, often alongside vitamin D3.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -1096,14 +1317,24 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Well tolerated in trials"
+        {
+          "text": "Well tolerated in trials",
+          "refs": [
+            "vossen-2026"
+          ]
+        }
       ],
       "upper_limit": "No upper limit has been set, because no toxicity is known for K1 or K2 in healthy people.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Warfarin and similar blood thinners",
           "level": "avoid",
           "effect": "Directly blocks these medicines. As little as 10 mcg of MK-7 per day changed clotting tests in some volunteers.",
+          "refs": [
+            "theuwissen-2013",
+            "kurnik-2004"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1111,6 +1342,7 @@
           "with": "Vitamin E in high doses",
           "level": "note",
           "effect": "High-dose vitamin E can work against vitamin K.",
+          "refs": [],
           "matches_ids": [
             "vitamin-e"
           ],
@@ -1120,6 +1352,7 @@
           "with": "Long-term antibiotics, orlistat and bile acid binders",
           "level": "note",
           "effect": "These can lower vitamin K.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1127,6 +1360,7 @@
           "with": "Vitamin D3",
           "level": "note",
           "effect": "A sensible pair. Pooled trials found better bone density with both.",
+          "refs": [],
           "matches_ids": [
             "vitamin-d3"
           ],
@@ -1134,7 +1368,13 @@
         }
       ],
       "who_should_avoid": [
-        "Anyone taking warfarin or a similar medicine, unless their clinic agrees and adjusts the dose"
+        {
+          "text": "Anyone taking warfarin or a similar medicine, unless their clinic agrees and adjusts the dose",
+          "refs": [
+            "theuwissen-2013",
+            "kurnik-2004"
+          ]
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -1184,6 +1424,11 @@
         "id": "theuwissen-2013",
         "citation": "Theuwissen E, et al. Effect of low-dose supplements of menaquinone-7 (vitamin K2) on the stability of oral anticoagulant treatment: dose-response relationship in healthy volunteers. J Thromb Haemost. 2013;11(6):1085–1092.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/23530987/"
+      },
+      {
+        "id": "kurnik-2004",
+        "citation": "Kurnik D, et al. Over-the-counter vitamin K1-containing multivitamin supplements disrupt warfarin anticoagulation in vitamin K1-depleted patients. A prospective, controlled trial. Thromb Haemost. 2004;92(5):1018–1024.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15543329/"
       }
     ]
   },
@@ -1294,8 +1539,10 @@
     ],
     "typical_dosage": {
       "range": "1.1–1.2 mg per day covers normal needs. Supplements of 5–100 mg are common.",
+      "range_refs": [],
       "food": "With or without food",
       "timing_notes": "Any time of day.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -1306,14 +1553,21 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Very well tolerated by mouth"
+        {
+          "text": "Very well tolerated by mouth",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set, because no toxicity is known from oral use.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Loop diuretics (such as furosemide)",
           "level": "note",
-          "effect": "These increase thiamine losses, so you may need more.",
+          "effect": "These increase thiamine losses. In children with heart disease, higher furosemide doses went with lower thiamine status.",
+          "refs": [
+            "sumboonnanonda-2026"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1321,12 +1575,16 @@
           "with": "Alcohol",
           "level": "caution",
           "effect": "Heavy drinking blocks absorption and is the leading cause of deficiency.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "Confusion, unsteady walking or eye problems in someone who drinks heavily needs emergency care, not a supplement"
+        {
+          "text": "Confusion, unsteady walking or eye problems in someone who drinks heavily needs emergency care, not a supplement",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -1355,6 +1613,11 @@
         "id": "efsa-b1-2026",
         "citation": "EFSA Panel on Nutrition, Novel Foods and Food Allergens. Safety of benfotiamine as a novel food pursuant to Regulation (EU) 2015/2283 and the bioavailability of benfotiamine as a source of thiamin in the context of Directive 2002/46/EC on food supplements. EFSA J. 2026;24(10):e10301.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42856988/"
+      },
+      {
+        "id": "sumboonnanonda-2026",
+        "citation": "Sumboonnanonda R, et al. Impact of thiamin supplementation on thiamin pyrophosphate effect and cardiac function in pediatric heart disease patients on diuretics: a randomized controlled trial. Sci Rep. 2026;16(1):14809.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41872295/"
       }
     ]
   },
@@ -1451,9 +1714,15 @@
       }
     ],
     "typical_dosage": {
-      "range": "1.1–1.3 mg per day covers normal needs. Migraine trials used up to 400 mg per day.",
+      "range": "1.6 mg per day covers normal needs in Europe, and 1.1–1.3 mg in the US. Migraine trials used up to 400 mg per day.",
+      "range_refs": [
+        "amini-2026",
+        "striegel-2026",
+        "efsa-b2-2017"
+      ],
       "food": "With food",
       "timing_notes": "For migraine, allow up to 3 months. Splitting the dose may help absorption.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -1464,21 +1733,32 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Bright yellow urine, which is harmless",
-        "Occasional diarrhea at high doses"
+        {
+          "text": "Bright yellow urine, which is harmless",
+          "refs": []
+        },
+        {
+          "text": "Occasional diarrhea at high doses",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set, because no toxicity is known.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Tetracycline antibiotics",
           "level": "note",
           "effect": "Can reduce absorption of the antibiotic. Take them a few hours apart.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "Anyone pregnant or breastfeeding should not take high doses unless a clinician agrees"
+        {
+          "text": "Anyone pregnant or breastfeeding should not take high doses unless a clinician agrees",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -1502,6 +1782,11 @@
         "id": "ward-2020",
         "citation": "Ward M, et al. Impact of the common MTHFR 677C→T polymorphism on blood pressure in adulthood and role of riboflavin in modifying the genetic risk of hypertension: evidence from the JINGO project. BMC Med. 2020;18(1):318.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33172445/"
+      },
+      {
+        "id": "efsa-b2-2017",
+        "citation": "European Food Safety Authority (EFSA). Dietary Reference Values for riboflavin. EFSA J. 2017;15(8):e04919.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32625611/"
       }
     ]
   },
@@ -1615,8 +1900,13 @@
     ],
     "typical_dosage": {
       "range": "14–16 mg per day covers normal needs. Skin cancer trials used 500 mg of niacinamide twice daily, under a doctor's care.",
+      "range_refs": [
+        "chen-2015",
+        "allen-2023"
+      ],
       "food": "With food",
       "timing_notes": "Food reduces stomach upset and flushing.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -1627,23 +1917,41 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Flushing, itching and warmth (nicotinic acid)",
-        "Raised blood sugar and gout flares at gram doses of nicotinic acid",
-        "Liver injury at high doses, especially sustained-release"
+        {
+          "text": "Flushing, itching and warmth (nicotinic acid)",
+          "refs": []
+        },
+        {
+          "text": "Raised blood sugar and gout flares at gram doses of nicotinic acid",
+          "refs": [
+            "goldie-2016"
+          ]
+        },
+        {
+          "text": "Liver injury at high doses, especially sustained-release",
+          "refs": []
+        }
       ],
       "upper_limit": "35 mg per day of supplemental nicotinic acid in the US, based on flushing. A 2024 study linked breakdown products of excess niacin to blood vessel inflammation and more heart events, so avoid needless high doses.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Statins",
           "level": "caution",
-          "effect": "Gram doses of nicotinic acid raise the risk of muscle and liver injury.",
+          "effect": "Gram doses of nicotinic acid raise the risk of muscle and liver injury. In a trial of over 25,000 people, adding it to a statin raised the rate of muscle injury about fourfold.",
+          "refs": [
+            "hps2-2013"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Diabetes medicines",
           "level": "caution",
-          "effect": "High doses can raise blood sugar.",
+          "effect": "High doses can raise blood sugar. In pooled trials, 34% more people developed diabetes.",
+          "refs": [
+            "goldie-2016"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1651,6 +1959,7 @@
           "with": "Blood pressure medicines",
           "level": "caution",
           "effect": "Nicotinic acid widens vessels and may lower blood pressure further.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1658,13 +1967,20 @@
           "with": "Alcohol",
           "level": "caution",
           "effect": "Worsens flushing and liver strain.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with liver disease, active stomach ulcers or gout should avoid high doses",
-        "People with diabetes, unless a clinician agrees to high doses"
+        {
+          "text": "People with liver disease, active stomach ulcers or gout should avoid high doses",
+          "refs": []
+        },
+        {
+          "text": "People with diabetes, unless a clinician agrees to high doses",
+          "refs": []
+        }
       ],
       "cycling": "Do not take high doses long term without blood tests."
     },
@@ -1699,6 +2015,16 @@
         "id": "ferrell-2024",
         "citation": "Ferrell M, et al. A terminal metabolite of niacin promotes vascular inflammation and contributes to cardiovascular disease risk. Nat Med. 2024;30(2):424–434.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38374343/"
+      },
+      {
+        "id": "hps2-2013",
+        "citation": "HPS2-THRIVE Collaborative Group. HPS2-THRIVE randomized placebo-controlled trial in 25 673 high-risk patients of ER niacin/laropiprant: trial design, pre-specified muscle and liver outcomes, and reasons for stopping study treatment. Eur Heart J. 2013;34(17):1279–1291.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23444397/"
+      },
+      {
+        "id": "goldie-2016",
+        "citation": "Goldie C, et al. Niacin therapy and the risk of new-onset diabetes: a meta-analysis of randomised controlled trials. Heart. 2016;102(3):198–203.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26370223/"
       }
     ]
   },
@@ -1790,8 +2116,12 @@
     ],
     "typical_dosage": {
       "range": "5 mg per day covers normal needs. Pantethine trials used 600–900 mg per day.",
+      "range_refs": [
+        "evans-2014"
+      ],
       "food": "With food",
       "timing_notes": "Any meal.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -1802,15 +2132,23 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Very well tolerated",
-        "Diarrhea at several grams per day"
+        {
+          "text": "Very well tolerated",
+          "refs": []
+        },
+        {
+          "text": "Diarrhea at several grams per day",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Statins and other cholesterol medicines",
           "level": "note",
           "effect": "Pantethine may add to the effect. Tell your doctor if you use it.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1818,6 +2156,7 @@
           "with": "Biotin in high doses",
           "level": "note",
           "effect": "They share a transporter, so megadoses of one can reduce uptake of the other.",
+          "refs": [],
           "matches_ids": [
             "vitamin-b7"
           ],
@@ -1825,7 +2164,10 @@
         }
       ],
       "who_should_avoid": [
-        "No specific group at normal doses. High-dose pantethine is untested in pregnancy"
+        {
+          "text": "No specific group at normal doses. High-dose pantethine is untested in pregnancy",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -1957,9 +2299,13 @@
       }
     ],
     "typical_dosage": {
-      "range": "1.3–1.7 mg per day covers normal needs. Pregnancy nausea is usually treated with 10–25 mg three or four times daily, under medical care.",
+      "range": "1.6–1.7 mg per day covers normal needs. Pregnancy nausea is usually treated with 10–25 mg three or four times daily, under medical care.",
+      "range_refs": [
+        "efsa-b6-2016"
+      ],
       "food": "With or without food",
       "timing_notes": "Add up B6 from every product you take: multivitamins, magnesium blends, sleep aids and energy drinks.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -1970,15 +2316,32 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Numbness, tingling or burning in hands and feet with long-term excess",
-        "Nausea at high doses"
+        {
+          "text": "Numbness, tingling or burning in hands and feet with long-term excess",
+          "refs": [
+            "muhamad-2023",
+            "efsa-b6-2023"
+          ]
+        },
+        {
+          "text": "Nausea at high doses",
+          "refs": []
+        }
       ],
       "upper_limit": "The US limit is 100 mg per day. European regulators set a far lower 12 mg in 2023. A 2026 label survey found that 1 in 20 US adult B6 supplements direct at least the full US limit daily.",
+      "upper_limit_refs": [
+        "efsa-b6-2023",
+        "staiger-2026"
+      ],
       "interactions": [
         {
           "with": "Levodopa without carbidopa",
           "level": "avoid",
           "effect": "B6 breaks levodopa down before it reaches the brain.",
+          "refs": [
+            "yahr-1972",
+            "leon-1971"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1986,6 +2349,9 @@
           "with": "Phenytoin and phenobarbital",
           "level": "caution",
           "effect": "High doses can lower levels of these epilepsy medicines.",
+          "refs": [
+            "hansson-1976"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1993,6 +2359,9 @@
           "with": "Isoniazid",
           "level": "note",
           "effect": "This tuberculosis medicine depletes B6. Doctors often prescribe it alongside.",
+          "refs": [
+            "choudhary-2018"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2000,6 +2369,7 @@
           "with": "Magnesium blends (ZMA, \"magnesium + B6\")",
           "level": "caution",
           "effect": "Some magnesium products contain added B6. Check the label and count it toward your daily total.",
+          "refs": [],
           "matches_ids": [
             "magnesium",
             "zma"
@@ -2008,8 +2378,16 @@
         }
       ],
       "who_should_avoid": [
-        "Anyone with unexplained numbness or tingling should stop B6 and see a doctor",
-        "People already taking several B6-containing products"
+        {
+          "text": "Anyone with unexplained numbness or tingling should stop B6 and see a doctor",
+          "refs": [
+            "muhamad-2023"
+          ]
+        },
+        {
+          "text": "People already taking several B6-containing products",
+          "refs": []
+        }
       ],
       "cycling": "Do not take more than 12 mg per day long term without medical advice."
     },
@@ -2054,6 +2432,31 @@
         "id": "staiger-2026",
         "citation": "Staiger B. Vitamin B6 doses on United States dietary supplement labels relative to the tolerable upper intake level: a census of the National Institutes of Health Dietary Supplement Label Database. Cureus. 2026;18(10):e118244.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42903915/"
+      },
+      {
+        "id": "efsa-b6-2016",
+        "citation": "European Food Safety Authority (EFSA). Dietary Reference Values for vitamin B6. EFSA J. 2016;14(6):e04485.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40007837/"
+      },
+      {
+        "id": "yahr-1972",
+        "citation": "Yahr MD, Duvoisin RC. Pyridoxine and levodopa in the treatment of Parkinsonism. JAMA. 1972;220(6):861.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/5067358/"
+      },
+      {
+        "id": "leon-1971",
+        "citation": "Leon AS, et al. Pyridoxine antagonism of levodopa in parkinsonism. JAMA. 1971;218(13):1924–1927.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/5171069/"
+      },
+      {
+        "id": "hansson-1976",
+        "citation": "Hansson O, Sillanpaa M. Letter: Pyridoxine and serum concentration of phenytoin and phenobarbitone. Lancet. 1976;1(7953):256.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/55569/"
+      },
+      {
+        "id": "choudhary-2018",
+        "citation": "Choudhary CR, et al. Isoniazid induced early-onset of motor dominant neuropathy and treatment with high dose of pyridoxine. Indian J Tuberc. 2018;65(2):175–176.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29579435/"
       }
     ]
   },
@@ -2142,8 +2545,10 @@
     ],
     "typical_dosage": {
       "range": "30 mcg per day covers normal needs, and food usually provides it.",
+      "range_refs": [],
       "food": "With or without food",
       "timing_notes": "Tell your doctor and stop high doses at least 2–3 days before blood tests, or longer if told to.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -2154,15 +2559,28 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "No direct toxicity known",
-        "False lab results at high doses"
+        {
+          "text": "No direct toxicity known",
+          "refs": []
+        },
+        {
+          "text": "False lab results at high doses",
+          "refs": [
+            "li-2017"
+          ]
+        }
       ],
       "upper_limit": "No upper limit has been set, but the lab test problem is a practical one.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Blood tests (heart troponin, thyroid, hormones, tumor markers)",
           "level": "avoid",
           "effect": "High doses can give falsely high or low results. A missed heart attack is the biggest worry.",
+          "refs": [
+            "li-2017",
+            "dasgupta-2022"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2170,6 +2588,7 @@
           "with": "Some epilepsy medicines (carbamazepine, phenytoin)",
           "level": "note",
           "effect": "Long-term use can lower biotin levels.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2177,6 +2596,7 @@
           "with": "Pantothenic acid in high doses",
           "level": "note",
           "effect": "They share a transporter, so megadoses of one can reduce uptake of the other.",
+          "refs": [],
           "matches_ids": [
             "vitamin-b5"
           ],
@@ -2184,8 +2604,18 @@
         }
       ],
       "who_should_avoid": [
-        "Anyone having blood tests soon should avoid high doses",
-        "People being checked for chest pain or thyroid disease"
+        {
+          "text": "Anyone having blood tests soon should avoid high doses",
+          "refs": [
+            "li-2017"
+          ]
+        },
+        {
+          "text": "People being checked for chest pain or thyroid disease",
+          "refs": [
+            "dasgupta-2022"
+          ]
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -2205,6 +2635,16 @@
         "id": "chiu-2025",
         "citation": "Chiu KC, et al. Biotin interference in routine clinical immunoassays. Pract Lab Med. 2025;45:e00472.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40417451/"
+      },
+      {
+        "id": "li-2017",
+        "citation": "Li D, et al. Association of Biotin Ingestion With Performance of Hormone and Nonhormone Assays in Healthy Adults. JAMA. 2017;318(12):1150–1160.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28973622/"
+      },
+      {
+        "id": "dasgupta-2022",
+        "citation": "Dasgupta A. Immunoassay design and biotin interference. Adv Clin Chem. 2022;109:165–183.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35953126/"
       }
     ]
   },
@@ -2340,8 +2780,12 @@
     ],
     "typical_dosage": {
       "range": "400 mcg per day for adults, and for anyone who could become pregnant, starting at least 1–3 months before conception. Higher doses (4–5 mg) are for high-risk pregnancies under medical care.",
+      "range_refs": [
+        "li-2026"
+      ],
       "food": "With or without food",
       "timing_notes": "Take it daily. Do not wait for a positive pregnancy test.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -2352,15 +2796,27 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Well tolerated at normal doses",
-        "Irritability or trouble sleeping reported by some at high doses of methylfolate"
+        {
+          "text": "Well tolerated at normal doses",
+          "refs": []
+        },
+        {
+          "text": "Irritability or trouble sleeping reported by some at high doses of methylfolate",
+          "refs": []
+        }
       ],
       "upper_limit": "1,000 mcg per day of folic acid from supplements and fortified food for adults. Natural food folate has no limit.",
+      "upper_limit_refs": [
+        "efsa-fol-2023"
+      ],
       "interactions": [
         {
           "with": "Methotrexate",
           "level": "caution",
-          "effect": "Folate can reduce its effect in cancer treatment, yet it is often prescribed alongside low doses for arthritis. Follow your doctor.",
+          "effect": "Folate can reduce its effect in cancer treatment. In rheumatoid arthritis it is given on purpose, and it cut stomach and liver side effects in trials. Follow your doctor.",
+          "refs": [
+            "shea-2014"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2368,6 +2824,9 @@
           "with": "Phenytoin and some other epilepsy medicines",
           "level": "caution",
           "effect": "Folate can lower drug levels, and the drugs lower folate.",
+          "refs": [
+            "seligmann-1999"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2375,6 +2834,10 @@
           "with": "Vitamin B12",
           "level": "note",
           "effect": "High folate can hide the anemia of B12 deficiency while nerve damage continues.",
+          "refs": [
+            "efsa-fol-2023",
+            "brantigan-1997"
+          ],
           "matches_ids": [
             "vitamin-b12"
           ],
@@ -2382,8 +2845,16 @@
         }
       ],
       "who_should_avoid": [
-        "People with untreated B12 deficiency should not take high doses",
-        "People being treated for cancer, unless their team agrees"
+        {
+          "text": "People with untreated B12 deficiency should not take high doses",
+          "refs": [
+            "efsa-fol-2023"
+          ]
+        },
+        {
+          "text": "People being treated for cancer, unless their team agrees",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -2429,6 +2900,26 @@
         "id": "schon-2025",
         "citation": "Schön C, et al. Pharmacokinetics of (6S)-5-methyltetrahydrofolate dicholine salt compared to folic acid: a randomized double-blind single dose cross-over study. Food Nutr Res. 2025;69.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41059007/"
+      },
+      {
+        "id": "efsa-fol-2023",
+        "citation": "European Food Safety Authority (EFSA). Scientific opinion on the tolerable upper intake level for folate. EFSA J. 2023;21(11):e08353.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37965303/"
+      },
+      {
+        "id": "shea-2014",
+        "citation": "Shea B, et al. Folic acid and folinic acid for reducing side effects in patients receiving methotrexate for rheumatoid arthritis. J Rheumatol. 2014;41(6):1049–1060.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24737913/"
+      },
+      {
+        "id": "seligmann-1999",
+        "citation": "Seligmann H, et al. Phenytoin-folic acid interaction: a lesson to be learned. Clin Neuropharmacol. 1999;22(5):268–272.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10516876/"
+      },
+      {
+        "id": "brantigan-1997",
+        "citation": "Brantigan CO. Folate supplementation and the risk of masking vitamin B12 deficiency. JAMA. 1997;277(11):884–885.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9062324/"
       }
     ]
   },
@@ -2563,9 +3054,15 @@
       }
     ],
     "typical_dosage": {
-      "range": "2.4 mcg per day covers normal needs. Vegans often take 50–100 mcg daily or 2,000 mcg weekly. Deficiency is treated with 1,000–2,000 mcg per day.",
+      "range": "4 mcg per day covers normal needs in Europe, and 2.4 mcg in the US. Vegans often take 50–100 mcg daily or 2,000 mcg weekly. Deficiency is treated with 1,000–2,000 mcg per day.",
+      "range_refs": [
+        "efsa-b12-2015",
+        "chan-2016",
+        "gomollon-2017"
+      ],
       "food": "With or without food",
       "timing_notes": "Sublingual tablets are not clearly better than swallowed ones.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -2576,15 +3073,25 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Very well tolerated",
-        "Rarely, acne-like breakouts at high doses"
+        {
+          "text": "Very well tolerated",
+          "refs": []
+        },
+        {
+          "text": "Rarely, acne-like breakouts at high doses",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set, because no toxicity is known.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Metformin",
           "level": "note",
           "effect": "Long-term use lowers B12. Ask for a yearly blood test.",
+          "refs": [
+            "amare-2026"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2592,6 +3099,9 @@
           "with": "Acid reducers (omeprazole, famotidine)",
           "level": "note",
           "effect": "Long-term use reduces absorption from food. Supplements are still absorbed.",
+          "refs": [
+            "alanazi-2026"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2599,6 +3109,10 @@
           "with": "Folate in high doses",
           "level": "note",
           "effect": "High folate can hide the anemia of B12 deficiency while nerve damage continues.",
+          "refs": [
+            "efsa-fol-2023",
+            "brantigan-1997"
+          ],
           "matches_ids": [
             "vitamin-b9"
           ],
@@ -2608,13 +3122,28 @@
           "with": "Nitrous oxide (medical or recreational)",
           "level": "avoid",
           "effect": "Inactivates B12 and can cause sudden nerve damage in people who are low.",
+          "refs": [
+            "mustaquim-2026"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with Leber hereditary optic neuropathy should avoid cyanocobalamin",
-        "Anyone with numbness, balance problems or memory loss should be tested before self-treating"
+        {
+          "text": "People with Leber hereditary optic neuropathy should avoid cyanocobalamin",
+          "refs": []
+        },
+        {
+          "text": "Anyone with numbness, balance problems or memory loss should be tested before self-treating",
+          "refs": []
+        },
+        {
+          "text": "People having chemotherapy, unless their team agrees. In one breast cancer study, B12 use around treatment was linked to worse survival",
+          "refs": [
+            "ambrosone-2020"
+          ]
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -2659,6 +3188,41 @@
         "id": "gomollon-2017",
         "citation": "Gomollón F, et al. Oral cyanocobalamin is effective in the treatment of vitamin B12 deficiency in Crohn's disease. Nutrients. 2017;9(3):E308.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28335526/"
+      },
+      {
+        "id": "efsa-b12-2015",
+        "citation": "European Food Safety Authority (EFSA). Scientific Opinion on Dietary Reference Values for cobalamin (vitamin B12). EFSA J. 2015;13(7):4150.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42109795/"
+      },
+      {
+        "id": "amare-2026",
+        "citation": "Amare KA, et al. Vitamin B12 deficiency in metformin-treated adults with type 2 diabetes mellitus in Africa: A systematic review and meta-analysis. Metabol Open. 2026;32:100524.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43031858/"
+      },
+      {
+        "id": "alanazi-2026",
+        "citation": "Alanazi S, et al. Association between proton pump inhibitor use and vitamin B12 deficiency: a retrospective cohort study in primary care centers in Riyadh, Saudi Arabia. Ann Saudi Med. 2026;46(3):159–168.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42251516/"
+      },
+      {
+        "id": "efsa-fol-2023",
+        "citation": "European Food Safety Authority (EFSA). Scientific opinion on the tolerable upper intake level for folate. EFSA J. 2023;21(11):e08353.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37965303/"
+      },
+      {
+        "id": "brantigan-1997",
+        "citation": "Brantigan CO. Folate supplementation and the risk of masking vitamin B12 deficiency. JAMA. 1997;277(11):884–885.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9062324/"
+      },
+      {
+        "id": "mustaquim-2026",
+        "citation": "Mustaquim B, et al. Characteristic MRI findings of nitrous oxide-induced subacute combined degeneration despite low-normal vitamin B12 levels. Radiol Case Rep. 2026;21(11):5569–5572.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42699751/"
+      },
+      {
+        "id": "ambrosone-2020",
+        "citation": "Ambrosone CB, et al. Dietary Supplement Use During Chemotherapy and Survival Outcomes of Patients With Breast Cancer Enrolled in a Cooperative Group Clinical Trial (SWOG S0221). J Clin Oncol. 2020;38(8):804–814.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31855498/"
       }
     ]
   },
@@ -2831,8 +3395,13 @@
     ],
     "typical_dosage": {
       "range": "200–350 mg of elemental magnesium daily. RDA from all sources: 400–420 mg for men, 310–320 mg for women.",
+      "range_refs": [
+        "argeros-2025",
+        "nih-ods"
+      ],
       "food": "With food",
       "timing_notes": "Taking it with food reduces stomach upset. Evening is popular for sleep, but total daily intake matters more than timing. Split doses above 200 mg.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Evening",
@@ -2843,15 +3412,28 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Diarrhea, nausea and cramping, especially with oxide and citrate",
-        "Dangerously high blood magnesium, mainly in people with poor kidney function or at very high doses"
+        {
+          "text": "Diarrhea, nausea and cramping, especially with oxide and citrate",
+          "refs": []
+        },
+        {
+          "text": "Dangerously high blood magnesium, mainly in people with poor kidney function or at very high doses",
+          "refs": []
+        }
       ],
       "upper_limit": "350 mg per day from supplements and medicines (US adult limit, set to avoid diarrhea). Magnesium in food does not count.",
+      "upper_limit_refs": [
+        "nih-ods"
+      ],
       "interactions": [
         {
           "with": "Tetracycline and quinolone antibiotics",
           "level": "avoid",
-          "effect": "Magnesium binds the antibiotic and blocks its absorption. Do not take them together; ask your pharmacist how far apart to space them.",
+          "effect": "Magnesium binds the antibiotic and blocks its absorption. An antacid with magnesium and aluminum cut ciprofloxacin absorption by up to 85%. Do not take them together; ask your pharmacist how far apart to space them.",
+          "refs": [
+            "nix-1989",
+            "neuvonen-1976"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2859,6 +3441,7 @@
           "with": "Bisphosphonates (osteoporosis medicines)",
           "level": "caution",
           "effect": "Reduces absorption of the medicine. Separate them by at least 2 hours.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2866,6 +3449,9 @@
           "with": "Blood pressure medicines",
           "level": "caution",
           "effect": "May add slightly to the blood-pressure-lowering effect.",
+          "refs": [
+            "argeros-2025"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2873,15 +3459,32 @@
           "with": "Zinc",
           "level": "note",
           "effect": "Very high zinc doses can reduce magnesium absorption. Take them at different times.",
+          "refs": [],
           "matches_ids": [
             "zinc"
           ],
           "matches_tags": []
+        },
+        {
+          "with": "Levothyroxine (thyroid medicine)",
+          "level": "caution",
+          "effect": "Magnesium reduced absorption by up to about 12% in a 2025 trial. Take them at different times.",
+          "refs": [
+            "attinger-2025"
+          ],
+          "matches_ids": [],
+          "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with kidney disease, unless a clinician agrees",
-        "People with heart block or myasthenia gravis, unless a clinician agrees"
+        {
+          "text": "People with kidney disease, unless a clinician agrees",
+          "refs": []
+        },
+        {
+          "text": "People with heart block or myasthenia gravis, unless a clinician agrees",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -2951,6 +3554,21 @@
         "id": "merschmann-2025",
         "citation": "Merschmann R, et al. Bioavailability of magnesium and potassium salts used as potential substitutes for sodium chloride in human nutrition - a review. Mol Nutr Food Res. 2025;69(22):e70227.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40931546/"
+      },
+      {
+        "id": "nix-1989",
+        "citation": "Nix DE, et al. Effects of aluminum and magnesium antacids and ranitidine on the absorption of ciprofloxacin. Clin Pharmacol Ther. 1989;46(6):700–705.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2598571/"
+      },
+      {
+        "id": "neuvonen-1976",
+        "citation": "Neuvonen PJ. Interactions with the absorption of tetracyclines. Drugs. 1976;11(1):45–54.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/946598/"
+      },
+      {
+        "id": "attinger-2025",
+        "citation": "Attinger MC, et al. Single Center, Open-Label, Randomized Crossover Trial on Drug-Drug Interactions of Levothyroxine/Magnesium-Citrate and Levothyroxine/Magnesium-Aspartate in Healthy Subjects-The ThyroMag Trial. Clin Transl Sci. 2025;18(11):e70409.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41221788/"
       }
     ]
   },
@@ -3084,9 +3702,13 @@
       }
     ],
     "typical_dosage": {
-      "range": "8 mg per day for women and 11 mg for men covers normal needs. Supplements of 10–15 mg are plenty.",
+      "range": "7.5–12.7 mg per day for women and 9.4–16.3 mg for men covers normal needs in Europe, depending on diet. US figures are 8 mg and 11 mg. Supplements of 10–15 mg are plenty.",
+      "range_refs": [
+        "efsa-zn-2014"
+      ],
       "food": "With food",
       "timing_notes": "Food prevents nausea. Keep it apart from iron and calcium supplements.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -3097,16 +3719,36 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Nausea, especially on an empty stomach",
-        "Metallic taste from lozenges",
-        "Copper deficiency, anemia and nerve damage from long-term high doses"
+        {
+          "text": "Nausea, especially on an empty stomach",
+          "refs": [
+            "nault-2024"
+          ]
+        },
+        {
+          "text": "Metallic taste from lozenges",
+          "refs": []
+        },
+        {
+          "text": "Copper deficiency, anemia and nerve damage from long-term high doses",
+          "refs": [
+            "duncan-2015"
+          ]
+        }
       ],
       "upper_limit": "40 mg per day from all sources for adults. Never use zinc nasal sprays or gels, which have been linked to permanent loss of smell.",
+      "upper_limit_refs": [
+        "alexander-2006"
+      ],
       "interactions": [
         {
           "with": "Tetracycline and quinolone antibiotics",
           "level": "avoid",
-          "effect": "Zinc binds the antibiotic and blocks its absorption. Do not take them together; ask your pharmacist how far apart to space them.",
+          "effect": "Zinc binds the antibiotic and blocks some of its absorption. Doxycycline was not affected in one small study. Do not take them together; ask your pharmacist how far apart to space them.",
+          "refs": [
+            "polk-1989",
+            "penttila-1975"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -3114,6 +3756,9 @@
           "with": "Copper",
           "level": "caution",
           "effect": "High-dose zinc blocks copper absorption. Long-term use can cause copper deficiency.",
+          "refs": [
+            "duncan-2015"
+          ],
           "matches_ids": [
             "copper"
           ],
@@ -3123,6 +3768,7 @@
           "with": "Iron supplements",
           "level": "note",
           "effect": "Large doses compete for absorption. Take them at different times.",
+          "refs": [],
           "matches_ids": [
             "iron"
           ],
@@ -3132,6 +3778,7 @@
           "with": "Magnesium",
           "level": "note",
           "effect": "Very high zinc doses can reduce magnesium absorption. Take them at different times.",
+          "refs": [],
           "matches_ids": [
             "magnesium"
           ],
@@ -3141,13 +3788,22 @@
           "with": "Penicillamine",
           "level": "caution",
           "effect": "Zinc reduces absorption of this medicine.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with copper deficiency",
-        "Anyone with unexplained numbness or anemia who takes high-dose zinc should stop and see a doctor"
+        {
+          "text": "People with copper deficiency",
+          "refs": []
+        },
+        {
+          "text": "Anyone with unexplained numbness or anemia who takes high-dose zinc should stop and see a doctor",
+          "refs": [
+            "duncan-2015"
+          ]
+        }
       ],
       "cycling": "Do not take more than 40 mg per day for more than a few weeks without medical advice."
     },
@@ -3192,6 +3848,31 @@
         "id": "goodrich-2026",
         "citation": "Goodrich Z, Schneider J. Zinc-associated copper deficiency myelopathy: a case report. Clin Neuropharmacol. 2026;49(6):231–234.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42757636/"
+      },
+      {
+        "id": "efsa-zn-2014",
+        "citation": "European Food Safety Authority (EFSA). Scientific Opinion on Dietary Reference Values for zinc. EFSA J. 2014;12(10):3844.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42087959/"
+      },
+      {
+        "id": "alexander-2006",
+        "citation": "Alexander TH, Davidson TM. Intranasal zinc and anosmia: the zinc-induced anosmia syndrome. Laryngoscope. 2006;116(2):217–220.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16467707/"
+      },
+      {
+        "id": "polk-1989",
+        "citation": "Polk RE, et al. Effect of ferrous sulfate and multivitamins with zinc on absorption of ciprofloxacin in normal volunteers. Antimicrob Agents Chemother. 1989;33(11):1841–1844.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2610494/"
+      },
+      {
+        "id": "penttila-1975",
+        "citation": "Penttilä O, et al. Effect of zinc sulphate on the absorption of tetracycline and doxycycline in man. Eur J Clin Pharmacol. 1975;9(2-3):131–134.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/786686/"
+      },
+      {
+        "id": "duncan-2015",
+        "citation": "Duncan A, et al. The risk of copper deficiency in patients prescribed zinc supplements. J Clin Pathol. 2015;68(9):723–725.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26085547/"
       }
     ]
   },
@@ -3318,8 +3999,13 @@
     ],
     "typical_dosage": {
       "range": "Only if tests show that you are low: often 40–65 mg of elemental iron every other day. Needs from food: 8 mg per day for men, 18 mg for women before menopause.",
+      "range_refs": [
+        "stoffel-2020",
+        "vonsiebenthal-2023"
+      ],
       "food": "Fasted",
       "timing_notes": "Take it in the morning with water or vitamin C. Keep coffee, tea, dairy and calcium at least 1 hour away. If it upsets your stomach, take it with a little food.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -3330,15 +4016,30 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Constipation, nausea and stomach pain",
-        "Dark stools, which are harmless"
+        {
+          "text": "Constipation, nausea and stomach pain",
+          "refs": [
+            "tolkien-2015"
+          ]
+        },
+        {
+          "text": "Dark stools, which are harmless",
+          "refs": []
+        }
       ],
-      "upper_limit": "45 mg per day for adults unless a doctor prescribes more. Iron overdose can kill a child. Keep it locked away.",
+      "upper_limit": "45 mg per day for adults in the US unless a doctor prescribes more. European regulators consider up to 40 mg safe. Iron overdose can kill a child. Keep it locked away.",
+      "upper_limit_refs": [
+        "efsa-fe-2024"
+      ],
       "interactions": [
         {
           "with": "Tetracycline and quinolone antibiotics",
           "level": "avoid",
           "effect": "Iron binds the antibiotic and blocks its absorption. Do not take them together; ask your pharmacist how far apart to space them.",
+          "refs": [
+            "neuvonen-1970",
+            "polk-1989"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -3346,6 +4047,9 @@
           "with": "Levothyroxine",
           "level": "caution",
           "effect": "Iron blocks absorption. Keep them at least 4 hours apart.",
+          "refs": [
+            "campbell-1992"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -3353,6 +4057,7 @@
           "with": "Vitamin C",
           "level": "note",
           "effect": "Improves absorption of plant-based and supplemental iron. Helpful if you are low, harmful if you have iron overload.",
+          "refs": [],
           "matches_ids": [
             "vitamin-c"
           ],
@@ -3362,6 +4067,7 @@
           "with": "Calcium",
           "level": "note",
           "effect": "Calcium can reduce iron absorption. Take them at different times.",
+          "refs": [],
           "matches_ids": [
             "calcium"
           ],
@@ -3371,6 +4077,7 @@
           "with": "Zinc",
           "level": "note",
           "effect": "Large doses compete for absorption. Take them at different times.",
+          "refs": [],
           "matches_ids": [
             "zinc"
           ],
@@ -3380,6 +4087,9 @@
           "with": "Tea, coffee and polyphenol extracts",
           "level": "note",
           "effect": "They cut absorption. Leaving 1 hour between tea and an iron-rich meal roughly halved the effect in one trial.",
+          "refs": [
+            "ahmadfuzi-2017"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -3387,13 +4097,20 @@
           "with": "Acid reducers",
           "level": "note",
           "effect": "Lower stomach acid reduces iron absorption.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "Men and postmenopausal women, unless a test shows a deficiency, because it may signal hidden bleeding",
-        "People with hemochromatosis or repeated blood transfusions"
+        {
+          "text": "Men and postmenopausal women, unless a test shows a deficiency, because it may signal hidden bleeding",
+          "refs": []
+        },
+        {
+          "text": "People with hemochromatosis or repeated blood transfusions",
+          "refs": []
+        }
       ],
       "cycling": "Retest after about 3 months. Stop when your stores are normal, unless told otherwise."
     },
@@ -3438,6 +4155,26 @@
         "id": "ahmadfuzi-2017",
         "citation": "Ahmad Fuzi SF, et al. A 1-h time interval between a meal containing iron and consumption of tea attenuates the inhibitory effects on iron absorption: a controlled trial in a cohort of healthy UK women using a stable iron isotope. Am J Clin Nutr. 2017;106(6):1413–1421.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29046302/"
+      },
+      {
+        "id": "efsa-fe-2024",
+        "citation": "European Food Safety Authority (EFSA). Scientific opinion on the tolerable upper intake level for iron. EFSA J. 2024;22(6):e8819.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38868106/"
+      },
+      {
+        "id": "neuvonen-1970",
+        "citation": "Neuvonen PJ, et al. Interference of iron with the absorption of tetracyclines in man. Br Med J. 1970;4(5734):532–534.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/5483323/"
+      },
+      {
+        "id": "polk-1989",
+        "citation": "Polk RE, et al. Effect of ferrous sulfate and multivitamins with zinc on absorption of ciprofloxacin in normal volunteers. Antimicrob Agents Chemother. 1989;33(11):1841–1844.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2610494/"
+      },
+      {
+        "id": "campbell-1992",
+        "citation": "Campbell NR, et al. Ferrous sulfate reduces thyroxine efficacy in patients with hypothyroidism. Ann Intern Med. 1992;117(12):1010–1013.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1443969/"
       }
     ]
   },
@@ -3559,8 +4296,10 @@
     ],
     "typical_dosage": {
       "range": "1,000 mg per day from all sources (1,200 mg for women over 50 and everyone over 70). Supplement only the gap, usually 300–600 mg.",
+      "range_refs": [],
       "food": "With food",
       "timing_notes": "No more than 500 mg at a time.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -3571,15 +4310,30 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Constipation, gas and bloating",
-        "Kidney stones at high supplement doses"
+        {
+          "text": "Constipation, gas and bloating",
+          "refs": []
+        },
+        {
+          "text": "Kidney stones at high supplement doses",
+          "refs": []
+        }
       ],
       "upper_limit": "2,500 mg per day from all sources for adults up to 50, and 2,000 mg after that. Heart safety is debated: one meta-analysis found about 15% more heart disease in postmenopausal women, while another found no link.",
+      "upper_limit_refs": [
+        "efsa-ca-2012",
+        "myung-2021",
+        "sim-2023"
+      ],
       "interactions": [
         {
           "with": "Tetracycline and quinolone antibiotics",
           "level": "avoid",
           "effect": "Calcium binds the antibiotic and blocks its absorption. Do not take them together; ask your pharmacist how far apart to space them.",
+          "refs": [
+            "neuvonen-1991",
+            "neuvonen-1976"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -3587,13 +4341,19 @@
           "with": "Levothyroxine",
           "level": "caution",
           "effect": "Calcium blocks absorption. Keep them at least 4 hours apart.",
+          "refs": [
+            "singh-2000"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Bisphosphonates (osteoporosis medicines)",
           "level": "avoid",
-          "effect": "Calcium blocks their absorption. Take the medicine first, at least 30–60 minutes before.",
+          "effect": "These medicines are barely absorbed if anything but water is in the stomach. Food cut alendronate absorption by more than 85%, and calcium binds it too. Take the medicine first, at least 30–60 minutes before.",
+          "refs": [
+            "gertz-1995"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -3601,6 +4361,10 @@
           "with": "Thiazide diuretics",
           "level": "caution",
           "effect": "Both raise calcium. Levels can climb too high.",
+          "refs": [
+            "crowe-1984",
+            "boulard-1994"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -3608,6 +4372,7 @@
           "with": "Iron",
           "level": "note",
           "effect": "Calcium can reduce iron absorption. Take them at different times.",
+          "refs": [],
           "matches_ids": [
             "iron"
           ],
@@ -3617,6 +4382,7 @@
           "with": "Vitamin D3",
           "level": "caution",
           "effect": "Vitamin D raises calcium absorption. Count your total calcium.",
+          "refs": [],
           "matches_ids": [
             "vitamin-d3"
           ],
@@ -3626,6 +4392,7 @@
           "with": "Zinc and magnesium",
           "level": "note",
           "effect": "Large calcium doses can reduce absorption of other minerals. Space them out.",
+          "refs": [],
           "matches_ids": [
             "zinc",
             "magnesium"
@@ -3634,8 +4401,14 @@
         }
       ],
       "who_should_avoid": [
-        "People with high blood calcium or an overactive parathyroid gland",
-        "People with kidney stones or kidney disease, unless a clinician agrees"
+        {
+          "text": "People with high blood calcium or an overactive parathyroid gland",
+          "refs": []
+        },
+        {
+          "text": "People with kidney stones or kidney disease, unless a clinician agrees",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -3680,6 +4453,41 @@
         "id": "sim-2023",
         "citation": "Sim MG, et al. Association between calcium supplementation and the risk of cardiovascular disease and stroke: a systematic review and meta-analysis. Heart Lung Circ. 2023;32(10):1230–1239.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37743221/"
+      },
+      {
+        "id": "efsa-ca-2012",
+        "citation": "European Food Safety Authority (EFSA). Scientific Opinion on the Tolerable Upper Intake Level of calcium. EFSA J. 2012;10(7):2814.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42016128/"
+      },
+      {
+        "id": "neuvonen-1991",
+        "citation": "Neuvonen PJ, et al. Interference of dairy products with the absorption of ciprofloxacin. Clin Pharmacol Ther. 1991;50(5 Pt 1):498–502.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1934862/"
+      },
+      {
+        "id": "neuvonen-1976",
+        "citation": "Neuvonen PJ. Interactions with the absorption of tetracyclines. Drugs. 1976;11(1):45–54.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/946598/"
+      },
+      {
+        "id": "singh-2000",
+        "citation": "Singh N, et al. Effect of calcium carbonate on the absorption of levothyroxine. JAMA. 2000;283(21):2822–2825.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10838651/"
+      },
+      {
+        "id": "gertz-1995",
+        "citation": "Gertz BJ, et al. Studies of the oral bioavailability of alendronate. Clin Pharmacol Ther. 1995;58(3):288–298.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7554702/"
+      },
+      {
+        "id": "crowe-1984",
+        "citation": "Crowe M, et al. Hypercalcaemia following vitamin D and thiazide therapy in the elderly. Practitioner. 1984;228(1389):312–313.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6709583/"
+      },
+      {
+        "id": "boulard-1994",
+        "citation": "Boulard JC, et al. Symptomatic hypercalcemia after vitamin D-thiazide diuretics combination. Two cases in elderly women. Presse Med. 1994;23(2):96.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8140079/"
       }
     ]
   },
@@ -3792,9 +4600,14 @@
       }
     ],
     "typical_dosage": {
-      "range": "55 mcg per day covers normal needs, and food usually provides it. Thyroid trials often used 200 mcg per day for a limited time, under medical care.",
+      "range": "55 mcg per day covers normal needs in the US, and 70 mcg in Europe. Food usually provides it. Thyroid trials often used 200 mcg per day for a limited time, under medical care.",
+      "range_refs": [
+        "efsa-se-2014",
+        "huwiler-2024"
+      ],
       "food": "With or without food",
       "timing_notes": "One or two Brazil nuts can cover a day's needs.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -3805,15 +4618,29 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Hair loss, brittle nails and garlic breath, which are early signs of too much",
-        "Nausea and nerve problems with larger excess"
+        {
+          "text": "Hair loss, brittle nails and garlic breath, which are early signs of too much",
+          "refs": [
+            "efsa-se-2023"
+          ]
+        },
+        {
+          "text": "Nausea and nerve problems with larger excess",
+          "refs": []
+        }
       ],
       "upper_limit": "255 mcg per day from all sources in Europe, set in 2023 because of hair loss in a large trial. The US limit is 400 mcg.",
+      "upper_limit_refs": [
+        "efsa-se-2023"
+      ],
       "interactions": [
         {
           "with": "Vitamin E",
           "level": "caution",
           "effect": "In SELECT, men with high vitamin E levels who took selenium had more high-grade prostate cancer.",
+          "refs": [
+            "albanes-2014"
+          ],
           "matches_ids": [
             "vitamin-e"
           ],
@@ -3823,6 +4650,7 @@
           "with": "Iodine",
           "level": "note",
           "effect": "Both affect the thyroid. Do not combine high doses without testing.",
+          "refs": [],
           "matches_ids": [
             "iodine"
           ],
@@ -3832,13 +4660,20 @@
           "with": "Warfarin and similar blood thinners",
           "level": "note",
           "effect": "High doses may increase bleeding risk.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "Anyone already eating Brazil nuts daily",
-        "People with high selenium levels or a history of skin cancer, unless a clinician agrees"
+        {
+          "text": "Anyone already eating Brazil nuts daily",
+          "refs": []
+        },
+        {
+          "text": "People with high selenium levels or a history of skin cancer, unless a clinician agrees",
+          "refs": []
+        }
       ],
       "cycling": "Do not take high doses long term."
     },
@@ -3873,6 +4708,11 @@
         "id": "albanes-2014",
         "citation": "Albanes D, et al. Plasma tocopherols and risk of prostate cancer in the Selenium and Vitamin E Cancer Prevention Trial (SELECT). Cancer Prev Res (Phila). 2014;7(9):886–895.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24961880/"
+      },
+      {
+        "id": "efsa-se-2014",
+        "citation": "European Food Safety Authority (EFSA). Scientific Opinion on Dietary Reference Values for selenium. EFSA J. 2014;12(10):3846.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42087966/"
       }
     ]
   },
@@ -3976,9 +4816,13 @@
       }
     ],
     "typical_dosage": {
-      "range": "150 mcg per day for adults, 220 mcg in pregnancy and 290 mcg when breastfeeding, food included.",
+      "range": "150 mcg per day for adults, food included. In pregnancy and when breastfeeding, Europe advises 200 mcg, and the US advises 220 and 290 mcg.",
+      "range_refs": [
+        "efsa-i-2014"
+      ],
       "food": "With or without food",
       "timing_notes": "Most useful for vegans, people who avoid iodized salt, and anyone pregnant or planning to be.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -3989,22 +4833,38 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Acne-like rash",
-        "Underactive or overactive thyroid with excess"
+        {
+          "text": "Acne-like rash",
+          "refs": []
+        },
+        {
+          "text": "Underactive or overactive thyroid with excess",
+          "refs": [
+            "leung-2014",
+            "katagiri-2017"
+          ]
+        }
       ],
       "upper_limit": "1,100 mcg per day in the US, and 600 mcg in Europe.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Thyroid medicines (levothyroxine, methimazole)",
           "level": "caution",
           "effect": "Extra iodine can upset your dose. Ask your doctor first.",
+          "refs": [
+            "leung-2014"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Lithium",
           "level": "caution",
-          "effect": "Both can slow the thyroid.",
+          "effect": "Lithium already raises the risk of thyroid problems slightly, and excess iodine can add to it.",
+          "refs": [
+            "chan-2025"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -4012,6 +4872,9 @@
           "with": "Amiodarone",
           "level": "caution",
           "effect": "This heart medicine already contains a large amount of iodine.",
+          "refs": [
+            "nagesh-2026"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -4019,6 +4882,7 @@
           "with": "Selenium",
           "level": "note",
           "effect": "Both affect the thyroid. Do not combine high doses without testing.",
+          "refs": [],
           "matches_ids": [
             "selenium"
           ],
@@ -4026,7 +4890,12 @@
         }
       ],
       "who_should_avoid": [
-        "People with Hashimoto's, Graves' disease or thyroid nodules, unless a clinician agrees"
+        {
+          "text": "People with Hashimoto's, Graves' disease or thyroid nodules, unless a clinician agrees",
+          "refs": [
+            "leung-2014"
+          ]
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -4056,6 +4925,26 @@
         "id": "melse-2025",
         "citation": "Melse-Boonstra A, et al. Content, bio-accessibility and intake of iodine from seaweed-containing food products available in The Netherlands. Eur J Nutr. 2025;65(1):7.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41351699/"
+      },
+      {
+        "id": "efsa-i-2014",
+        "citation": "European Food Safety Authority (EFSA). Scientific Opinion on Dietary Reference Values for iodine. EFSA J. 2014;12(5):3660.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42125360/"
+      },
+      {
+        "id": "leung-2014",
+        "citation": "Leung AM, Braverman LE. Consequences of excess iodine. Nat Rev Endocrinol. 2014;10(3):136–142.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24342882/"
+      },
+      {
+        "id": "chan-2025",
+        "citation": "Chan JKN, et al. Lithium for Bipolar Disorder and Risk of Thyroid Dysfunction and Chronic Kidney Disease. JAMA Netw Open. 2025;8(2):e2458608.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39932712/"
+      },
+      {
+        "id": "nagesh-2026",
+        "citation": "Nagesh S, et al. Amiodarone-Associated Thyroid Dysfunction: Current Evidence and a Practical Approach to Management. Indian Heart J. 2026;78(5):277–283.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42520855/"
       }
     ]
   },
@@ -4185,8 +5074,10 @@
     ],
     "typical_dosage": {
       "range": "2,600 mg per day for women and 3,400 mg for men, mostly from food. Higher-dose supplements only under medical care.",
+      "range_refs": [],
       "food": "With food",
       "timing_notes": "Spread intake through the day. Never take a large dose at once or on an empty stomach.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -4197,15 +5088,28 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Nausea, stomach pain and diarrhea from supplements",
-        "Dangerous heart rhythm if blood potassium gets too high"
+        {
+          "text": "Nausea, stomach pain and diarrhea from supplements",
+          "refs": []
+        },
+        {
+          "text": "Dangerous heart rhythm if blood potassium gets too high",
+          "refs": [
+            "chan-1992"
+          ]
+        }
       ],
       "upper_limit": "No upper limit is set for food in healthy people. Do not take supplements above 99 mg per dose without medical advice.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "ACE inhibitors, ARBs and potassium-sparing diuretics",
           "level": "avoid",
           "effect": "These medicines raise blood potassium. Extra potassium can reach dangerous levels and affect the heart.",
+          "refs": [
+            "chan-1992",
+            "dixit-2019"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -4213,6 +5117,10 @@
           "with": "NSAIDs, trimethoprim and heparin",
           "level": "caution",
           "effect": "These can also raise potassium.",
+          "refs": [
+            "acharya-2025",
+            "weigle-2024"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -4220,6 +5128,9 @@
           "with": "Digoxin",
           "level": "caution",
           "effect": "Potassium that is too high or too low makes this medicine dangerous.",
+          "refs": [
+            "pfirman-2021"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -4227,6 +5138,7 @@
           "with": "Electrolyte products",
           "level": "note",
           "effect": "These often contain potassium. Count the total.",
+          "refs": [],
           "matches_ids": [
             "electrolytes"
           ],
@@ -4234,8 +5146,14 @@
         }
       ],
       "who_should_avoid": [
-        "People with kidney disease",
-        "People with Addison's disease or heart failure, unless a clinician agrees"
+        {
+          "text": "People with kidney disease",
+          "refs": []
+        },
+        {
+          "text": "People with Addison's disease or heart failure, unless a clinician agrees",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -4270,6 +5188,31 @@
         "id": "merschmann-2025",
         "citation": "Merschmann R, et al. Bioavailability of magnesium and potassium salts used as potential substitutes for sodium chloride in human nutrition - a review. Mol Nutr Food Res. 2025;69(22):e70227.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40931546/"
+      },
+      {
+        "id": "chan-1992",
+        "citation": "Chan TY, Critchley JA. Life-threatening hyperkalaemia in an elderly patient receiving captopril, furosemide (frusemide) and potassium supplements. Drug Saf. 1992;7(2):159–161.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1605901/"
+      },
+      {
+        "id": "dixit-2019",
+        "citation": "Dixit A, et al. Hyperkalemia in ambulant postcardiac surgery patients during combined therapy with angiotensin-converting enzyme inhibitor, spironolactone, and diet rich in potassium: A report of two cases and review of literature. Ann Card Anaesth. 2019;22(2):162–168.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30971598/"
+      },
+      {
+        "id": "acharya-2025",
+        "citation": "Acharya Basrur R, et al. Successful Use of Fludrocortisone for the Management of Trimethoprim-Sulfamethoxazole-Induced Hyperkalemia: A Case Series. Am J Trop Med Hyg. 2025;113(2):475–477.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40424991/"
+      },
+      {
+        "id": "weigle-2024",
+        "citation": "Weigle DP, et al. Uncommon and Unfavorable: Heparin-Induced Hyperkalemia. J Cardiothorac Vasc Anesth. 2024;38(9):2024–2027.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38937170/"
+      },
+      {
+        "id": "pfirman-2021",
+        "citation": "Pfirman KS, et al. Digoxin-Induced Bidirectional Ventricular Tachycardia in a Patient With Hypokalemia. JAMA Intern Med. 2021;181(6):850–852.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33818583/"
       }
     ]
   },
@@ -4375,8 +5318,10 @@
     ],
     "typical_dosage": {
       "range": "0.9 mg per day covers normal needs. Add 1–2 mg if you take 25 mg or more of zinc daily for longer than a few weeks.",
+      "range_refs": [],
       "food": "With food",
       "timing_notes": "Take it at a different time from zinc.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -4387,15 +5332,27 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Nausea and stomach pain at higher doses",
-        "Liver damage with long-term excess"
+        {
+          "text": "Nausea and stomach pain at higher doses",
+          "refs": []
+        },
+        {
+          "text": "Liver damage with long-term excess",
+          "refs": []
+        }
       ],
-      "upper_limit": "10 mg per day for adults in the US.",
+      "upper_limit": "10 mg per day for adults in the US. European regulators set 0.07 mg per kg of body weight in 2023, which is about 5 mg for a 70 kg adult.",
+      "upper_limit_refs": [
+        "efsa-cu-2023"
+      ],
       "interactions": [
         {
           "with": "Zinc",
           "level": "caution",
           "effect": "High-dose zinc blocks copper absorption. Long-term use can cause copper deficiency.",
+          "refs": [
+            "duncan-2015"
+          ],
           "matches_ids": [
             "zinc"
           ],
@@ -4405,6 +5362,9 @@
           "with": "Penicillamine",
           "level": "avoid",
           "effect": "This medicine removes copper, or is taken to do so.",
+          "refs": [
+            "luo-2026"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -4412,6 +5372,7 @@
           "with": "Vitamin C in very high doses",
           "level": "note",
           "effect": "May slightly reduce copper status.",
+          "refs": [],
           "matches_ids": [
             "vitamin-c"
           ],
@@ -4419,8 +5380,17 @@
         }
       ],
       "who_should_avoid": [
-        "People with Wilson's disease must never take copper",
-        "People with liver disease, unless a clinician agrees"
+        {
+          "text": "People with Wilson's disease must never take copper",
+          "refs": [
+            "luo-2026",
+            "efsa-cu-2023"
+          ]
+        },
+        {
+          "text": "People with liver disease, unless a clinician agrees",
+          "refs": []
+        }
       ],
       "cycling": "Stop once zinc use ends or levels are normal."
     },
@@ -4445,6 +5415,21 @@
         "id": "baker-1999",
         "citation": "Baker DH. Cupric oxide should not be used as a copper supplement for either animals or humans. J Nutr. 1999;129(12):2278–2279.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/10573563/"
+      },
+      {
+        "id": "efsa-cu-2023",
+        "citation": "European Food Safety Authority (EFSA). Re-evaluation of the existing health-based guidance values for copper and exposure assessment from all sources. EFSA J. 2023;21(1):e07728.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36694841/"
+      },
+      {
+        "id": "duncan-2015",
+        "citation": "Duncan A, et al. The risk of copper deficiency in patients prescribed zinc supplements. J Clin Pathol. 2015;68(9):723–725.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26085547/"
+      },
+      {
+        "id": "luo-2026",
+        "citation": "Luo Y, et al. Urinary copper at 1 month predicts early neurological worsening in treatment-naïve Wilson's disease on ultra-low dose penicillamine. Front Neurol. 2026;17:1946980.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43005414/"
       }
     ]
   },
@@ -4553,8 +5538,14 @@
     ],
     "typical_dosage": {
       "range": "3 mg per day in most supplements. Trials used 3–10 mg.",
+      "range_refs": [
+        "newnham-1994",
+        "rondanelli-2020",
+        "naghii-2011"
+      ],
       "food": "With or without food",
       "timing_notes": "Any time of day.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -4565,15 +5556,25 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Well tolerated at 3 mg",
-        "Nausea and skin problems at high doses"
+        {
+          "text": "Well tolerated at 3 mg",
+          "refs": []
+        },
+        {
+          "text": "Nausea and skin problems at high doses",
+          "refs": []
+        }
       ],
       "upper_limit": "20 mg per day for adults in the US and 10 mg in Europe.",
+      "upper_limit_refs": [
+        "efsa-bo-2021"
+      ],
       "interactions": [
         {
           "with": "Hormone therapy or hormone-sensitive conditions",
           "level": "caution",
           "effect": "Boron may raise estrogen or testosterone slightly.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -4581,6 +5582,7 @@
           "with": "Magnesium",
           "level": "note",
           "effect": "Boron may reduce magnesium losses in urine.",
+          "refs": [],
           "matches_ids": [
             "magnesium"
           ],
@@ -4588,9 +5590,18 @@
         }
       ],
       "who_should_avoid": [
-        "People with kidney disease, because boron leaves through the kidneys",
-        "People with hormone-sensitive cancers",
-        "Anyone pregnant or breastfeeding, because safety data are lacking"
+        {
+          "text": "People with kidney disease, because boron leaves through the kidneys",
+          "refs": []
+        },
+        {
+          "text": "People with hormone-sensitive cancers",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, because safety data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No evidence for or against cycling."
     },
@@ -4725,8 +5736,12 @@
     ],
     "typical_dosage": {
       "range": "200–400 mcg per day in most trials. Food supplies 25–35 mcg, which is considered adequate.",
+      "range_refs": [
+        "asbaghi-2020"
+      ],
       "food": "With food",
       "timing_notes": "Give it about 3 months, and check HbA1c with your doctor.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -4737,15 +5752,27 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Stomach upset, headache and dizziness",
-        "Rare reports of kidney or liver injury at high doses"
+        {
+          "text": "Stomach upset, headache and dizziness",
+          "refs": [
+            "onakpoya-2013"
+          ]
+        },
+        {
+          "text": "Rare reports of kidney or liver injury at high doses",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set. Staying at or below 400 mcg per day is sensible.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Insulin and diabetes medicines",
           "level": "caution",
-          "effect": "Blood sugar may drop too low. Monitor it closely.",
+          "effect": "Blood sugar may drop too low. In one hospital study, insulin needs fell after chromium was started, though there was no control group. Monitor it closely.",
+          "refs": [
+            "tomika-2026"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -4753,13 +5780,22 @@
           "with": "Levothyroxine",
           "level": "caution",
           "effect": "Chromium blocks absorption. Keep them at least 4 hours apart.",
+          "refs": [
+            "john-kalarickal-2007"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with kidney or liver disease",
-        "Anyone pregnant or breastfeeding, because safety data are lacking"
+        {
+          "text": "People with kidney or liver disease",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, because safety data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "Stop if there is no change after 3 months."
     },
@@ -4789,6 +5825,16 @@
         "id": "vajdi-2024",
         "citation": "Vajdi M, et al. Effects of chromium supplementation on body composition in patients with type 2 diabetes: a dose-response systematic review and meta-analysis of randomized controlled trials. J Trace Elem Med Biol. 2024;81:127338.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37952433/"
+      },
+      {
+        "id": "tomika-2026",
+        "citation": "Tomika A, et al. Evaluation of Chromium Picolinate Supplementation and Insulin Requirements in Critically Ill Adults With Type 2 Diabetes Mellitus. J Pharm Technol. 2026:87551225261489120.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42876873/"
+      },
+      {
+        "id": "john-kalarickal-2007",
+        "citation": "John-Kalarickal J, et al. New medications which decrease levothyroxine absorption. Thyroid. 2007;17(8):763–765.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17725434/"
       }
     ]
   }

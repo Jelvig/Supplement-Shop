@@ -99,8 +99,15 @@
     ],
     "typical_dosage": {
       "range": "300–600 mg per day in healthy adults. Dementia trials used 1,200 mg per day under medical care.",
+      "range_refs": [
+        "sohn-2025",
+        "kerksick-2024",
+        "bellar-2015",
+        "sagaro-2023"
+      ],
       "food": "With or without food",
       "timing_notes": "Take it early in the day.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -111,14 +118,22 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Headache, stomach upset, dizziness and trouble sleeping"
+        {
+          "text": "Headache, stomach upset, dizziness and trouble sleeping",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set for alpha-GPC. A Korean study of 12 million people linked its use to a 43% higher 10-year stroke risk. A later Korean study found lower stroke risk in some people with mild cognitive impairment. Neither can prove cause.",
+      "upper_limit_refs": [
+        "lee-2021",
+        "kim-2025"
+      ],
       "interactions": [
         {
           "with": "Citicoline and choline",
           "level": "caution",
           "effect": "All of these supply choline. Pick one.",
+          "refs": [],
           "matches_ids": [
             "citicoline",
             "choline"
@@ -129,6 +144,7 @@
           "with": "Huperzine A",
           "level": "caution",
           "effect": "Both raise acetylcholine. Too much can cause nausea, sweating and a slow heartbeat.",
+          "refs": [],
           "matches_ids": [
             "huperzine-a"
           ],
@@ -138,6 +154,7 @@
           "with": "Dementia medicines (donepezil, rivastigmine, galantamine)",
           "level": "caution",
           "effect": "They act on the same system. Use together only under medical care.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -145,6 +162,7 @@
           "with": "Anticholinergic medicines (some bladder, allergy and sleep medicines)",
           "level": "note",
           "effect": "They work against each other.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -152,6 +170,7 @@
           "with": "Carnitine",
           "level": "note",
           "effect": "Gut bacteria turn both into TMAO, so levels can add up.",
+          "refs": [],
           "matches_ids": [
             "l-carnitine",
             "acetyl-l-carnitine"
@@ -162,6 +181,7 @@
           "with": "Betaine",
           "level": "note",
           "effect": "Choline, folate and vitamin B12 work on the same homocysteine pathway, so benefits may overlap.",
+          "refs": [],
           "matches_ids": [
             "betaine-anhydrous"
           ],
@@ -169,8 +189,16 @@
         }
       ],
       "who_should_avoid": [
-        "People who have had a stroke or have a high stroke risk, unless a clinician agrees",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People who have had a stroke or have a high stroke risk, unless a clinician agrees",
+          "refs": [
+            "lee-2021"
+          ]
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "Long-term safety is uncertain. Consider short periods of use."
     },
@@ -314,8 +342,13 @@
     ],
     "typical_dosage": {
       "range": "250–500 mg per day. Some trials used 1,000 mg.",
+      "range_refs": [
+        "nakazaki-2021",
+        "efsa-ci-2024"
+      ],
       "food": "With or without food",
       "timing_notes": "Take it early in the day.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -326,14 +359,19 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Headache, stomach upset and trouble sleeping"
+        {
+          "text": "Headache, stomach upset and trouble sleeping",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set. Trials have used up to 2,000 mg per day.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Alpha-GPC and choline",
           "level": "caution",
           "effect": "All of these supply choline. Pick one.",
+          "refs": [],
           "matches_ids": [
             "alpha-gpc",
             "choline"
@@ -343,7 +381,10 @@
         {
           "with": "Levodopa",
           "level": "caution",
-          "effect": "It may strengthen this Parkinson's medicine. Ask your prescriber.",
+          "effect": "It may strengthen this Parkinson's medicine. In small studies, people on citicoline managed with up to 50% less levodopa. Ask your prescriber.",
+          "refs": [
+            "que-2021"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -351,6 +392,7 @@
           "with": "Huperzine A",
           "level": "caution",
           "effect": "Both raise acetylcholine. Too much can cause nausea, sweating and a slow heartbeat.",
+          "refs": [],
           "matches_ids": [
             "huperzine-a"
           ],
@@ -360,6 +402,7 @@
           "with": "Carnitine",
           "level": "note",
           "effect": "Gut bacteria turn both into TMAO, so levels can add up.",
+          "refs": [],
           "matches_ids": [
             "l-carnitine",
             "acetyl-l-carnitine"
@@ -370,6 +413,7 @@
           "with": "Betaine",
           "level": "note",
           "effect": "Choline, folate and vitamin B12 work on the same homocysteine pathway, so benefits may overlap.",
+          "refs": [],
           "matches_ids": [
             "betaine-anhydrous"
           ],
@@ -377,8 +421,14 @@
         }
       ],
       "who_should_avoid": [
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
-        "Children, unless a doctor recommends it"
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        },
+        {
+          "text": "Children, unless a doctor recommends it",
+          "refs": []
+        }
       ],
       "cycling": "No evidence for or against cycling."
     },
@@ -412,6 +462,11 @@
         "id": "sagaro-2025",
         "citation": "Sagaro GG, Amenta F. Comparison of the effects of choline alphoscerate and citicoline in patients with dementia disorders: a systematic review and meta-analysis. Front Neurol. 2025;16:1649661.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41426989/"
+      },
+      {
+        "id": "que-2021",
+        "citation": "Que DS, Jamora RDG. Citicoline as Adjuvant Therapy in Parkinson's Disease: A Systematic Review. Clin Ther. 2021;43(1):e19–e31.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33279231/"
       }
     ]
   },
@@ -518,8 +573,10 @@
     ],
     "typical_dosage": {
       "range": "Total needs from all sources: 425 mg per day for women, 550 mg for men, 450 mg in pregnancy and 550 mg when breastfeeding. Supplement only the gap.",
+      "range_refs": [],
       "food": "With food",
       "timing_notes": "Check your prenatal vitamin, because many leave it out.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -530,14 +587,19 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Fishy body odor, sweating, stomach upset and low blood pressure at high doses"
+        {
+          "text": "Fishy body odor, sweating, stomach upset and low blood pressure at high doses",
+          "refs": []
+        }
       ],
       "upper_limit": "3,500 mg per day for adults.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Alpha-GPC and citicoline",
           "level": "caution",
           "effect": "All of these supply choline. Pick one.",
+          "refs": [],
           "matches_ids": [
             "alpha-gpc",
             "citicoline"
@@ -548,6 +610,7 @@
           "with": "Carnitine",
           "level": "note",
           "effect": "Gut bacteria turn both into TMAO, so levels can add up.",
+          "refs": [],
           "matches_ids": [
             "l-carnitine",
             "acetyl-l-carnitine"
@@ -558,6 +621,7 @@
           "with": "Betaine",
           "level": "note",
           "effect": "Choline, folate and vitamin B12 work on the same homocysteine pathway, so benefits may overlap.",
+          "refs": [],
           "matches_ids": [
             "betaine-anhydrous"
           ],
@@ -565,8 +629,14 @@
         }
       ],
       "who_should_avoid": [
-        "People with trimethylaminuria (fish odor syndrome)",
-        "People with bipolar disorder or Parkinson's disease, unless a clinician agrees"
+        {
+          "text": "People with trimethylaminuria (fish odor syndrome)",
+          "refs": []
+        },
+        {
+          "text": "People with bipolar disorder or Parkinson's disease, unless a clinician agrees",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -704,8 +774,15 @@
     ],
     "typical_dosage": {
       "range": "1–3 g of fruiting body powder per day, or the label dose of an extract.",
+      "range_refs": [
+        "mori-2009",
+        "docherty-2023"
+      ],
       "food": "With food",
       "timing_notes": "Allow 8–16 weeks.",
+      "timing_refs": [
+        "mori-2009"
+      ],
       "schedule": [
         {
           "slot": "Morning",
@@ -716,22 +793,38 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Mild stomach upset",
-        "Rarely, a rash or breathing trouble from allergy"
+        {
+          "text": "Mild stomach upset",
+          "refs": []
+        },
+        {
+          "text": "Rarely, a rash or breathing trouble from allergy",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set. Trials lasted up to 16 weeks here.",
+      "upper_limit_refs": [
+        "mori-2009"
+      ],
       "interactions": [
         {
           "with": "Blood thinners and diabetes medicines",
           "level": "note",
           "effect": "Animal studies hint at small effects on both. Human data are lacking.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People allergic to mushrooms",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People allergic to mushrooms",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No evidence for or against cycling."
     },
@@ -874,8 +967,13 @@
     ],
     "typical_dosage": {
       "range": "300 mg per day of an extract with about 50% bacosides.",
+      "range_refs": [
+        "pase-2012",
+        "lopresti-ba-2025"
+      ],
       "food": "With fat",
       "timing_notes": "Food greatly reduces nausea.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -886,14 +984,21 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Nausea, cramps, loose stools and headache"
+        {
+          "text": "Nausea, cramps, loose stools and headache",
+          "refs": [
+            "lopresti-ba-2025"
+          ]
+        }
       ],
       "upper_limit": "No upper limit has been set. Few trials last beyond 6 months.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Dementia medicines (donepezil, rivastigmine, galantamine)",
           "level": "caution",
           "effect": "They may act on the same system. Ask your prescriber.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -901,6 +1006,7 @@
           "with": "Thyroid medicines",
           "level": "caution",
           "effect": "It raised thyroid hormone in animals. Have your levels checked.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -908,13 +1014,20 @@
           "with": "Anticholinergic medicines (some bladder, allergy and sleep medicines)",
           "level": "note",
           "effect": "They may work against each other.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with a slow heartbeat, stomach ulcers or an overactive thyroid",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People with a slow heartbeat, stomach ulcers or an overactive thyroid",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No evidence for or against cycling."
     },
@@ -1041,8 +1154,13 @@
     ],
     "typical_dosage": {
       "range": "Studies used about 100–150 mg per kg of body weight, roughly 7–10 g. Common products give 500–2,000 mg, which is less well tested.",
+      "range_refs": [
+        "lang-2017",
+        "donnan-2025"
+      ],
       "food": "Fasted",
       "timing_notes": "30–60 minutes before the stressful task, away from protein.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Pre-Workout",
@@ -1053,21 +1171,29 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Nausea, headache and heartburn at high doses"
+        {
+          "text": "Nausea, headache and heartburn at high doses",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set. Trials mostly tested single doses.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "MAO inhibitors",
           "level": "avoid",
           "effect": "Together they may cause a dangerous rise in blood pressure.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Levodopa",
           "level": "avoid",
-          "effect": "They compete for absorption, so the medicine may work less well.",
+          "effect": "Tyrosine is an amino acid, and amino acids compete with levodopa for absorption, so the medicine may work less well.",
+          "refs": [
+            "rusch-2023"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1075,15 +1201,28 @@
           "with": "Thyroid hormone",
           "level": "caution",
           "effect": "Tyrosine is a building block of thyroid hormone. Ask your doctor.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with an overactive thyroid or Graves' disease",
-        "People with phenylketonuria, unless their clinic recommends it",
-        "People with a history of melanoma, unless a clinician agrees",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People with an overactive thyroid or Graves' disease",
+          "refs": []
+        },
+        {
+          "text": "People with phenylketonuria, unless their clinic recommends it",
+          "refs": []
+        },
+        {
+          "text": "People with a history of melanoma, unless a clinician agrees",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "Use it on demand."
     },
@@ -1112,6 +1251,11 @@
         "id": "lang-2017",
         "citation": "Lang JA, Smaller KA. Oral L-tyrosine supplementation augments the vasoconstriction response to whole-body cooling in older adults. Exp Physiol. 2017;102(7):835–844.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28477375/"
+      },
+      {
+        "id": "rusch-2023",
+        "citation": "Rusch C, et al. To restrict or not to restrict? Practical considerations for optimizing dietary protein interactions on levodopa absorption in Parkinson's disease. NPJ Parkinsons Dis. 2023;9(1):98.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37355689/"
       }
     ]
   },
@@ -1247,8 +1391,14 @@
     ],
     "typical_dosage": {
       "range": "50–200 mg for focus. 3–6 mg per kg of body weight before exercise.",
+      "range_refs": [
+        "guest-2021"
+      ],
       "food": "With or without food",
       "timing_notes": "Stop at least 9 hours before bed for a coffee, and 13 hours for a strong pre-workout.",
+      "timing_refs": [
+        "gardiner-2023"
+      ],
       "schedule": [
         {
           "slot": "Morning",
@@ -1264,15 +1414,32 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Jitters, fast heartbeat, anxiety and poor sleep",
-        "Headache and tiredness when you stop suddenly"
+        {
+          "text": "Jitters, fast heartbeat, anxiety and poor sleep",
+          "refs": [
+            "guest-2021",
+            "gardiner-2023"
+          ]
+        },
+        {
+          "text": "Headache and tiredness when you stop suddenly",
+          "refs": []
+        }
       ],
       "upper_limit": "400 mg per day from all sources for healthy adults, and 200 mg in pregnancy. A 2026 meta-analysis found more anxiety above 200 mg, but not below.",
+      "upper_limit_refs": [
+        "doepker-2018",
+        "dube-2025",
+        "zhang-2026"
+      ],
       "interactions": [
         {
           "with": "Other stimulants, including ADHD medicines and decongestants",
           "level": "caution",
-          "effect": "They can add up to a racing heart and high blood pressure.",
+          "effect": "They can add up to a racing heart and high blood pressure. In one trial, caffeine and a decongestant raised blood pressure more than either alone.",
+          "refs": [
+            "brown-1991"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1280,6 +1447,10 @@
           "with": "Ciprofloxacin, fluvoxamine and birth control pills",
           "level": "caution",
           "effect": "They slow caffeine breakdown, so it lasts longer and hits harder.",
+          "refs": [
+            "culm-merdek-2005",
+            "abernethy-1985"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1287,13 +1458,18 @@
           "with": "MAO inhibitors",
           "level": "avoid",
           "effect": "High caffeine intake can cause a dangerous rise in blood pressure.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Lithium",
           "level": "caution",
-          "effect": "Changing your caffeine intake can change lithium levels.",
+          "effect": "Cutting down on caffeine can raise lithium levels, sometimes too high. Keep your intake steady.",
+          "refs": [
+            "mester-1995",
+            "song-2024"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1301,6 +1477,9 @@
           "with": "Creatine",
           "level": "note",
           "effect": "Some studies suggest that high caffeine intake blunts creatine's benefit during loading, but the evidence is weak. The combination may also upset the stomach.",
+          "refs": [
+            "trexler-2015"
+          ],
           "matches_ids": [
             "creatine-monohydrate"
           ],
@@ -1310,6 +1489,9 @@
           "with": "Citrulline",
           "level": "note",
           "effect": "In one trial of 35 lifters, adding citrulline malate to caffeine gave no benefit beyond caffeine alone.",
+          "refs": [
+            "aguiar-2022"
+          ],
           "matches_ids": [
             "l-citrulline"
           ],
@@ -1319,6 +1501,7 @@
           "with": "Sodium bicarbonate",
           "level": "note",
           "effect": "Each helps a little on its own. Pooled trials show no clear advantage from combining them.",
+          "refs": [],
           "matches_ids": [
             "sodium-bicarbonate"
           ],
@@ -1326,9 +1509,20 @@
         }
       ],
       "who_should_avoid": [
-        "People with heart rhythm problems, uncontrolled high blood pressure or panic disorder, unless a clinician agrees",
-        "Anyone pregnant should stay under 200 mg per day",
-        "Children"
+        {
+          "text": "People with heart rhythm problems, uncontrolled high blood pressure or panic disorder, unless a clinician agrees",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant should stay under 200 mg per day",
+          "refs": [
+            "dube-2025"
+          ]
+        },
+        {
+          "text": "Children",
+          "refs": []
+        }
       ],
       "cycling": "Tolerance builds within days. Cut back for 1–2 weeks to reset it, and taper to avoid headaches."
     },
@@ -1373,6 +1567,51 @@
         "id": "kalisz-2023",
         "citation": "Kalisz O, et al. A determination of the caffeine content in dietary supplements according to green chemistry principles. Foods. 2023;12(13):2474.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37444212/"
+      },
+      {
+        "id": "doepker-2018",
+        "citation": "Doepker C, et al. Key Findings and Implications of a Recent Systematic Review of the Potential Adverse Effects of Caffeine Consumption in Healthy Adults, Pregnant Women, Adolescents, and Children. Nutrients. 2018;10(10):E1536.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30340340/"
+      },
+      {
+        "id": "dube-2025",
+        "citation": "Dube R, et al. The Fetal Effect of Maternal Caffeine Consumption During Pregnancy-A Review. Biomedicines. 2025;13(2):390.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40002803/"
+      },
+      {
+        "id": "brown-1991",
+        "citation": "Brown NJ, et al. A pharmacodynamic interaction between caffeine and phenylpropanolamine. Clin Pharmacol Ther. 1991;50(4):363–371.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1914371/"
+      },
+      {
+        "id": "culm-merdek-2005",
+        "citation": "Culm-Merdek KE, et al. Fluvoxamine impairs single-dose caffeine clearance without altering caffeine pharmacodynamics. Br J Clin Pharmacol. 2005;60(5):486–493.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16236038/"
+      },
+      {
+        "id": "abernethy-1985",
+        "citation": "Abernethy DR, Todd EL. Impairment of caffeine clearance by chronic use of low-dose oestrogen-containing oral contraceptives. Eur J Clin Pharmacol. 1985;28(4):425–428.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/4029248/"
+      },
+      {
+        "id": "mester-1995",
+        "citation": "Mester R, et al. Caffeine withdrawal increases lithium blood levels. Biol Psychiatry. 1995;37(5):348–350.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7748990/"
+      },
+      {
+        "id": "song-2024",
+        "citation": "Song JJ, et al. Sudden Reduction in Caffeine Intake Increases Serum Lithium Concentration to Supratherapeutic Level: A Case Report. Prim Care Companion CNS Disord. 2024;26(2):23cr03642.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38621222/"
+      },
+      {
+        "id": "trexler-2015",
+        "citation": "Trexler ET, Smith-Ryan AE. Creatine and caffeine: considerations for concurrent supplementation. Int J Sport Nutr Exerc Metab. 2015;25(6):607–623.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26219105/"
+      },
+      {
+        "id": "aguiar-2022",
+        "citation": "Aguiar AF, Casonatto J. Effects of citrulline malate supplementation on muscle strength in resistance-trained adults: a systematic review and meta-analysis of randomized controlled trials. J Diet Suppl. 2022;19(6):772–790.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34176406/"
       }
     ]
   },
@@ -1487,8 +1726,13 @@
     ],
     "typical_dosage": {
       "range": "240 mg per day of standardized extract, in one or two doses.",
+      "range_refs": [
+        "dekosky-2008",
+        "vellas-2012"
+      ],
       "food": "With food",
       "timing_notes": "Any benefit in dementia took about six months.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -1504,14 +1748,25 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Headache, stomach upset, dizziness and allergic skin reactions"
+        {
+          "text": "Headache, stomach upset, dizziness and allergic skin reactions",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set. Trials used 240 mg per day for up to 5 years. A meta-analysis of standardized extract found no change in blood clotting tests, but a 2025 hospital study linked some drug combinations to bleeding.",
+      "upper_limit_refs": [
+        "kellermann-2011",
+        "mai-2025"
+      ],
       "interactions": [
         {
           "with": "Warfarin and similar blood thinners and antiplatelet medicines",
           "level": "caution",
           "effect": "Can add to the bleeding risk of blood thinners and high-dose vitamin E. Ask your prescriber or pharmacist first.",
+          "refs": [
+            "mai-2025",
+            "tan-2021"
+          ],
           "matches_ids": [],
           "matches_tags": [
             "Blood Thinning"
@@ -1520,7 +1775,10 @@
         {
           "with": "Seizure medicines",
           "level": "caution",
-          "effect": "It may lower the seizure threshold or drug levels.",
+          "effect": "It may lower levels of seizure medicines. A case report links it to a fatal seizure.",
+          "refs": [
+            "kupiec-2005"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1528,14 +1786,28 @@
           "with": "Efavirenz and some other medicines",
           "level": "caution",
           "effect": "It may lower drug levels. Check with your pharmacist.",
+          "refs": [
+            "wiegman-2009"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with epilepsy or a bleeding disorder",
-        "People having surgery soon. Ask your surgeon when to stop",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People with epilepsy or a bleeding disorder",
+          "refs": [
+            "kupiec-2005"
+          ]
+        },
+        {
+          "text": "People having surgery soon. Ask your surgeon when to stop",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "Stop after 6 months if there is no benefit."
     },
@@ -1580,6 +1852,21 @@
         "id": "mai-2025",
         "citation": "Mai NTQ, et al. Impact of Ginkgo biloba drug interactions on bleeding risk and coagulation profiles: a comprehensive analysis. PLoS One. 2025;20(4):e0321804.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40198642/"
+      },
+      {
+        "id": "tan-2021",
+        "citation": "Tan CSS, Lee SWH. Warfarin and food, herbal or dietary supplement interactions: A systematic review. Br J Clin Pharmacol. 2021;87(2):352–374.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32478963/"
+      },
+      {
+        "id": "kupiec-2005",
+        "citation": "Kupiec T, Raj V. Fatal seizures due to potential herb-drug interactions with Ginkgo biloba. J Anal Toxicol. 2005;29(7):755–758.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16419414/"
+      },
+      {
+        "id": "wiegman-2009",
+        "citation": "Wiegman DJ, et al. Interaction of Ginkgo biloba with efavirenz. AIDS. 2009;23(9):1184–1185.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19451798/"
       }
     ]
   },
@@ -1677,8 +1964,13 @@
     ],
     "typical_dosage": {
       "range": "50–200 mcg per day in supplements. Alzheimer's trials used 200–400 mcg twice daily under medical care.",
+      "range_refs": [
+        "rafii-2011",
+        "wessinger-2021"
+      ],
       "food": "With or without food",
       "timing_notes": "Micrograms, not milligrams.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -1689,15 +1981,25 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Nausea, diarrhea, sweating, muscle twitching and vivid dreams",
-        "Slow heartbeat"
+        {
+          "text": "Nausea, diarrhea, sweating, muscle twitching and vivid dreams",
+          "refs": []
+        },
+        {
+          "text": "Slow heartbeat",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set. Do not go above 200 mcg per day without medical care.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Dementia medicines (donepezil, rivastigmine, galantamine)",
           "level": "avoid",
-          "effect": "They do the same thing. Together they can cause a dangerously slow heartbeat.",
+          "effect": "They do the same thing. Together they can cause a dangerously slow heartbeat. In older adults, these medicines alone doubled hospital visits for a slow heartbeat.",
+          "refs": [
+            "park-wyllie-2009"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1705,6 +2007,9 @@
           "with": "Beta-blockers and other medicines that slow the heart",
           "level": "caution",
           "effect": "The heart may slow too much.",
+          "refs": [
+            "park-wyllie-2009"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1712,6 +2017,7 @@
           "with": "Anticholinergic medicines (some bladder, allergy and sleep medicines)",
           "level": "caution",
           "effect": "They work against each other.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1719,6 +2025,7 @@
           "with": "Alpha-GPC and citicoline",
           "level": "caution",
           "effect": "Both raise acetylcholine. Too much can cause nausea, sweating and a slow heartbeat.",
+          "refs": [],
           "matches_ids": [
             "alpha-gpc",
             "citicoline"
@@ -1727,9 +2034,18 @@
         }
       ],
       "who_should_avoid": [
-        "People with a slow heartbeat, heart block, asthma or COPD, epilepsy, stomach ulcers or a urinary blockage",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
-        "Children"
+        {
+          "text": "People with a slow heartbeat, heart block, asthma or COPD, epilepsy, stomach ulcers or a urinary blockage",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        },
+        {
+          "text": "Children",
+          "refs": []
+        }
       ],
       "cycling": "Many people take breaks because it lingers in the body. There is no trial evidence on the best schedule."
     },
@@ -1764,6 +2080,11 @@
         "id": "katragunta-2026",
         "citation": "Katragunta K, et al. Enantiopurity and quantification of huperzine A in Huperzia serrata dietary supplements using green SFC-MS combined with LC-QToF-MS-based untargeted metabolomics. Planta Med. 2026.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43057325/"
+      },
+      {
+        "id": "park-wyllie-2009",
+        "citation": "Park-Wyllie LY, et al. Cholinesterase inhibitors and hospitalization for bradycardia: a population-based study. PLoS Med. 2009;6(9):e1000157.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19787032/"
       }
     ]
   },
@@ -1868,8 +2189,13 @@
     ],
     "typical_dosage": {
       "range": "1–3 g per day, split into two or three doses.",
+      "range_refs": [
+        "rolim-2019",
+        "montgomery-2003"
+      ],
       "food": "With or without food",
       "timing_notes": "Take it before mid-afternoon if it keeps you awake.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -1880,21 +2206,33 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Nausea, restlessness, trouble sleeping and fishy body odor"
+        {
+          "text": "Nausea, restlessness, trouble sleeping and fishy body odor",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set. Trials used up to 3 g per day.",
+      "upper_limit_refs": [
+        "rolim-2019"
+      ],
       "interactions": [
         {
           "with": "Taxane chemotherapy (such as paclitaxel)",
           "level": "avoid",
           "effect": "It worsened nerve damage in a large trial.",
+          "refs": [
+            "hershman-2018"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Warfarin and similar blood thinners",
           "level": "caution",
-          "effect": "Carnitine may strengthen the effect. Have your INR checked.",
+          "effect": "A case report describes stronger thinning when L-carnitine was added to a similar medicine. Have your INR checked.",
+          "refs": [
+            "bachmann-2004"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1902,6 +2240,9 @@
           "with": "Thyroid hormone",
           "level": "note",
           "effect": "Carnitine may weaken its effect.",
+          "refs": [
+            "benvenga-2001"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1909,6 +2250,9 @@
           "with": "Choline supplements",
           "level": "note",
           "effect": "Gut bacteria turn both into TMAO, so levels can add up.",
+          "refs": [
+            "samulak-2019"
+          ],
           "matches_ids": [
             "choline",
             "alpha-gpc",
@@ -1920,6 +2264,7 @@
           "with": "L-Carnitine",
           "level": "note",
           "effect": "Both are forms of carnitine. Count them together.",
+          "refs": [],
           "matches_ids": [
             "l-carnitine"
           ],
@@ -1927,9 +2272,20 @@
         }
       ],
       "who_should_avoid": [
-        "People having chemotherapy",
-        "People with a seizure disorder or bipolar disorder, unless a clinician agrees",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People having chemotherapy",
+          "refs": [
+            "hershman-2018"
+          ]
+        },
+        {
+          "text": "People with a seizure disorder or bipolar disorder, unless a clinician agrees",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No evidence for or against cycling. Do not stop a prescribed antidepressant to try it."
     },
@@ -1964,6 +2320,21 @@
         "id": "hershman-2018",
         "citation": "Hershman DL, et al. Two-year trends of taxane-induced neuropathy in women enrolled in a randomized trial of acetyl-L-carnitine (SWOG S0715). J Natl Cancer Inst. 2018;110(6):669–676.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29361042/"
+      },
+      {
+        "id": "bachmann-2004",
+        "citation": "Bachmann HU, Hoffmann A. Interaction of food supplement L-carnitine with oral anticoagulant acenocoumarol. Swiss Med Wkly. 2004;134(25-26):385.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15340883/"
+      },
+      {
+        "id": "benvenga-2001",
+        "citation": "Benvenga S, et al. Usefulness of L-carnitine, a naturally occurring peripheral antagonist of thyroid hormone action, in iatrogenic hyperthyroidism: a randomized, double-blind, placebo-controlled clinical trial. J Clin Endocrinol Metab. 2001;86(8):3579–3594.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11502782/"
+      },
+      {
+        "id": "samulak-2019",
+        "citation": "Samulak JJ, et al. L-carnitine supplementation increases trimethylamine-N-oxide but not markers of atherosclerosis in healthy aged women. Ann Nutr Metab. 2019;74(1):11–17.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30485835/"
       }
     ]
   },
@@ -2081,8 +2452,13 @@
     ],
     "typical_dosage": {
       "range": "100 mg, one to three times per day.",
+      "range_refs": [
+        "kato-2010",
+        "hellhammer-2014"
+      ],
       "food": "With fat",
       "timing_notes": "Allow 6–12 weeks.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -2093,14 +2469,21 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Stomach upset and trouble sleeping, mostly at 300 mg or more"
+        {
+          "text": "Stomach upset and trouble sleeping, mostly at 300 mg or more",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set. Trials rarely exceed 400–600 mg per day.",
+      "upper_limit_refs": [
+        "starks-2008"
+      ],
       "interactions": [
         {
           "with": "Dementia medicines (donepezil, rivastigmine, galantamine)",
           "level": "note",
           "effect": "May add to cholinergic side effects.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2108,6 +2491,7 @@
           "with": "Anticholinergic medicines (some bladder, allergy and sleep medicines)",
           "level": "note",
           "effect": "They may work against each other.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2115,14 +2499,24 @@
           "with": "Warfarin and similar blood thinners",
           "level": "note",
           "effect": "A bleeding effect is possible in theory. Mention it to your prescriber.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with a soy allergy, who should choose sunflower PS",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
-        "Children, unless a doctor recommends it"
+        {
+          "text": "People with a soy allergy, who should choose sunflower PS",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        },
+        {
+          "text": "Children, unless a doctor recommends it",
+          "refs": []
+        }
       ],
       "cycling": "No evidence for or against cycling."
     },

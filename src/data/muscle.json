@@ -156,8 +156,15 @@
     ],
     "typical_dosage": {
       "range": "3–5 g daily. Optional loading phase: about 0.3 g/kg per day (roughly 20 g), split into 4 doses, for 5–7 days.",
+      "range_refs": [
+        "hultman-1996",
+        "lak-2025"
+      ],
       "food": "With or without food",
       "timing_notes": "Consistency matters far more than time of day. Loading fills muscle in about a week; 3 g daily reaches a similar level in about 4 weeks.",
+      "timing_refs": [
+        "hultman-1996"
+      ],
       "schedule": [
         {
           "slot": "With Meals",
@@ -168,16 +175,33 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Early weight gain, mostly water held in muscle",
-        "Bloating or loose stools, mainly with large single doses during loading",
-        "A small rise in blood creatinine, which a 2025 meta-analysis attributed to creatine turnover rather than kidney damage"
+        {
+          "text": "Early weight gain, mostly water held in muscle",
+          "refs": []
+        },
+        {
+          "text": "Bloating or loose stools, mainly with large single doses during loading",
+          "refs": []
+        },
+        {
+          "text": "A small rise in blood creatinine, which a 2025 meta-analysis attributed to creatine turnover rather than kidney damage",
+          "refs": [
+            "kidney-2025"
+          ]
+        }
       ],
       "upper_limit": "No official upper limit. The ISSN reports good tolerance in healthy people at up to 30 g per day for 5 years.",
+      "upper_limit_refs": [
+        "kreider-2017"
+      ],
       "interactions": [
         {
           "with": "Caffeine",
           "level": "note",
           "effect": "Some studies suggest that high caffeine intake blunts creatine's benefit during loading, but the evidence is weak. The combination may also upset the stomach.",
+          "refs": [
+            "trexler-2015"
+          ],
           "matches_ids": [
             "caffeine"
           ],
@@ -187,13 +211,22 @@
           "with": "Medicines that can harm the kidneys (such as regular NSAIDs)",
           "level": "caution",
           "effect": "Creatine raises creatinine, which can confuse kidney monitoring. Tell your clinician before a blood test.",
+          "refs": [
+            "kidney-2025"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with kidney disease, unless a clinician agrees",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because human data are limited"
+        {
+          "text": "People with kidney disease, unless a clinician agrees",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because human data are limited",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -411,8 +444,12 @@
     ],
     "typical_dosage": {
       "range": "20–40 g per serving, as needed to reach about 1.6 g/kg of total protein per day.",
+      "range_refs": [
+        "morton-2018"
+      ],
       "food": "With or without food",
       "timing_notes": "Timing is flexible. After training is convenient, and spreading protein over 3–5 meals is a sensible default.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -423,22 +460,41 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Bloating, gas or diarrhea, mostly from lactose in concentrate",
-        "Acne flare-ups are reported by some users, though a small randomized trial did not confirm this"
+        {
+          "text": "Bloating, gas or diarrhea, mostly from lactose in concentrate",
+          "refs": []
+        },
+        {
+          "text": "Acne flare-ups are reported by some users, though a small randomized trial did not confirm this",
+          "refs": [
+            "acne-rct-2024",
+            "acne-cc-2024"
+          ]
+        }
       ],
       "upper_limit": "No official upper limit for healthy adults. A 2020 risk assessment found that typical use (1–3 servings a day) did not raise health risk from heavy metals, and whey had the lowest levels.",
+      "upper_limit_refs": [
+        "bandara-2020"
+      ],
       "interactions": [
         {
           "with": "Tetracycline and quinolone antibiotics",
           "level": "caution",
           "effect": "Calcium in dairy protein binds these antibiotics and reduces absorption. Ask your pharmacist how far apart to take them.",
+          "refs": [
+            "neuvonen-1991",
+            "neuvonen-1976"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Levothyroxine (thyroid medicine)",
           "level": "caution",
-          "effect": "Calcium in dairy protein can reduce absorption. Take the medicine on an empty stomach, well apart from the shake.",
+          "effect": "A glass of milk taken with the medicine reduced absorption in one trial. Take the medicine on an empty stomach, well apart from the shake.",
+          "refs": [
+            "chon-2018"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -446,6 +502,10 @@
           "with": "Levodopa (Parkinson disease medicine)",
           "level": "caution",
           "effect": "Amino acids compete with levodopa for absorption and entry to the brain, which can weaken its effect. Ask the prescriber how to time protein around doses.",
+          "refs": [
+            "rusch-2023",
+            "virmani-2016"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -453,6 +513,7 @@
           "with": "Other protein powders",
           "level": "note",
           "effect": "These do the same job. Count them toward one daily protein target instead of stacking them.",
+          "refs": [],
           "matches_ids": [
             "casein-protein",
             "plant-protein"
@@ -461,8 +522,14 @@
         }
       ],
       "who_should_avoid": [
-        "Anyone with a milk protein allergy (lactose-free isolate is not safe for them)",
-        "People with chronic kidney disease who are not on dialysis, unless a clinician agrees, because protein is often restricted"
+        {
+          "text": "Anyone with a milk protein allergy (lactose-free isolate is not safe for them)",
+          "refs": []
+        },
+        {
+          "text": "People with chronic kidney disease who are not on dialysis, unless a clinician agrees, because protein is often restricted",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -538,6 +605,26 @@
         "id": "rusch-2023",
         "citation": "Rusch C, et al. To restrict or not to restrict? Practical considerations for optimizing dietary protein interactions on levodopa absorption in Parkinson's disease. NPJ Parkinsons Dis. 2023;9(1):98.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37355689/"
+      },
+      {
+        "id": "neuvonen-1991",
+        "citation": "Neuvonen PJ, et al. Interference of dairy products with the absorption of ciprofloxacin. Clin Pharmacol Ther. 1991;50(5 Pt 1):498–502.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1934862/"
+      },
+      {
+        "id": "neuvonen-1976",
+        "citation": "Neuvonen PJ. Interactions with the absorption of tetracyclines. Drugs. 1976;11(1):45–54.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/946598/"
+      },
+      {
+        "id": "chon-2018",
+        "citation": "Chon DA, et al. Concurrent Milk Ingestion Decreases Absorption of Levothyroxine. Thyroid. 2018;28(4):454–457.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29589994/"
+      },
+      {
+        "id": "virmani-2016",
+        "citation": "Virmani T, et al. Motor fluctuations due to interaction between dietary protein and levodopa in Parkinson's disease. J Clin Mov Disord. 2016;3:8.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27231577/"
       }
     ]
   },
@@ -652,8 +739,13 @@
     ],
     "typical_dosage": {
       "range": "30–40 g per serving. Reviews support 20–40 g before sleep, with the clearest overnight effect at 40 g.",
+      "range_refs": [
+        "reis-2021",
+        "res-2012"
+      ],
       "food": "With or without food",
       "timing_notes": "About 30 minutes before bed if you train in the evening or fall short on protein. Otherwise use it at any time.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Evening",
@@ -664,22 +756,36 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Fullness or bloating, because it is thick and slow to digest",
-        "Constipation or gas in some people"
+        {
+          "text": "Fullness or bloating, because it is thick and slow to digest",
+          "refs": []
+        },
+        {
+          "text": "Constipation or gas in some people",
+          "refs": []
+        }
       ],
       "upper_limit": "No official upper limit for healthy adults.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Tetracycline and quinolone antibiotics",
           "level": "caution",
           "effect": "Calcium in dairy protein binds these antibiotics and reduces absorption. Ask your pharmacist how far apart to take them.",
+          "refs": [
+            "neuvonen-1991",
+            "neuvonen-1976"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Levothyroxine (thyroid medicine)",
           "level": "caution",
-          "effect": "Calcium in dairy protein can reduce absorption. Take the medicine on an empty stomach, well apart from the shake.",
+          "effect": "A glass of milk taken with the medicine reduced absorption in one trial. Take the medicine on an empty stomach, well apart from the shake.",
+          "refs": [
+            "chon-2018"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -687,6 +793,10 @@
           "with": "Levodopa (Parkinson disease medicine)",
           "level": "caution",
           "effect": "Amino acids compete with levodopa for absorption and entry to the brain, which can weaken its effect. Ask the prescriber how to time protein around doses.",
+          "refs": [
+            "rusch-2023",
+            "virmani-2016"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -694,6 +804,7 @@
           "with": "Other protein powders",
           "level": "note",
           "effect": "These do the same job. Count them toward one daily protein target instead of stacking them.",
+          "refs": [],
           "matches_ids": [
             "plant-protein"
           ],
@@ -701,8 +812,14 @@
         }
       ],
       "who_should_avoid": [
-        "Anyone with a milk protein allergy",
-        "People with chronic kidney disease who are not on dialysis, unless a clinician agrees, because protein is often restricted"
+        {
+          "text": "Anyone with a milk protein allergy",
+          "refs": []
+        },
+        {
+          "text": "People with chronic kidney disease who are not on dialysis, unless a clinician agrees, because protein is often restricted",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -767,6 +884,26 @@
         "id": "rusch-2023",
         "citation": "Rusch C, et al. To restrict or not to restrict? Practical considerations for optimizing dietary protein interactions on levodopa absorption in Parkinson's disease. NPJ Parkinsons Dis. 2023;9(1):98.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37355689/"
+      },
+      {
+        "id": "neuvonen-1991",
+        "citation": "Neuvonen PJ, et al. Interference of dairy products with the absorption of ciprofloxacin. Clin Pharmacol Ther. 1991;50(5 Pt 1):498–502.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1934862/"
+      },
+      {
+        "id": "neuvonen-1976",
+        "citation": "Neuvonen PJ. Interactions with the absorption of tetracyclines. Drugs. 1976;11(1):45–54.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/946598/"
+      },
+      {
+        "id": "chon-2018",
+        "citation": "Chon DA, et al. Concurrent Milk Ingestion Decreases Absorption of Levothyroxine. Thyroid. 2018;28(4):454–457.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29589994/"
+      },
+      {
+        "id": "virmani-2016",
+        "citation": "Virmani T, et al. Motor fluctuations due to interaction between dietary protein and levodopa in Parkinson's disease. J Clin Mov Disord. 2016;3:8.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27231577/"
       }
     ]
   },
@@ -905,8 +1042,13 @@
     ],
     "typical_dosage": {
       "range": "25–40 g per serving, as needed to reach about 1.6 g/kg of total protein per day.",
+      "range_refs": [
+        "morton-2018",
+        "babault-2015"
+      ],
       "food": "With or without food",
       "timing_notes": "Timing is flexible. Aim for the higher end of the range with pea or rice.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -917,15 +1059,27 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Gas or bloating, especially with pea protein or added fibers and gums",
-        "High sodium in some pea and soy isolates"
+        {
+          "text": "Gas or bloating, especially with pea protein or added fibers and gums",
+          "refs": []
+        },
+        {
+          "text": "High sodium in some pea and soy isolates",
+          "refs": []
+        }
       ],
       "upper_limit": "No official upper limit for healthy adults. A 2020 risk assessment found that typical use of protein powders did not raise health risk from heavy metals, but levels vary by product and tend to be higher in plant powders.",
+      "upper_limit_refs": [
+        "bandara-2020"
+      ],
       "interactions": [
         {
           "with": "Levothyroxine (thyroid medicine)",
-          "level": "caution",
-          "effect": "Soy can reduce absorption. Take the medicine on an empty stomach, well apart from the shake.",
+          "level": "note",
+          "effect": "Older reports suggested that soy blocks absorption, but a 2023 review found little real-world effect. Keeping them apart is still a simple precaution.",
+          "refs": [
+            "gatta-2023"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -933,13 +1087,23 @@
           "with": "Levodopa (Parkinson disease medicine)",
           "level": "caution",
           "effect": "Amino acids compete with levodopa for absorption and entry to the brain, which can weaken its effect. Ask the prescriber how to time protein around doses.",
+          "refs": [
+            "rusch-2023",
+            "virmani-2016"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "Anyone allergic to soy, or to peanuts or other legumes if using pea protein, unless an allergist agrees",
-        "People with chronic kidney disease who are not on dialysis, unless a clinician agrees, because protein is often restricted"
+        {
+          "text": "Anyone allergic to soy, or to peanuts or other legumes if using pea protein, unless an allergist agrees",
+          "refs": []
+        },
+        {
+          "text": "People with chronic kidney disease who are not on dialysis, unless a clinician agrees, because protein is often restricted",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle. Rotating brands or protein sources limits exposure to any one contaminant."
     },
@@ -990,6 +1154,21 @@
         "id": "rusch-2023",
         "citation": "Rusch C, et al. To restrict or not to restrict? Practical considerations for optimizing dietary protein interactions on levodopa absorption in Parkinson's disease. NPJ Parkinsons Dis. 2023;9(1):98.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37355689/"
+      },
+      {
+        "id": "morton-2018",
+        "citation": "Morton RW, et al. A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength in healthy adults. Br J Sports Med. 2018;52(6):376–384.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28698222/"
+      },
+      {
+        "id": "gatta-2023",
+        "citation": "Gatta E, et al. Interference or Noninterference Between Soy and Levothyroxine: That Is the Question. A Narrative Review of Literature. Endocr Pract. 2023;29(11):897–901.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37633413/"
+      },
+      {
+        "id": "virmani-2016",
+        "citation": "Virmani T, et al. Motor fluctuations due to interaction between dietary protein and levodopa in Parkinson's disease. J Clin Mov Disord. 2016;3:8.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27231577/"
       }
     ]
   },
@@ -1099,8 +1278,12 @@
     ],
     "typical_dosage": {
       "range": "6–15 g per serving, containing 2–3 g of leucine.",
+      "range_refs": [
+        "ferrando-2023"
+      ],
       "food": "With or without food",
       "timing_notes": "Most useful around fasted training or between low-protein meals. There is little reason to take it with a protein-rich meal.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Pre-Workout",
@@ -1111,15 +1294,28 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Nausea or stomach upset with large doses on an empty stomach",
-        "Bitter taste"
+        {
+          "text": "Nausea or stomach upset with large doses on an empty stomach",
+          "refs": []
+        },
+        {
+          "text": "Bitter taste",
+          "refs": []
+        }
       ],
       "upper_limit": "No official upper limit. The muscle-building effect levels off at about 15–18 g per dose.",
+      "upper_limit_refs": [
+        "ferrando-2023"
+      ],
       "interactions": [
         {
           "with": "Levodopa (Parkinson disease medicine)",
           "level": "caution",
           "effect": "Amino acids compete with levodopa for absorption and entry to the brain, which can weaken its effect. Ask the prescriber how to time protein around doses.",
+          "refs": [
+            "rusch-2023",
+            "virmani-2016"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1127,6 +1323,7 @@
           "with": "Protein powders and BCAAs",
           "level": "note",
           "effect": "Protein already contains these amino acids, so taking both adds cost more than benefit.",
+          "refs": [],
           "matches_ids": [
             "bcaa"
           ],
@@ -1136,9 +1333,18 @@
         }
       ],
       "who_should_avoid": [
-        "People with phenylketonuria (PKU), because EAAs contain phenylalanine",
-        "People with maple syrup urine disease, because EAAs contain BCAAs",
-        "People with advanced kidney or liver disease, unless a clinician agrees"
+        {
+          "text": "People with phenylketonuria (PKU), because EAAs contain phenylalanine",
+          "refs": []
+        },
+        {
+          "text": "People with maple syrup urine disease, because EAAs contain BCAAs",
+          "refs": []
+        },
+        {
+          "text": "People with advanced kidney or liver disease, unless a clinician agrees",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -1168,6 +1374,11 @@
         "id": "rusch-2023",
         "citation": "Rusch C, et al. To restrict or not to restrict? Practical considerations for optimizing dietary protein interactions on levodopa absorption in Parkinson's disease. NPJ Parkinsons Dis. 2023;9(1):98.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37355689/"
+      },
+      {
+        "id": "virmani-2016",
+        "citation": "Virmani T, et al. Motor fluctuations due to interaction between dietary protein and levodopa in Parkinson's disease. J Clin Mov Disord. 2016;3:8.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27231577/"
       }
     ]
   },
@@ -1277,8 +1488,10 @@
     ],
     "typical_dosage": {
       "range": "5–10 g per day in soreness studies, often for several days before and after hard exercise.",
+      "range_refs": [],
       "food": "With or without food",
       "timing_notes": "If you use them for soreness, take them daily around hard sessions. Skip them if you already eat enough protein.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Pre-Workout",
@@ -1289,15 +1502,26 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Nausea or stomach upset",
-        "Fatigue or poor coordination with very large doses"
+        {
+          "text": "Nausea or stomach upset",
+          "refs": []
+        },
+        {
+          "text": "Fatigue or poor coordination with very large doses",
+          "refs": []
+        }
       ],
       "upper_limit": "No official upper limit for supplements.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Levodopa (Parkinson disease medicine)",
           "level": "caution",
           "effect": "Amino acids compete with levodopa for absorption and entry to the brain, which can weaken its effect. Ask the prescriber how to time protein around doses.",
+          "refs": [
+            "rusch-2023",
+            "virmani-2016"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1305,6 +1529,7 @@
           "with": "Protein powders",
           "level": "note",
           "effect": "Whey, casein and plant proteins already contain BCAAs, so adding more has little benefit.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": [
             "Protein Source"
@@ -1314,14 +1539,26 @@
           "with": "Diabetes medicines",
           "level": "caution",
           "effect": "BCAAs can affect insulin release and blood sugar. Monitor glucose if you use them.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with maple syrup urine disease, who cannot break BCAAs down",
-        "People with ALS, because of past safety concerns in trials",
-        "People with liver disease, except under medical care"
+        {
+          "text": "People with maple syrup urine disease, who cannot break BCAAs down",
+          "refs": []
+        },
+        {
+          "text": "People with ALS. In a 1993 trial, more people died on BCAAs than on placebo",
+          "refs": [
+            "italian-als-1993"
+          ]
+        },
+        {
+          "text": "People with liver disease, except under medical care",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -1361,6 +1598,16 @@
         "id": "rusch-2023",
         "citation": "Rusch C, et al. To restrict or not to restrict? Practical considerations for optimizing dietary protein interactions on levodopa absorption in Parkinson's disease. NPJ Parkinsons Dis. 2023;9(1):98.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37355689/"
+      },
+      {
+        "id": "virmani-2016",
+        "citation": "Virmani T, et al. Motor fluctuations due to interaction between dietary protein and levodopa in Parkinson's disease. J Clin Mov Disord. 2016;3:8.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27231577/"
+      },
+      {
+        "id": "italian-als-1993",
+        "citation": "The Italian ALS Study Group. Branched-chain amino acids and amyotrophic lateral sclerosis: a treatment failure? The Italian ALS Study Group. Neurology. 1993;43(12):2466–2470.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8255440/"
       }
     ]
   },
@@ -1482,8 +1729,12 @@
     ],
     "typical_dosage": {
       "range": "3 g per day, usually split into 3 doses of 1 g.",
+      "range_refs": [
+        "hmb-2025"
+      ],
       "food": "With or without food",
       "timing_notes": "Take it daily. Studies showing a benefit in older adults generally ran for 12 weeks or more.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -1504,15 +1755,27 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Well tolerated at 3 g per day in trials",
-        "Occasional mild stomach upset"
+        {
+          "text": "Well tolerated at 3 g per day in trials",
+          "refs": [
+            "rathmacher-2025"
+          ]
+        },
+        {
+          "text": "Occasional mild stomach upset",
+          "refs": []
+        }
       ],
       "upper_limit": "No official upper limit. Most safety data are for 3 g per day.",
+      "upper_limit_refs": [
+        "rathmacher-2025"
+      ],
       "interactions": [
         {
           "with": "Leucine-rich supplements",
           "level": "note",
           "effect": "HMB is made from leucine and works on the same pathway, so benefits are unlikely to add up.",
+          "refs": [],
           "matches_ids": [
             "bcaa",
             "essential-amino-acids"
@@ -1521,7 +1784,10 @@
         }
       ],
       "who_should_avoid": [
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -1701,8 +1967,13 @@
     ],
     "typical_dosage": {
       "range": "2.5 g per day, often split into two doses of 1.25 g. Staying under 4 g per day avoids the cholesterol rise seen at higher doses.",
+      "range_refs": [
+        "cholewa-2018",
+        "ashtary-2022"
+      ],
       "food": "With or without food",
       "timing_notes": "Take it daily. The strength benefit was seen after at least a week of use, not from single doses.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -1713,15 +1984,30 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Raised total cholesterol by about 14 mg/dL and LDL by about 10 mg/dL in pooled trials, mostly at 4 g per day or more",
-        "Stomach upset or loose stools at higher doses"
+        {
+          "text": "Raised total cholesterol by about 14 mg/dL and LDL by about 10 mg/dL in pooled trials, mostly at 4 g per day or more",
+          "refs": [
+            "zawieja-2024"
+          ]
+        },
+        {
+          "text": "Stomach upset or loose stools at higher doses",
+          "refs": []
+        }
       ],
       "upper_limit": "EFSA considers 6 mg/kg per day (about 400 mg for an adult) safe on top of the diet, a cautious limit well below the 2.5 g used for performance. It noted cholesterol rises at 4 g per day in overweight people with metabolic syndrome.",
+      "upper_limit_refs": [
+        "efsa-2017"
+      ],
       "interactions": [
         {
           "with": "Cholesterol-lowering medicines",
           "level": "caution",
           "effect": "Higher doses can raise LDL cholesterol, working against treatment.",
+          "refs": [
+            "zawieja-2024",
+            "ashtary-2022"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1729,6 +2015,7 @@
           "with": "Other methyl donors",
           "level": "note",
           "effect": "Choline, folate and vitamin B12 work on the same homocysteine pathway, so benefits may overlap.",
+          "refs": [],
           "matches_ids": [
             "choline",
             "alpha-gpc",
@@ -1738,9 +2025,20 @@
         }
       ],
       "who_should_avoid": [
-        "People with high LDL cholesterol, unless they monitor it",
-        "Anyone pregnant or breastfeeding, because safety data are lacking",
-        "People with homocystinuria, who need prescription betaine and medical monitoring instead"
+        {
+          "text": "People with high LDL cholesterol, unless they monitor it",
+          "refs": [
+            "zawieja-2024"
+          ]
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, because safety data are lacking",
+          "refs": []
+        },
+        {
+          "text": "People with homocystinuria, who need prescription betaine and medical monitoring instead",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -1894,8 +2192,14 @@
     ],
     "typical_dosage": {
       "range": "750 mg per day is the most studied dose. It is not reliably effective.",
+      "range_refs": [
+        "joy-2014",
+        "hoffman-2012",
+        "gonzalez-2017"
+      ],
       "food": "With or without food",
       "timing_notes": "Trials ran for 8 weeks. Dosing schedules differed, and no timing has proved best.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Pre-Workout",
@@ -1906,15 +2210,25 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "No consistent side effects in small 8-week trials",
-        "Occasional stomach upset is possible"
+        {
+          "text": "No consistent side effects in small 8-week trials",
+          "refs": []
+        },
+        {
+          "text": "Occasional stomach upset is possible",
+          "refs": []
+        }
       ],
       "upper_limit": "No official upper limit. No long-term safety data were found; trials lasted 8 weeks.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Rapamycin (sirolimus) and related medicines",
           "level": "avoid",
-          "effect": "These medicines work by blocking mTOR, the same pathway this supplement is meant to activate.",
+          "effect": "These medicines work by blocking mTOR, the same pathway this supplement is meant to activate. In lab work, both act on the same part of mTOR.",
+          "refs": [
+            "fang-2001"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1922,6 +2236,9 @@
           "with": "Whey protein",
           "level": "note",
           "effect": "In rats, adding it to whey gave less muscle protein synthesis than whey alone. This has not been confirmed in people.",
+          "refs": [
+            "mobley-2015"
+          ],
           "matches_ids": [
             "whey-protein"
           ],
@@ -1929,10 +2246,24 @@
         }
       ],
       "who_should_avoid": [
-        "People with a soy allergy, unless the product is soy-free",
-        "People being treated for cancer, unless their care team agrees, because mTOR also drives cell growth",
-        "Older adults hoping to prevent muscle loss, given the blunted response in one study",
-        "Anyone pregnant or breastfeeding, because safety data are lacking"
+        {
+          "text": "People with a soy allergy, unless the product is soy-free",
+          "refs": []
+        },
+        {
+          "text": "People being treated for cancer, unless their care team agrees, because mTOR also drives cell growth",
+          "refs": []
+        },
+        {
+          "text": "Older adults hoping to prevent muscle loss, given the blunted response in one study",
+          "refs": [
+            "smeuninx-2019"
+          ]
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, because safety data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No evidence for or against cycling. If you try it, judge the results after 8 weeks."
     },
@@ -1982,6 +2313,11 @@
         "id": "bond-2017",
         "citation": "Bond P. Phosphatidic acid: biosynthesis, pharmacokinetics, mechanisms of action and effect on strength and body composition in resistance-trained individuals. Nutr Metab (Lond). 2017;14:12.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28184235/"
+      },
+      {
+        "id": "fang-2001",
+        "citation": "Fang Y, et al. Phosphatidic acid-mediated mitogenic activation of mTOR signaling. Science. 2001;294(5548):1942–1945.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11729323/"
       }
     ]
   },
@@ -2105,8 +2441,13 @@
     ],
     "typical_dosage": {
       "range": "No effective dose is established. Trials have used 200 mg per day with no benefit and up to 700 mg per day of a purified drug candidate.",
+      "range_refs": [
+        "wilborn-2006",
+        "fielding-2025"
+      ],
       "food": "With food",
       "timing_notes": "Trials lasted 8 to 10 weeks in lifters. Splitting the dose makes sense given the short half-life, but this is untested.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -2117,15 +2458,29 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Well tolerated in trials, with side effects similar to placebo",
-        "Long-term safety is unknown"
+        {
+          "text": "Well tolerated in trials, with side effects similar to placebo",
+          "refs": [
+            "dioh-2023"
+          ]
+        },
+        {
+          "text": "Long-term safety is unknown",
+          "refs": []
+        }
       ],
       "upper_limit": "No official upper limit. Healthy adults tolerated up to 450 mg twice daily of a purified form for 14 days.",
+      "upper_limit_refs": [
+        "dioh-2023"
+      ],
       "interactions": [
         {
           "with": "Anti-doping rules",
           "level": "caution",
           "effect": "Ecdysterone was added to the World Anti-Doping Agency monitoring list in 2020, and researchers have called for a ban. Tested athletes should check the current rules.",
+          "refs": [
+            "isenmann-2019"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2133,15 +2488,28 @@
           "with": "Hormone therapy and hormone-blocking medicines",
           "level": "caution",
           "effect": "It may act on estrogen receptors, and interactions have not been studied.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "Drug-tested athletes",
-        "People with a history of a hormone-sensitive cancer",
-        "Anyone under 18",
-        "Anyone pregnant or breastfeeding, because safety data are lacking"
+        {
+          "text": "Drug-tested athletes",
+          "refs": []
+        },
+        {
+          "text": "People with a history of a hormone-sensitive cancer",
+          "refs": []
+        },
+        {
+          "text": "Anyone under 18",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, because safety data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No evidence for or against cycling. Trials did not run beyond 10 weeks in lifters."
     },
@@ -2292,8 +2660,15 @@
     ],
     "typical_dosage": {
       "range": "100–200 mg per day of a standardized water extract was used in trials. This is a studied dose, not a confirmed safe one.",
+      "range_refs": [
+        "chinnappan-2021",
+        "leitao-2021"
+      ],
       "food": "With or without food",
       "timing_notes": "Trials ran for 12 weeks. Have a blood test before and after if low testosterone is the reason.",
+      "timing_refs": [
+        "chinnappan-2021"
+      ],
       "schedule": [
         {
           "slot": "Morning",
@@ -2304,15 +2679,27 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Generally tolerated in 12-week trials",
-        "Restlessness or trouble sleeping reported by some users"
+        {
+          "text": "Generally tolerated in 12-week trials",
+          "refs": [
+            "chinnappan-2021"
+          ]
+        },
+        {
+          "text": "Restlessness or trouble sleeping reported by some users",
+          "refs": []
+        }
       ],
       "upper_limit": "No safe level is established. In 2021 EFSA concluded that a standardized root extract has the potential to damage DNA, especially in the stomach and upper gut, and that its safety was not established under any condition of use.",
+      "upper_limit_refs": [
+        "efsa-2021"
+      ],
       "interactions": [
         {
           "with": "Testosterone or other hormone therapy",
           "level": "avoid",
           "effect": "It may shift hormone levels and confuse the monitoring of your treatment.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2320,6 +2707,7 @@
           "with": "Diabetes medicines",
           "level": "caution",
           "effect": "It may lower blood sugar, based mainly on animal data.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2327,6 +2715,7 @@
           "with": "Other testosterone boosters",
           "level": "caution",
           "effect": "Combining them adds unknowns without proven extra benefit.",
+          "refs": [],
           "matches_ids": [
             "fenugreek"
           ],
@@ -2334,10 +2723,24 @@
         }
       ],
       "who_should_avoid": [
-        "People with, or at high risk of, prostate or breast cancer",
-        "People with stomach or upper gut disease, given the EFSA concern",
-        "Anyone who is pregnant, breastfeeding or trying to conceive",
-        "Anyone under 18"
+        {
+          "text": "People with, or at high risk of, prostate or breast cancer",
+          "refs": []
+        },
+        {
+          "text": "People with stomach or upper gut disease, given the EFSA concern",
+          "refs": [
+            "efsa-2021"
+          ]
+        },
+        {
+          "text": "Anyone who is pregnant, breastfeeding or trying to conceive",
+          "refs": []
+        },
+        {
+          "text": "Anyone under 18",
+          "refs": []
+        }
       ],
       "cycling": "No cycling plan has been tested. Trials lasted up to 6 months."
     },
@@ -2492,8 +2895,13 @@
     ],
     "typical_dosage": {
       "range": "600 mg per day of a standardized extract for training. For blood sugar, trials mostly used several grams of seed powder per day.",
+      "range_refs": [
+        "wankhede-2016",
+        "rao-2023"
+      ],
       "food": "With food",
       "timing_notes": "Training trials ran for 8 weeks. For blood sugar, take it with your main meals.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -2504,17 +2912,42 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Mild stomach upset, gas or loose stools",
-        "Sweat and urine may smell like maple syrup",
-        "Low blood sugar, mainly alongside diabetes medicines",
-        "Allergic reactions, including in people with peanut allergy"
+        {
+          "text": "Mild stomach upset, gas or loose stools",
+          "refs": []
+        },
+        {
+          "text": "Sweat and urine may smell like maple syrup",
+          "refs": [
+            "amiri-2026"
+          ]
+        },
+        {
+          "text": "Low blood sugar, mainly alongside diabetes medicines",
+          "refs": [
+            "amiri-2026"
+          ]
+        },
+        {
+          "text": "Allergic reactions, including in people with peanut allergy",
+          "refs": [
+            "amiri-2026"
+          ]
+        }
       ],
       "upper_limit": "No official upper limit. A 2026 review of 60 articles found mostly mild side effects.",
+      "upper_limit_refs": [
+        "amiri-2026"
+      ],
       "interactions": [
         {
           "with": "Diabetes medicines and insulin",
           "level": "caution",
           "effect": "It lowers blood sugar on its own, so the combination can drop it too far. Monitor and ask your prescriber.",
+          "refs": [
+            "chehregosha-2025",
+            "amiri-2026"
+          ],
           "matches_ids": [],
           "matches_tags": [
             "Glucose Lowering"
@@ -2524,6 +2957,9 @@
           "with": "Warfarin",
           "level": "caution",
           "effect": "One patient's INR rose twice while taking fenugreek with another herb, boldo. Do not combine without INR checks.",
+          "refs": [
+            "lambert-2001"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2531,6 +2967,7 @@
           "with": "Other testosterone boosters",
           "level": "caution",
           "effect": "Combining them adds unknowns without proven extra benefit.",
+          "refs": [],
           "matches_ids": [
             "tongkat-ali"
           ],
@@ -2538,9 +2975,18 @@
         }
       ],
       "who_should_avoid": [
-        "Anyone pregnant, because supplement doses may stimulate the uterus",
-        "People allergic to peanut, chickpea or other legumes",
-        "People with a hormone-sensitive cancer, unless their care team agrees"
+        {
+          "text": "Anyone pregnant, because supplement doses may stimulate the uterus",
+          "refs": []
+        },
+        {
+          "text": "People allergic to peanut, chickpea or other legumes",
+          "refs": []
+        },
+        {
+          "text": "People with a hormone-sensitive cancer, unless their care team agrees",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle is established. Training trials lasted 8 weeks."
     },

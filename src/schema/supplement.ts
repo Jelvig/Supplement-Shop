@@ -20,6 +20,8 @@ import {
 
 const text = z.string().trim().min(1);
 const slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'must be kebab-case');
+/** A safety statement. Empty `refs` means nothing listed backs it, and the page says so. */
+const cited = z.strictObject({ text, refs: z.array(slug) });
 
 export const supplementSchema = z
   .strictObject({
@@ -65,15 +67,18 @@ export const supplementSchema = z
 
     typical_dosage: z.strictObject({
       range: text,
+      range_refs: z.array(slug),
       food: z.enum(FOOD_TIMING),
       timing_notes: text,
+      timing_refs: z.array(slug),
       /** Default placement in the stack builder's daily schedule. */
       schedule: z.array(z.strictObject({ slot: z.enum(TIME_SLOTS), dose: text, note: text })).min(1),
     }),
 
     safety_and_interactions: z.strictObject({
-      side_effects: z.array(text).min(1),
+      side_effects: z.array(cited).min(1),
       upper_limit: text,
+      upper_limit_refs: z.array(slug),
       /**
        * `matches_ids` / `matches_tags` let the stack builder raise this interaction when a
        * matching product is in the same stack. Leave both empty for drug interactions.
@@ -83,11 +88,12 @@ export const supplementSchema = z
           with: text,
           level: z.enum(INTERACTION_LEVELS),
           effect: text,
+          refs: z.array(slug),
           matches_ids: z.array(slug),
           matches_tags: z.array(z.enum(PRIMARY_TAGS)),
         }),
       ),
-      who_should_avoid: z.array(text),
+      who_should_avoid: z.array(cited),
       cycling: text,
     }),
 
@@ -128,12 +134,19 @@ export const supplementSchema = z
 
     const refIds = s.references.map((r) => r.id);
     if (new Set(refIds).size !== refIds.length) issue(['references'], 'contains duplicate ids');
+    const checkRefs = (path: (string | number)[], refs: string[]) =>
+      refs.forEach((r) => {
+        if (!refIds.includes(r)) issue(path, `unknown reference "${r}"`);
+      });
     for (const key of ['proven_uses', 'anecdotal_uses', 'best_forms'] as const) {
-      s[key].forEach((u, i) =>
-        u.refs.forEach((r) => {
-          if (!refIds.includes(r)) issue([key, i, 'refs'], `unknown reference "${r}"`);
-        }),
-      );
+      s[key].forEach((u, i) => checkRefs([key, i, 'refs'], u.refs));
+    }
+    const { typical_dosage: dose, safety_and_interactions: safety } = s;
+    checkRefs(['typical_dosage', 'range_refs'], dose.range_refs);
+    checkRefs(['typical_dosage', 'timing_refs'], dose.timing_refs);
+    checkRefs(['safety_and_interactions', 'upper_limit_refs'], safety.upper_limit_refs);
+    for (const key of ['side_effects', 'interactions', 'who_should_avoid'] as const) {
+      safety[key].forEach((x, i) => checkRefs(['safety_and_interactions', key, i, 'refs'], x.refs));
     }
   });
 

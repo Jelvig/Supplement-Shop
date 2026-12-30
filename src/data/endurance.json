@@ -134,8 +134,14 @@
     ],
     "typical_dosage": {
       "range": "6–8 g of citrulline malate or about 4–6 g of L-citrulline before lifting. For blood pressure, 3–6 g of L-citrulline per day.",
+      "range_refs": [
+        "varvik-2021",
+        "rhim-2020",
+        "schwedhelm-2008"
+      ],
       "food": "With or without food",
       "timing_notes": "Take it about 60 minutes before training.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Pre-Workout",
@@ -146,16 +152,31 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Generally well tolerated",
-        "Stomach upset at high doses",
-        "Lightheadedness if your blood pressure is already low"
+        {
+          "text": "Generally well tolerated",
+          "refs": []
+        },
+        {
+          "text": "Stomach upset at high doses",
+          "refs": []
+        },
+        {
+          "text": "Lightheadedness if your blood pressure is already low",
+          "refs": []
+        }
       ],
       "upper_limit": "No official upper limit. Trials have used up to 12 g of citrulline malate in a single dose.",
+      "upper_limit_refs": [
+        "haugen-2023"
+      ],
       "interactions": [
         {
           "with": "Nitrate heart medicines (such as nitroglycerin)",
           "level": "avoid",
-          "effect": "Both act through nitric oxide, so blood pressure could fall too far.",
+          "effect": "Citrulline lowers blood pressure a little on its own, and both act through nitric oxide, so pressure could fall too far. No trial we found tested the pair.",
+          "refs": [
+            "luo-2025"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -163,6 +184,9 @@
           "with": "Erectile dysfunction medicines (such as sildenafil)",
           "level": "caution",
           "effect": "Blood-pressure-lowering effects can add up. Ask your prescriber first.",
+          "refs": [
+            "luo-2025"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -170,6 +194,9 @@
           "with": "Blood pressure medicines",
           "level": "caution",
           "effect": "May add to the blood-pressure-lowering effect. Monitor your readings.",
+          "refs": [
+            "luo-2025"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -177,6 +204,9 @@
           "with": "Caffeine",
           "level": "note",
           "effect": "In one trial of 35 lifters, adding citrulline malate to caffeine gave no benefit beyond caffeine alone.",
+          "refs": [
+            "aguiar-2022"
+          ],
           "matches_ids": [
             "caffeine"
           ],
@@ -184,9 +214,18 @@
         }
       ],
       "who_should_avoid": [
-        "People with very low blood pressure",
-        "People with a urea cycle disorder, unless prescribed by a specialist",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People with very low blood pressure",
+          "refs": []
+        },
+        {
+          "text": "People with a urea cycle disorder, unless prescribed by a specialist",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -379,8 +418,15 @@
     ],
     "typical_dosage": {
       "range": "8–16 mmol of nitrate (about 500–1,000 mg) before exercise, or 4–16 mmol daily for several days.",
+      "range_refs": [
+        "shannon-2022",
+        "gronroos-2024"
+      ],
       "food": "With or without food",
       "timing_notes": "Take the last dose 2–4 hours before exercise. Avoid antibacterial mouthwash that day, because it kills the bacteria that activate nitrate.",
+      "timing_refs": [
+        "shannon-2022"
+      ],
       "schedule": [
         {
           "slot": "Pre-Workout",
@@ -391,15 +437,27 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Pink or red urine and stools, which is harmless",
-        "Stomach upset, especially from concentrated shots"
+        {
+          "text": "Pink or red urine and stools, which is harmless",
+          "refs": []
+        },
+        {
+          "text": "Stomach upset, especially from concentrated shots",
+          "refs": []
+        }
       ],
       "upper_limit": "The European acceptable daily intake is 3.7 mg of nitrate per kg (about 260 mg for a 70 kg adult), which performance doses exceed. An expert panel considered single doses up to about 16 mmol safe, but said long-term use needs more study.",
+      "upper_limit_refs": [
+        "shannon-2022"
+      ],
       "interactions": [
         {
           "with": "Nitrate heart medicines (such as nitroglycerin)",
           "level": "avoid",
-          "effect": "Both act through nitric oxide, so blood pressure could fall too far.",
+          "effect": "Beetroot nitrate lowers blood pressure on its own, and both act through nitric oxide, so pressure could fall too far. No trial we found tested the pair.",
+          "refs": [
+            "gronroos-2024"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -407,6 +465,9 @@
           "with": "Erectile dysfunction medicines (such as sildenafil)",
           "level": "caution",
           "effect": "Blood-pressure-lowering effects can add up. Ask your prescriber first.",
+          "refs": [
+            "gronroos-2024"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -414,6 +475,9 @@
           "with": "Blood pressure medicines",
           "level": "caution",
           "effect": "May add to the blood-pressure-lowering effect. Monitor your readings.",
+          "refs": [
+            "gronroos-2024"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -421,15 +485,28 @@
           "with": "Antibacterial mouthwash (chlorhexidine)",
           "level": "note",
           "effect": "Impairs the mouth bacteria that turn nitrate into nitrite, so the effect may be lost.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People prone to calcium oxalate kidney stones, because beets are high in oxalate",
-        "People with very low blood pressure",
-        "Infants, who are sensitive to nitrate",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People prone to calcium oxalate kidney stones, because beets are high in oxalate",
+          "refs": []
+        },
+        {
+          "text": "People with very low blood pressure",
+          "refs": []
+        },
+        {
+          "text": "Infants, who are sensitive to nitrate",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle. Use it for key sessions or for a few days before an event."
     },
@@ -602,8 +679,14 @@
     ],
     "typical_dosage": {
       "range": "4–6 g per day for at least 4 weeks, split into doses of 1.6 g or less unless sustained-release.",
+      "range_refs": [
+        "trexler-2015"
+      ],
       "food": "With food",
       "timing_notes": "Daily use matters, not timing. Taking it with meals makes it easier to split.",
+      "timing_refs": [
+        "trexler-2015"
+      ],
       "schedule": [
         {
           "slot": "Morning",
@@ -624,15 +707,32 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Tingling or prickling of the skin, which is harmless and fades",
-        "A small rise in the liver enzyme ALT, within the normal range, in pooled data"
+        {
+          "text": "Tingling or prickling of the skin, which is harmless and fades",
+          "refs": [
+            "dolan-2019",
+            "trexler-2015"
+          ]
+        },
+        {
+          "text": "A small rise in the liver enzyme ALT, within the normal range, in pooled data",
+          "refs": [
+            "dolan-2019"
+          ]
+        }
       ],
       "upper_limit": "No official upper limit. A 2019 risk assessment covering 101 human studies found tingling to be the only reported side effect.",
+      "upper_limit_refs": [
+        "dolan-2019"
+      ],
       "interactions": [
         {
           "with": "Taurine",
           "level": "note",
           "effect": "They share a transporter, but pooled human data show no drop in muscle taurine at normal doses.",
+          "refs": [
+            "dolan-2019"
+          ],
           "matches_ids": [
             "taurine"
           ],
@@ -642,6 +742,9 @@
           "with": "Sodium bicarbonate",
           "level": "note",
           "effect": "They buffer acid in different places. One meta-analysis found that the pair helped where neither did alone.",
+          "refs": [
+            "curran-bowen-2024"
+          ],
           "matches_ids": [
             "sodium-bicarbonate"
           ],
@@ -649,8 +752,14 @@
         }
       ],
       "who_should_avoid": [
-        "People who find the tingling distressing",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People who find the tingling distressing",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle. Muscle carnosine falls slowly over weeks after you stop."
     },
@@ -818,8 +927,15 @@
     ],
     "typical_dosage": {
       "range": "0.2–0.3 g per kg of body weight (14–21 g for a 70 kg person). More adds side effects, not benefit.",
+      "range_refs": [
+        "issn-2021",
+        "winter-2026"
+      ],
       "food": "With food",
       "timing_notes": "Take it 60–180 minutes before the effort. Practice in training to find your own best timing.",
+      "timing_refs": [
+        "issn-2021"
+      ],
       "schedule": [
         {
           "slot": "Pre-Workout",
@@ -830,23 +946,44 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Bloating, nausea, cramps and diarrhea, which are common",
-        "Belching",
-        "Short-term water retention"
+        {
+          "text": "Bloating, nausea, cramps and diarrhea, which are common",
+          "refs": [
+            "issn-2021"
+          ]
+        },
+        {
+          "text": "Belching",
+          "refs": []
+        },
+        {
+          "text": "Short-term water retention",
+          "refs": []
+        }
       ],
       "upper_limit": "Do not exceed 0.3 g/kg in one dose. A 21 g dose contains about 5.7 g of sodium, more than twice the daily limit most guidelines advise. Massive doses have caused stomach rupture and death.",
+      "upper_limit_refs": [
+        "issn-2021",
+        "inokuchi-2026"
+      ],
       "interactions": [
         {
           "with": "High blood pressure, heart failure or kidney disease medicines",
           "level": "avoid",
-          "effect": "The sodium load can raise blood pressure and cause fluid retention.",
+          "effect": "A sports dose is a very large sodium load and can cause fluid retention. Smaller doses prescribed for kidney disease did not raise blood pressure in pooled trials, but that was under medical care.",
+          "refs": [
+            "beynon-cobb-2023"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Other medicines taken at the same time",
           "level": "caution",
-          "effect": "It changes stomach acidity and urine pH, which can alter how many medicines are absorbed or cleared. Ask your pharmacist.",
+          "effect": "It changes stomach acidity and urine pH, which can alter how medicines are absorbed or cleared. In rats, it kept pseudoephedrine in the body much longer. Ask your pharmacist.",
+          "refs": [
+            "wang-2009"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -854,6 +991,9 @@
           "with": "Beta-alanine",
           "level": "note",
           "effect": "They buffer acid in different places. One meta-analysis found that the pair helped where neither did alone.",
+          "refs": [
+            "curran-bowen-2024"
+          ],
           "matches_ids": [
             "beta-alanine"
           ],
@@ -863,6 +1003,7 @@
           "with": "Caffeine",
           "level": "note",
           "effect": "Each helps a little on its own. Pooled trials show no clear advantage from combining them.",
+          "refs": [],
           "matches_ids": [
             "caffeine"
           ],
@@ -872,6 +1013,7 @@
           "with": "Electrolyte products",
           "level": "caution",
           "effect": "Both add sodium. Count the total.",
+          "refs": [],
           "matches_ids": [
             "electrolytes"
           ],
@@ -879,9 +1021,18 @@
         }
       ],
       "who_should_avoid": [
-        "People with high blood pressure, heart failure, kidney disease or a low-sodium diet",
-        "Anyone who has just eaten a very large meal, because gas can build up in a full stomach",
-        "Anyone pregnant or breastfeeding, because safety data are lacking"
+        {
+          "text": "People with high blood pressure, heart failure, kidney disease or a low-sodium diet",
+          "refs": []
+        },
+        {
+          "text": "Anyone who has just eaten a very large meal, because gas can build up in a full stomach",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, because safety data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "Use it only for key sessions or events, not daily."
     },
@@ -936,6 +1087,16 @@
         "id": "liu-2026",
         "citation": "Liu S, et al. Individual and combined effects of acute caffeine and sodium bicarbonate supplementation on exercise performance and metabolic responses: a Bayesian network meta-analysis of co-supplementation trials. Metabolites. 2026;16(9):658.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42783782/"
+      },
+      {
+        "id": "beynon-cobb-2023",
+        "citation": "Beynon-Cobb B, et al. Effect of Sodium Bicarbonate on Systolic Blood Pressure in CKD: A Systematic Review and Meta-Analysis. Clin J Am Soc Nephrol. 2023;18(4):435–445.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36758154/"
+      },
+      {
+        "id": "wang-2009",
+        "citation": "Wang L, et al. Influences of urinary pH on the pharmacokinetics of three amphetamine-type stimulants using a new high-performance liquid chromatographic method. J Pharm Sci. 2009;98(2):728–738.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18481797/"
       }
     ]
   },
@@ -1066,8 +1227,10 @@
     ],
     "typical_dosage": {
       "range": "For sessions over about 90 minutes or in high heat: roughly 300–600 mg of sodium per hour, more for very salty sweaters. Short sessions do not need it.",
+      "range_refs": [],
       "food": "With or without food",
       "timing_notes": "Weigh yourself before and after a long session to learn your sweat rate. Gaining weight means you drank too much.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Pre-Workout",
@@ -1078,16 +1241,32 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Stomach upset or bloating from strong mixes",
-        "Water retention",
-        "Higher blood pressure with regular high sodium intake"
+        {
+          "text": "Stomach upset or bloating from strong mixes",
+          "refs": []
+        },
+        {
+          "text": "Water retention",
+          "refs": []
+        },
+        {
+          "text": "Higher blood pressure with regular high sodium intake",
+          "refs": [
+            "iwelomene-2026"
+          ]
+        }
       ],
       "upper_limit": "Most guidelines advise under 2,300 mg of sodium per day from all sources, although heavy sweat losses raise your needs on that day. Do not take high-dose potassium without medical advice.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "ACE inhibitors, ARBs and potassium-sparing diuretics",
           "level": "avoid",
           "effect": "These medicines raise blood potassium. Extra potassium can reach dangerous levels and affect the heart.",
+          "refs": [
+            "chan-1992",
+            "dixit-2019"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1095,13 +1274,19 @@
           "with": "Blood pressure medicines",
           "level": "caution",
           "effect": "Extra sodium works against treatment.",
+          "refs": [
+            "iwelomene-2026"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Lithium",
           "level": "caution",
-          "effect": "Sudden changes in sodium intake can change lithium levels.",
+          "effect": "Sudden changes in sodium intake can change lithium levels, as one case report describes.",
+          "refs": [
+            "mcduffee-2025"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1109,6 +1294,7 @@
           "with": "Sodium bicarbonate",
           "level": "caution",
           "effect": "Both add sodium. Count the total.",
+          "refs": [],
           "matches_ids": [
             "sodium-bicarbonate"
           ],
@@ -1118,6 +1304,7 @@
           "with": "Glycerol",
           "level": "note",
           "effect": "Sodium is often paired with glycerol to hold more fluid before hot events. It adds to water weight.",
+          "refs": [],
           "matches_ids": [
             "glycerol"
           ],
@@ -1125,8 +1312,14 @@
         }
       ],
       "who_should_avoid": [
-        "People with high blood pressure, heart failure or kidney disease, unless a clinician agrees",
-        "Anyone on a low-sodium diet"
+        {
+          "text": "People with high blood pressure, heart failure or kidney disease, unless a clinician agrees",
+          "refs": []
+        },
+        {
+          "text": "Anyone on a low-sodium diet",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle. Match use to sweat losses."
     },
@@ -1171,6 +1364,26 @@
         "id": "hewbutler-2006",
         "citation": "Hew-Butler TD, et al. Sodium supplementation is not required to maintain serum sodium concentrations during an Ironman triathlon. Br J Sports Med. 2006;40(3):255–259.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/16505084/"
+      },
+      {
+        "id": "chan-1992",
+        "citation": "Chan TY, Critchley JA. Life-threatening hyperkalaemia in an elderly patient receiving captopril, furosemide (frusemide) and potassium supplements. Drug Saf. 1992;7(2):159–161.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1605901/"
+      },
+      {
+        "id": "dixit-2019",
+        "citation": "Dixit A, et al. Hyperkalemia in ambulant postcardiac surgery patients during combined therapy with angiotensin-converting enzyme inhibitor, spironolactone, and diet rich in potassium: A report of two cases and review of literature. Ann Card Anaesth. 2019;22(2):162–168.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30971598/"
+      },
+      {
+        "id": "iwelomene-2026",
+        "citation": "Iwelomene O, et al. Dietary sodium reduction and blood pressure: a dose-response meta-analysis in hypertensive and chronic kidney disease patients. Clin Kidney J. 2026;19(2):sfaf340.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41635921/"
+      },
+      {
+        "id": "mcduffee-2025",
+        "citation": "McDuffee NS, et al. Unstable Lithium Levels in a Bodybuilder With Bipolar Disorder: The Impact of Sodium Intake and Anabolic Steroid Use. Prim Care Companion CNS Disord. 2025;27(6):25cr04028.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41380030/"
       }
     ]
   },
@@ -1289,8 +1502,15 @@
     ],
     "typical_dosage": {
       "range": "1–3 g per day, or 1–6 g before endurance exercise.",
+      "range_refs": [
+        "waldron-2018",
+        "tzang-2024"
+      ],
       "food": "With or without food",
       "timing_notes": "For exercise, take it 1–2 hours before. A single dose was as effective as longer use.",
+      "timing_refs": [
+        "waldron-2018"
+      ],
       "schedule": [
         {
           "slot": "Pre-Workout",
@@ -1301,15 +1521,29 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Well tolerated in trials",
-        "Occasional mild stomach upset"
+        {
+          "text": "Well tolerated in trials",
+          "refs": [
+            "shao-2008"
+          ]
+        },
+        {
+          "text": "Occasional mild stomach upset",
+          "refs": []
+        }
       ],
       "upper_limit": "A risk assessment found strong evidence of safety up to 3 g per day in supplements. Higher doses have been used in short trials.",
+      "upper_limit_refs": [
+        "shao-2008"
+      ],
       "interactions": [
         {
           "with": "Blood pressure medicines",
           "level": "caution",
           "effect": "May add slightly to the blood-pressure-lowering effect.",
+          "refs": [
+            "tzang-2024"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1317,6 +1551,9 @@
           "with": "Diabetes medicines",
           "level": "note",
           "effect": "May lower blood sugar slightly.",
+          "refs": [
+            "tzang-2024"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1324,6 +1561,7 @@
           "with": "Lithium",
           "level": "caution",
           "effect": "Taurine may affect how the kidneys clear lithium. Ask your prescriber.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1331,6 +1569,9 @@
           "with": "Beta-alanine",
           "level": "note",
           "effect": "They share a transporter, but pooled human data show no drop in muscle taurine at normal doses.",
+          "refs": [
+            "dolan-2019"
+          ],
           "matches_ids": [
             "beta-alanine"
           ],
@@ -1338,8 +1579,17 @@
         }
       ],
       "who_should_avoid": [
-        "People with leukemia or another blood cancer, unless their care team agrees. A 2025 lab study found that aggressive myeloid leukemia cells use taurine as fuel. Whether supplements matter is unknown",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People with leukemia or another blood cancer, unless their care team agrees. A 2025 lab study found that aggressive myeloid leukemia cells use taurine as fuel. Whether supplements matter is unknown",
+          "refs": [
+            "sharma-2025",
+            "yadav-2026"
+          ]
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -1384,6 +1634,11 @@
         "id": "dolan-2019",
         "citation": "Dolan E, et al. A systematic risk assessment and meta-analysis on the use of oral β-alanine supplementation. Adv Nutr. 2019;10(3):452–463.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30980076/"
+      },
+      {
+        "id": "yadav-2026",
+        "citation": "Yadav A, et al. The Taurine-TauT (SLC6A6) axis in hematologic malignancies: established mechanisms in myeloid Leukemia, evidence gaps in lymphoid disease, and therapeutic prospects. Biochem Pharmacol. 2026:118704.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43143179/"
       }
     ]
   },
@@ -1501,9 +1756,15 @@
       }
     ],
     "typical_dosage": {
-      "range": "1–4 g per day in trials. No dose is established.",
+      "range": "1–12 g per day in trials, most often 1–4 g. No dose is established.",
+      "range_refs": [
+        "jedrejko-2026",
+        "chen-2010",
+        "parcell-2004"
+      ],
       "food": "With food",
       "timing_notes": "Trials that saw a benefit ran for 3 to 12 weeks. Single doses are not supported.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -1514,15 +1775,27 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Mild stomach upset",
-        "Dry mouth"
+        {
+          "text": "Mild stomach upset",
+          "refs": []
+        },
+        {
+          "text": "Dry mouth",
+          "refs": []
+        }
       ],
-      "upper_limit": "No official upper limit. Trials lasted up to 12 weeks.",
+      "upper_limit": "No official upper limit. Trials lasted up to 16 weeks.",
+      "upper_limit_refs": [
+        "jedrejko-2026"
+      ],
       "interactions": [
         {
           "with": "Blood thinners",
           "level": "caution",
-          "effect": "Lab studies suggest that it may slow clotting.",
+          "effect": "One case report describes long bleeding after dental surgery in a daily user, and lab studies suggest that it may slow clotting.",
+          "refs": [
+            "hatton-2018"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1530,6 +1803,7 @@
           "with": "Diabetes medicines",
           "level": "caution",
           "effect": "It may lower blood sugar, based mainly on animal data.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1537,15 +1811,30 @@
           "with": "Medicines that suppress the immune system",
           "level": "caution",
           "effect": "It may stimulate immune activity and work against them.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with an autoimmune condition, unless a clinician agrees",
-        "People allergic to mushrooms or molds",
-        "Anyone due for surgery within 2 weeks",
-        "Anyone pregnant or breastfeeding, because safety data are lacking"
+        {
+          "text": "People with an autoimmune condition, unless a clinician agrees",
+          "refs": []
+        },
+        {
+          "text": "People allergic to mushrooms or molds",
+          "refs": []
+        },
+        {
+          "text": "Anyone due for surgery within 2 weeks",
+          "refs": [
+            "hatton-2018"
+          ]
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, because safety data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No evidence for or against cycling."
     },
@@ -1590,6 +1879,11 @@
         "id": "ma-2025",
         "citation": "Ma W, et al. Rapid metabolic profiling and authentication of Cordyceps using ambient ionization mass spectrometry and machine learning. Anal Bioanal Chem. 2025;417(9):1935–1945.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/39934578/"
+      },
+      {
+        "id": "hatton-2018",
+        "citation": "Hatton MN, et al. Excessive postextraction bleeding associated with Cordyceps sinensis: a case report and review of select traditional medicines used by Vietnamese people living in the United States. Oral Surg Oral Med Oral Pathol Oral Radiol. 2018;126(6):494–500.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30195658/"
       }
     ]
   },
@@ -1718,8 +2012,16 @@
     ],
     "typical_dosage": {
       "range": "2 g per day. Studies that raised muscle carnitine paired it with a high-carb drink twice daily for months.",
+      "range_refs": [
+        "eryigit-2027",
+        "talenezhad-2020",
+        "wall-2011"
+      ],
       "food": "With food",
       "timing_notes": "Take it with a meal that contains carbohydrate, because insulin helps muscle take it up.",
+      "timing_refs": [
+        "wall-2011"
+      ],
       "schedule": [
         {
           "slot": "With Meals",
@@ -1730,15 +2032,28 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Nausea, stomach cramps and diarrhea at 3 g per day or more",
-        "Fishy body odor"
+        {
+          "text": "Nausea, stomach cramps and diarrhea at 3 g per day or more",
+          "refs": []
+        },
+        {
+          "text": "Fishy body odor",
+          "refs": []
+        }
       ],
       "upper_limit": "No official upper limit. Up to 2 g per day is generally considered safe. It raises TMAO about tenfold, a compound linked to heart disease, though a 24-week trial found no change in other heart risk markers.",
+      "upper_limit_refs": [
+        "samulak-2019",
+        "krims-davis-2025"
+      ],
       "interactions": [
         {
           "with": "Warfarin and similar blood thinners",
           "level": "caution",
-          "effect": "Case reports describe stronger thinning. INR should be checked.",
+          "effect": "A case report describes stronger thinning with a similar medicine, acenocoumarol. INR should be checked.",
+          "refs": [
+            "bachmann-2004"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1746,6 +2061,9 @@
           "with": "Thyroid hormone medicines",
           "level": "caution",
           "effect": "Carnitine may block some of the action of thyroid hormone.",
+          "refs": [
+            "benvenga-2001"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1753,6 +2071,9 @@
           "with": "Valproate and similar epilepsy medicines",
           "level": "note",
           "effect": "These can lower carnitine. Your doctor may prescribe it, but do not start it alone.",
+          "refs": [
+            "bangolo-2024"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1760,6 +2081,9 @@
           "with": "Choline supplements",
           "level": "note",
           "effect": "Gut bacteria turn both into TMAO, so levels can add up.",
+          "refs": [
+            "samulak-2019"
+          ],
           "matches_ids": [
             "choline",
             "alpha-gpc",
@@ -1769,10 +2093,22 @@
         }
       ],
       "who_should_avoid": [
-        "People with a seizure disorder, unless a doctor prescribes it",
-        "People with chronic kidney disease, because TMAO builds up",
-        "People with hypothyroidism, unless a clinician agrees",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People with a seizure disorder, unless a doctor prescribes it",
+          "refs": []
+        },
+        {
+          "text": "People with chronic kidney disease, because TMAO builds up",
+          "refs": []
+        },
+        {
+          "text": "People with hypothyroidism, unless a clinician agrees",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -1822,6 +2158,21 @@
         "id": "samulak-2019",
         "citation": "Samulak JJ, et al. L-carnitine supplementation increases trimethylamine-N-oxide but not markers of atherosclerosis in healthy aged women. Ann Nutr Metab. 2019;74(1):11–17.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30485835/"
+      },
+      {
+        "id": "bachmann-2004",
+        "citation": "Bachmann HU, Hoffmann A. Interaction of food supplement L-carnitine with oral anticoagulant acenocoumarol. Swiss Med Wkly. 2004;134(25-26):385.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15340883/"
+      },
+      {
+        "id": "benvenga-2001",
+        "citation": "Benvenga S, et al. Usefulness of L-carnitine, a naturally occurring peripheral antagonist of thyroid hormone action, in iatrogenic hyperthyroidism: a randomized, double-blind, placebo-controlled clinical trial. J Clin Endocrinol Metab. 2001;86(8):3579–3594.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11502782/"
+      },
+      {
+        "id": "bangolo-2024",
+        "citation": "Bangolo A, et al. A Rare Case Report of Hypoketotic Hypoglycemia Induced Seizures Due to Secondary Carnitine Deficiency in a 44-year-old Female. J Community Hosp Intern Med Perspect. 2024;14(3):68–71.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39036584/"
       }
     ]
   },
@@ -1931,8 +2282,16 @@
     ],
     "typical_dosage": {
       "range": "For hot endurance events: 1.0–1.2 g/kg with about 26 mL/kg of fluid, finished 30 minutes or more before the start. Pump products use far less (2–5 g), without good evidence.",
+      "range_refs": [
+        "vanrosendal-2010",
+        "goulet-2007"
+      ],
       "food": "With or without food",
       "timing_notes": "Sip the drink over 60 minutes. Rehearse it in training, never for the first time on race day.",
+      "timing_refs": [
+        "vanrosendal-2010",
+        "jardine-2025"
+      ],
       "schedule": [
         {
           "slot": "Pre-Workout",
@@ -1943,16 +2302,33 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Nausea or stomach discomfort",
-        "Headache or lightheadedness",
-        "Added water weight of 0.5–1 kg"
+        {
+          "text": "Nausea or stomach discomfort",
+          "refs": [
+            "vanrosendal-2010"
+          ]
+        },
+        {
+          "text": "Headache or lightheadedness",
+          "refs": [
+            "vanrosendal-2010"
+          ]
+        },
+        {
+          "text": "Added water weight of 0.5–1 kg",
+          "refs": []
+        }
       ],
       "upper_limit": "No official upper limit. Do not exceed the studied dose of 1.2 g/kg. Drinking far more fluid than advised risks dangerously low blood sodium.",
+      "upper_limit_refs": [
+        "vanrosendal-2010"
+      ],
       "interactions": [
         {
           "with": "Diuretics and heart failure medicines",
           "level": "avoid",
           "effect": "Extra fluid in the blood adds strain and works against treatment.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1960,6 +2336,7 @@
           "with": "Diabetes medicines",
           "level": "caution",
           "effect": "Your body can turn glycerol into glucose, which may raise blood sugar.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1967,6 +2344,7 @@
           "with": "Electrolytes",
           "level": "note",
           "effect": "Sodium is often paired with glycerol to hold more fluid before hot events. It adds to water weight.",
+          "refs": [],
           "matches_ids": [
             "electrolytes"
           ],
@@ -1976,6 +2354,9 @@
           "with": "Creatine",
           "level": "note",
           "effect": "Both increase body water by different routes, so expect more scale weight.",
+          "refs": [
+            "polyviou-2012"
+          ],
           "matches_ids": [
             "creatine-monohydrate"
           ],
@@ -1985,15 +2366,28 @@
           "with": "Anti-doping rules",
           "level": "note",
           "effect": "Glycerol was once banned as a plasma expander and came off the prohibited list in 2018. Tested athletes should check the current list.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with heart failure, kidney disease or liver disease",
-        "People with diabetes, unless a clinician agrees",
-        "People prone to migraines",
-        "Anyone pregnant or breastfeeding, because safety data are lacking"
+        {
+          "text": "People with heart failure, kidney disease or liver disease",
+          "refs": []
+        },
+        {
+          "text": "People with diabetes, unless a clinician agrees",
+          "refs": []
+        },
+        {
+          "text": "People prone to migraines",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, because safety data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "Use it only for specific long, hot events."
     },
@@ -2033,6 +2427,11 @@
         "id": "herrera-2025",
         "citation": "Herrera-Amante CA, et al. Effects of glycerol hyperhydration on the running economy of long-distance runners: a randomized crossover clinical trial. Front Nutr. 2025;12:1630462.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40880737/"
+      },
+      {
+        "id": "polyviou-2012",
+        "citation": "Polyviou TP, et al. Effects of glycerol and creatine hyperhydration on doping-relevant blood parameters. Nutrients. 2012;4(9):1171–1186.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23112907/"
       }
     ]
   }

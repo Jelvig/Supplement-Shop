@@ -119,8 +119,15 @@
     ],
     "typical_dosage": {
       "range": "15–30 g per day with at least 50 mg of vitamin C for tendons. Trials for knees and skin mostly used about 10 g per day or less.",
+      "range_refs": [
+        "shaw-2017",
+        "buchalski-2026"
+      ],
       "food": "With or without food",
       "timing_notes": "For tendons, take it about an hour before training that loads the tendon. Allow at least 3 months.",
+      "timing_refs": [
+        "shaw-2017"
+      ],
       "schedule": [
         {
           "slot": "Pre-Workout",
@@ -131,14 +138,21 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Mild fullness, bloating or an unpleasant taste"
+        {
+          "text": "Mild fullness, bloating or an unpleasant taste",
+          "refs": []
+        }
       ],
-      "upper_limit": "No official upper limit. Trials have used up to 30 g per day.",
+      "upper_limit": "No official upper limit. Trials have used up to 60 g per day, for 6 days.",
+      "upper_limit_refs": [
+        "oikawa-2020"
+      ],
       "interactions": [
         {
           "with": "Other protein powders",
           "level": "note",
           "effect": "Do not count collagen toward your muscle-building protein. It is low in leucine and has no tryptophan.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": [
             "Protein Source"
@@ -148,6 +162,9 @@
           "with": "Vitamin C",
           "level": "note",
           "effect": "A useful pairing: the body needs vitamin C to build collagen.",
+          "refs": [
+            "shaw-2017"
+          ],
           "matches_ids": [
             "vitamin-c"
           ],
@@ -155,9 +172,18 @@
         }
       ],
       "who_should_avoid": [
-        "People allergic to its source (fish, shellfish, beef, pork or egg)",
-        "People on a medically restricted protein diet",
-        "Vegetarians and vegans: true collagen comes from animals"
+        {
+          "text": "People allergic to its source (fish, shellfish, beef, pork or egg)",
+          "refs": []
+        },
+        {
+          "text": "People on a medically restricted protein diet",
+          "refs": []
+        },
+        {
+          "text": "Vegetarians and vegans: true collagen comes from animals",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -369,8 +395,14 @@
     ],
     "typical_dosage": {
       "range": "250–500 mg of combined EPA and DHA per day for general health. 2–4 g per day for high triglycerides, under medical care.",
+      "range_refs": [
+        "skulas-ray-2011",
+        "bhatt-2019",
+        "efsa-o3-2012"
+      ],
       "food": "With fat",
       "timing_notes": "Count EPA plus DHA, not total fish oil.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -381,15 +413,31 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Fishy burps, nausea and loose stools",
-        "Irregular heartbeat (atrial fibrillation) at high doses in people with heart risk"
+        {
+          "text": "Fishy burps, nausea and loose stools",
+          "refs": []
+        },
+        {
+          "text": "Irregular heartbeat (atrial fibrillation) at high doses in people with heart risk",
+          "refs": [
+            "abuknesha-2026"
+          ]
+        }
       ],
       "upper_limit": "Up to 5 g per day of EPA and DHA from supplements is considered safe in Europe. Above 1.5 g per day, one 2026 meta-analysis found 43% higher odds of atrial fibrillation in people at high heart risk, about 0.8 extra cases per 100. Lower doses showed no increase.",
+      "upper_limit_refs": [
+        "efsa-o3-2012",
+        "abuknesha-2026"
+      ],
       "interactions": [
         {
           "with": "Warfarin and similar blood thinners",
           "level": "caution",
-          "effect": "Can add to the bleeding risk of blood thinners and high-dose vitamin E. Ask your prescriber or pharmacist first.",
+          "effect": "Bleeding risk may add up, mainly at high doses. Pooled trials found no overall rise, and a prescription omega-3 did not change how warfarin worked in healthy volunteers. Ask your prescriber first.",
+          "refs": [
+            "offman-2017",
+            "javaid-2024"
+          ],
           "matches_ids": [],
           "matches_tags": [
             "Blood Thinning"
@@ -399,13 +447,24 @@
           "with": "Aspirin and other antiplatelet medicines",
           "level": "note",
           "effect": "A review of 11 trials found no overall rise in bleeding, but high-dose purified EPA raised it slightly.",
+          "refs": [
+            "javaid-2024"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with a history of atrial fibrillation should not take high doses without a doctor's advice",
-        "People with a fish or shellfish allergy, who can use algae oil"
+        {
+          "text": "People with a history of atrial fibrillation should not take high doses without a doctor's advice",
+          "refs": [
+            "abuknesha-2026"
+          ]
+        },
+        {
+          "text": "People with a fish or shellfish allergy, who can use algae oil",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -475,6 +534,16 @@
         "id": "javaid-2024",
         "citation": "Javaid M, et al. Bleeding risk in patients receiving omega-3 polyunsaturated fatty acids: a systematic review and meta-analysis of randomized clinical trials. J Am Heart Assoc. 2024;13(10):e032390.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38742535/"
+      },
+      {
+        "id": "efsa-o3-2012",
+        "citation": "European Food Safety Authority (EFSA). Scientific Opinion on the Tolerable Upper Intake Level of eicosapentaenoic acid (EPA), docosahexaenoic acid (DHA) and docosapentaenoic acid (DPA). EFSA J. 2012;10(7):2815.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42016086/"
+      },
+      {
+        "id": "offman-2017",
+        "citation": "Offman E, et al. No Effect of Omega-3 Carboxylic Acids on Pharmacokinetics/Pharmacodynamics of Warfarin or on Platelet Function When Co-administered with Acetylsalicylic Acid: Results of Two Phase I Studies in Healthy Volunteers. Am J Cardiovasc Drugs. 2017;17(3):251–260.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28197979/"
       }
     ]
   },
@@ -589,8 +658,10 @@
     ],
     "typical_dosage": {
       "range": "1–3 g of oil per day in most trials, giving about 100–300 mg of GLA.",
+      "range_refs": [],
       "food": "With food",
       "timing_notes": "If you try it, allow 8–12 weeks and stop if nothing changes.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -601,15 +672,28 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Upset stomach, nausea and headache",
-        "Possible extra bleeding"
+        {
+          "text": "Upset stomach, nausea and headache",
+          "refs": [
+            "thevi-2024",
+            "hutcherson-2022"
+          ]
+        },
+        {
+          "text": "Possible extra bleeding",
+          "refs": [
+            "hutcherson-2022"
+          ]
+        }
       ],
       "upper_limit": "No upper limit has been set. Safety beyond a year is not well studied.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Warfarin and similar blood thinners",
           "level": "caution",
           "effect": "Can add to the bleeding risk of blood thinners and high-dose vitamin E. Ask your prescriber or pharmacist first.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": [
             "Blood Thinning"
@@ -618,15 +702,33 @@
         {
           "with": "Seizure medicines and phenothiazines",
           "level": "caution",
-          "effect": "Old case reports link it to seizures. The link is uncertain, but check first.",
+          "effect": "Reports from the 1980s linked it to seizures. A 2007 review found that link unfounded, but check with your doctor first.",
+          "refs": [
+            "puri-2007"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with epilepsy or a bleeding disorder",
-        "Anyone pregnant, unless a clinician agrees",
-        "People having surgery soon. Ask your surgeon when to stop"
+        {
+          "text": "People with epilepsy should ask their doctor first, although a 2007 review disputes the old warning",
+          "refs": [
+            "puri-2007"
+          ]
+        },
+        {
+          "text": "Anyone pregnant, unless a clinician agrees",
+          "refs": []
+        },
+        {
+          "text": "People having surgery soon. Ask your surgeon when to stop",
+          "refs": []
+        },
+        {
+          "text": "People with a bleeding disorder",
+          "refs": []
+        }
       ],
       "cycling": "Stop after 12 weeks if it has not helped."
     },
@@ -666,6 +768,11 @@
         "id": "hutcherson-2022",
         "citation": "Hutcherson TC, et al. Systematic review of evening primrose (Oenothera biennis) preparations for the facilitation of parturition. Pharmacy (Basel). 2022;10(6):172.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36548328/"
+      },
+      {
+        "id": "puri-2007",
+        "citation": "Puri BK. The safety of evening primrose oil in epilepsy. Prostaglandins Leukot Essent Fatty Acids. 2007;77(2):101–103.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17764919/"
       }
     ]
   },
@@ -794,8 +901,13 @@
     ],
     "typical_dosage": {
       "range": "100–200 mg per day. Heart failure trials used 300 mg per day, split into three doses.",
+      "range_refs": [
+        "mortensen-2014",
+        "karimi-2025"
+      ],
       "food": "With fat",
       "timing_notes": "Split doses above 100 mg.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -806,15 +918,25 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Mild stomach upset",
-        "Trouble sleeping if taken late"
+        {
+          "text": "Mild stomach upset",
+          "refs": []
+        },
+        {
+          "text": "Trouble sleeping if taken late",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set. Trials have used up to 1,200 mg per day.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Warfarin and similar blood thinners",
           "level": "caution",
-          "effect": "It may make warfarin less effective. Have your INR checked if you start or stop.",
+          "effect": "A case report describes warfarin working less well. Have your INR checked if you start or stop.",
+          "refs": [
+            "landbo-1998"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -822,13 +944,22 @@
           "with": "Blood pressure medicines",
           "level": "note",
           "effect": "May lower blood pressure slightly more.",
+          "refs": [
+            "karimi-2025"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with heart failure should involve their cardiologist",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People with heart failure should involve their cardiologist",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle. Allow 8–12 weeks."
     },
@@ -893,6 +1024,11 @@
         "id": "mei-2026",
         "citation": "Mei X, et al. A randomized, double-blind, two-treatment, two-period, crossover study investigating the systemic bioavailability of a novel cocrystal ubiquinol formulation compared with a ubiquinone formulation in healthy adults. Clin Pharmacol Drug Dev. 2026;15(3):e70042.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41789786/"
+      },
+      {
+        "id": "landbo-1998",
+        "citation": "Landbo C, Almdal TP. Interaction between warfarin and coenzyme Q10. Ugeskr Laeger. 1998;160(22):3226–3227.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9621803/"
       }
     ]
   },
@@ -1020,9 +1156,13 @@
       }
     ],
     "typical_dosage": {
-      "range": "500–1,000 mg per day of extract, or the label dose for an enhanced form.",
+      "range": "500–1,500 mg per day of extract, or the label dose for an enhanced form.",
+      "range_refs": [
+        "shep-2019"
+      ],
       "food": "With fat",
       "timing_notes": "Give it 4–8 weeks for joint pain.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -1033,15 +1173,27 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Stomach upset and loose stools",
-        "Liver injury, which is rare but can be severe. It usually starts 1–4 months in"
+        {
+          "text": "Stomach upset and loose stools",
+          "refs": []
+        },
+        {
+          "text": "Liver injury, which is rare but can be severe. It usually starts 1–4 months in",
+          "refs": [
+            "halegoua-2023"
+          ]
+        }
       ],
       "upper_limit": "No upper limit has been set for enhanced products, which reach much higher blood levels than food. Stop at once and see a doctor if you get yellow skin, dark urine, itching or unusual tiredness.",
+      "upper_limit_refs": [
+        "halegoua-2023"
+      ],
       "interactions": [
         {
           "with": "Warfarin and similar blood thinners",
           "level": "caution",
           "effect": "Can add to the bleeding risk of blood thinners and high-dose vitamin E. Ask your prescriber or pharmacist first.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": [
             "Blood Thinning"
@@ -1050,7 +1202,10 @@
         {
           "with": "Medicines broken down by the liver (many)",
           "level": "caution",
-          "effect": "Products with piperine can raise drug levels. Check with your pharmacist.",
+          "effect": "Products with piperine can raise drug levels. In people with epilepsy, 20 mg raised levels of phenytoin. Check with your pharmacist.",
+          "refs": [
+            "pattanaik-2006"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1058,6 +1213,7 @@
           "with": "Iron",
           "level": "note",
           "effect": "Can bind iron. Take them at different times if you are low.",
+          "refs": [],
           "matches_ids": [
             "iron"
           ],
@@ -1065,10 +1221,24 @@
         }
       ],
       "who_should_avoid": [
-        "People with liver disease, or past liver injury from any supplement",
-        "People with gallstones or a blocked bile duct",
-        "People having surgery soon. Ask your surgeon when to stop",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People with liver disease, or past liver injury from any supplement",
+          "refs": [
+            "halegoua-2023"
+          ]
+        },
+        {
+          "text": "People with gallstones or a blocked bile duct",
+          "refs": []
+        },
+        {
+          "text": "People having surgery soon. Ask your surgeon when to stop",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "Stop after 8 weeks if it has not helped."
     },
@@ -1118,6 +1288,11 @@
         "id": "forsyth-2026",
         "citation": "Forsyth JE, et al. Systemic drivers of toxic food adulteration: lead chromate in turmeric across eastern India. NPJ Sci Food. 2026;10(1):220.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42091913/"
+      },
+      {
+        "id": "pattanaik-2006",
+        "citation": "Pattanaik S, et al. Effect of piperine on the steady-state pharmacokinetics of phenytoin in patients with epilepsy. Phytother Res. 2006;20(8):683–686.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16767797/"
       }
     ]
   },
@@ -1234,8 +1409,13 @@
     ],
     "typical_dosage": {
       "range": "500 mg, two or three times per day.",
+      "range_refs": [
+        "ibi-2025",
+        "moon-2021"
+      ],
       "food": "With food",
       "timing_notes": "Take it with or just before meals. Start with one dose a day.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -1246,14 +1426,21 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Constipation, diarrhea, cramps and nausea, which are common"
+        {
+          "text": "Constipation, diarrhea, cramps and nausea, which are common",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set. Trials rarely exceed 1,500 mg per day or 6 months.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Diabetes medicines and insulin",
           "level": "caution",
           "effect": "Blood sugar may drop too low. Monitor closely and ask your prescriber.",
+          "refs": [
+            "liu-2025"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1261,6 +1448,9 @@
           "with": "Cyclosporine and tacrolimus (transplant medicines)",
           "level": "avoid",
           "effect": "It raised cyclosporine levels by about a third in transplant patients.",
+          "refs": [
+            "wu-2005"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1268,14 +1458,26 @@
           "with": "Medicines cleared by CYP3A4, CYP2D6 or CYP2C9 (including some statins, blood thinners and antidepressants)",
           "level": "caution",
           "effect": "Berberine slowed these enzymes in a human trial, so drug levels can rise. Check with your pharmacist.",
+          "refs": [
+            "guo-2012"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "Anyone pregnant or breastfeeding. It can harm a baby by displacing bilirubin",
-        "Newborns and young children",
-        "People with liver disease or taking several medicines, unless a clinician agrees"
+        {
+          "text": "Anyone pregnant or breastfeeding. It can harm a baby by displacing bilirubin",
+          "refs": []
+        },
+        {
+          "text": "Newborns and young children",
+          "refs": []
+        },
+        {
+          "text": "People with liver disease or taking several medicines, unless a clinician agrees",
+          "refs": []
+        }
       ],
       "cycling": "Reassess after 3 months with a blood test. Long-term safety is not established."
     },
@@ -1464,8 +1666,15 @@
     ],
     "typical_dosage": {
       "range": "600 mg once or twice per day. Trials for lungs and compulsive habits used 1,200–2,400 mg or more per day.",
+      "range_refs": [
+        "grant-2016",
+        "gallagher-2026",
+        "rogliani-2026",
+        "zhou-2024"
+      ],
       "food": "With or without food",
       "timing_notes": "Take it with food if it upsets your stomach.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -1481,22 +1690,38 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Nausea, diarrhea and sulfur-smelling burps",
-        "Rarely, a rash"
+        {
+          "text": "Nausea, diarrhea and sulfur-smelling burps",
+          "refs": []
+        },
+        {
+          "text": "Rarely, a rash",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set. Long trials have used 1,200 mg per day.",
+      "upper_limit_refs": [
+        "zhou-2024"
+      ],
       "interactions": [
         {
           "with": "Nitroglycerin and other nitrates",
           "level": "avoid",
-          "effect": "Together they can cause a severe drop in blood pressure and strong headaches.",
+          "effect": "NAC makes nitroglycerin act more strongly. In studies the pair caused worse headaches and more side effects, and blood pressure can drop.",
+          "refs": [
+            "iversen-1992",
+            "ardissino-1997"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Warfarin and similar blood thinners",
           "level": "caution",
-          "effect": "Can add to the bleeding risk of blood thinners and high-dose vitamin E. Ask your prescriber or pharmacist first.",
+          "effect": "May add to bleeding risk. Hospital treatment with NAC raised INR, a clotting test, by about 15–30%. The effect of a supplement dose is unknown.",
+          "refs": [
+            "nazar-2025"
+          ],
           "matches_ids": [],
           "matches_tags": [
             "Blood Thinning"
@@ -1506,15 +1731,28 @@
           "with": "Activated charcoal",
           "level": "note",
           "effect": "It binds NAC and reduces absorption.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with asthma should start only with medical advice, because it can tighten airways when inhaled",
-        "People with a history of cystine kidney stones",
-        "People having surgery soon. Ask your surgeon when to stop",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People with asthma should start only with medical advice, because it can tighten airways when inhaled",
+          "refs": []
+        },
+        {
+          "text": "People with a history of cystine kidney stones",
+          "refs": []
+        },
+        {
+          "text": "People having surgery soon. Ask your surgeon when to stop",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No clear need to cycle."
     },
@@ -1564,6 +1802,21 @@
         "id": "gallagher-2026",
         "citation": "Gallagher D, et al. Efficacy and safety of N-acetylcysteine in patients with mild cognitive impairment undergoing exercise-based cardiac rehabilitation program: a randomized controlled trial. Alzheimers Res Ther. 2026;18(1):144.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42045982/"
+      },
+      {
+        "id": "iversen-1992",
+        "citation": "Iversen HK. N-acetylcysteine enhances nitroglycerin-induced headache and cranial arterial responses. Clin Pharmacol Ther. 1992;52(2):125–133.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1505148/"
+      },
+      {
+        "id": "ardissino-1997",
+        "citation": "Ardissino D, et al. Effect of transdermal nitroglycerin or N-acetylcysteine, or both, in the long-term treatment of unstable angina pectoris. J Am Coll Cardiol. 1997;29(5):941–947.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9120179/"
+      },
+      {
+        "id": "nazar-2025",
+        "citation": "Nazar M, et al. The effect of acetylcysteine on the prothrombin time and international normalized ratio: a narrative review. Clin Toxicol (Phila). 2025;63(3):166–175.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39878294/"
       }
     ]
   },
@@ -1682,8 +1935,12 @@
     ],
     "typical_dosage": {
       "range": "75 mg twice daily in the best trial. Many products sell 250–500 mg without better evidence.",
+      "range_refs": [
+        "thaung-zaw-2020"
+      ],
       "food": "With or without food",
       "timing_notes": "If you train for heart health, think twice about high doses.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -1699,31 +1956,52 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Stomach upset and diarrhea, mostly at 1 g or more per day"
+        {
+          "text": "Stomach upset and diarrhea, mostly at 1 g or more per day",
+          "refs": [
+            "kemper-2022"
+          ]
+        }
       ],
       "upper_limit": "No official limit in the US. European regulators consider up to 150 mg per day safe for adults in supplements.",
+      "upper_limit_refs": [],
       "interactions": [
         {
           "with": "Warfarin and similar blood thinners",
           "level": "caution",
-          "effect": "Can add to the bleeding risk of blood thinners and high-dose vitamin E. Ask your prescriber or pharmacist first.",
+          "effect": "May add to bleeding risk. In volunteers, high doses slowed CYP2C9, the liver enzyme that clears warfarin.",
+          "refs": [
+            "chow-2010"
+          ],
           "matches_ids": [],
           "matches_tags": [
             "Blood Thinning"
           ]
         },
         {
-          "with": "Medicines cleared by CYP3A4",
-          "level": "note",
-          "effect": "High doses may raise drug levels. Check with your pharmacist.",
+          "with": "Medicines cleared by CYP3A4, CYP2D6 or CYP2C9",
+          "level": "caution",
+          "effect": "High doses slowed CYP3A4, CYP2D6 and CYP2C9 in volunteers, so drug levels may rise. Check with your pharmacist.",
+          "refs": [
+            "chow-2010"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with hormone-sensitive cancers, because it weakly mimics estrogen",
-        "People having surgery soon. Ask your surgeon when to stop",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People with hormone-sensitive cancers, because it weakly mimics estrogen",
+          "refs": []
+        },
+        {
+          "text": "People having surgery soon. Ask your surgeon when to stop",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No evidence for or against cycling."
     },
@@ -1758,6 +2036,11 @@
         "id": "briskey-2020",
         "citation": "Briskey D, Rao A. Trans-resveratrol oral bioavailability in humans using LipiSperse dispersion technology. Pharmaceutics. 2020;12(12):E1190.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33302446/"
+      },
+      {
+        "id": "chow-2010",
+        "citation": "Chow HH, et al. Resveratrol modulates drug- and carcinogen-metabolizing enzymes in a healthy volunteer study. Cancer Prev Res (Phila). 2010;3(9):1168–1175.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/20716633/"
       }
     ]
   },
@@ -1880,8 +2163,12 @@
     ],
     "typical_dosage": {
       "range": "500–1,000 mg per day of regular quercetin, or 250–500 mg of phytosome.",
+      "range_refs": [
+        "rojano-ortega-2023"
+      ],
       "food": "With fat",
       "timing_notes": "Split the dose across two meals.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -1892,14 +2179,21 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Mild stomach upset and headache"
+        {
+          "text": "Mild stomach upset and headache",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set. Trials rarely go beyond 1,000 mg per day or 12 weeks.",
+      "upper_limit_refs": [
+        "rojano-ortega-2023"
+      ],
       "interactions": [
         {
           "with": "Warfarin and similar blood thinners",
           "level": "caution",
           "effect": "Can add to the bleeding risk of blood thinners and high-dose vitamin E. Ask your prescriber or pharmacist first.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": [
             "Blood Thinning"
@@ -1909,13 +2203,19 @@
           "with": "Blood pressure medicines",
           "level": "note",
           "effect": "May lower blood pressure slightly more.",
+          "refs": [
+            "popiolek-2022"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Quinolone antibiotics and cyclosporine",
           "level": "caution",
-          "effect": "It may change how these work. Ask your pharmacist.",
+          "effect": "In rats it lowered cyclosporine levels. Human data on both are lacking. Ask your pharmacist.",
+          "refs": [
+            "liu-2016"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1923,6 +2223,7 @@
           "with": "Iron",
           "level": "note",
           "effect": "Can bind iron. Take them at different times if you are low.",
+          "refs": [],
           "matches_ids": [
             "iron"
           ],
@@ -1930,8 +2231,14 @@
         }
       ],
       "who_should_avoid": [
-        "People with kidney disease",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People with kidney disease",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "Trials usually last 12 weeks or less."
     },
@@ -1965,6 +2272,11 @@
         "id": "riva-2019",
         "citation": "Riva A, et al. Improved oral absorption of quercetin from Quercetin Phytosome®, a new delivery system based on food grade lecithin. Eur J Drug Metab Pharmacokinet. 2019;44(2):169–177.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30328058/"
+      },
+      {
+        "id": "liu-2016",
+        "citation": "Liu Y, et al. Impact of quercetin‑induced changes in drug‑metabolizing enzyme and transporter expression on the pharmacokinetics of cyclosporine in rats. Mol Med Rep. 2016;14(4):3073–3085.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27510982/"
       }
     ]
   },
@@ -2087,8 +2399,13 @@
     ],
     "typical_dosage": {
       "range": "4–12 mg per day.",
+      "range_refs": [
+        "musazadeh-2026",
+        "pei-2026"
+      ],
       "food": "With fat",
       "timing_notes": "Allow 8–12 weeks.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -2099,22 +2416,40 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Reddish stools and mild stomach upset"
+        {
+          "text": "Reddish stools and mild stomach upset",
+          "refs": []
+        }
       ],
       "upper_limit": "European regulators set an acceptable intake of 0.2 mg per kg of body weight per day, food included. That is about 14 mg for a 70 kg adult.",
+      "upper_limit_refs": [
+        "efsa-ax-2025"
+      ],
       "interactions": [
         {
           "with": "Blood pressure medicines",
           "level": "note",
           "effect": "May lower blood pressure slightly in some people.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "Children and teenagers, who can exceed the acceptable intake with supplements",
-        "People allergic to algae",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "Children and teenagers, who can exceed the acceptable intake with supplements",
+          "refs": [
+            "efsa-ax-2025"
+          ]
+        },
+        {
+          "text": "People allergic to algae",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No need to cycle."
     },
@@ -2266,8 +2601,13 @@
     ],
     "typical_dosage": {
       "range": "1–6 mg per day in most products. Two tablespoons of wheat germ supply a few mg.",
+      "range_refs": [
+        "schwarz-2022",
+        "senekowitsch-2023"
+      ],
       "food": "With food",
       "timing_notes": "Food first is the sensible choice here.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -2278,22 +2618,45 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Few reported in trials up to 12 months"
+        {
+          "text": "Few reported in trials up to 12 months",
+          "refs": [
+            "schwarz-2022",
+            "keohane-2024"
+          ]
+        }
       ],
       "upper_limit": "No upper limit has been set. The highest dose tested here was 40 mg per day for 28 days.",
+      "upper_limit_refs": [
+        "keohane-2024"
+      ],
       "interactions": [
         {
           "with": "Cancer treatment",
           "level": "caution",
-          "effect": "Fast-growing cells use polyamines. Do not take it without asking your oncologist.",
+          "effect": "Fast-growing cells use polyamines, and in one lab study spermidine helped cancer cells grow. Do not take it without asking your oncologist.",
+          "refs": [
+            "hu-2026"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with active cancer, unless an oncologist agrees",
-        "People with celiac disease, unless the product is gluten-free",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People with active cancer, unless an oncologist agrees",
+          "refs": [
+            "hu-2026"
+          ]
+        },
+        {
+          "text": "People with celiac disease, unless the product is gluten-free",
+          "refs": []
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No evidence for or against cycling."
     },
@@ -2322,6 +2685,11 @@
         "id": "keohane-2024",
         "citation": "Keohane P, et al. Supplementation of spermidine at 40 mg/day has minimal effects on circulating polyamines: an exploratory double-blind randomized controlled trial in older men. Nutr Res. 2024;132:1–14.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/39405978/"
+      },
+      {
+        "id": "hu-2026",
+        "citation": "Hu P, et al. Spermidine-mediated AMPK signaling pathway drives M2 macrophage polarization to promote the growth of vaginal cancer. J Leukoc Biol. 2026;118(11):qiag136.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42924880/"
       }
     ]
   },
@@ -2454,8 +2822,13 @@
     ],
     "typical_dosage": {
       "range": "250–500 mg per day of NMN, or 300–1,000 mg of NR, in most trials.",
+      "range_refs": [
+        "yang-2026",
+        "brakedal-2026"
+      ],
       "food": "With or without food",
       "timing_notes": "Morning is the usual choice.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "Morning",
@@ -2466,14 +2839,21 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Nausea, flushing and headache in some people"
+        {
+          "text": "Nausea, flushing and headache in some people",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set. Few trials last longer than 6–12 months.",
+      "upper_limit_refs": [
+        "brakedal-2026"
+      ],
       "interactions": [
         {
           "with": "Vitamin B3",
           "level": "note",
           "effect": "NMN and NR are forms of vitamin B3. Count them together.",
+          "refs": [],
           "matches_ids": [
             "vitamin-b3"
           ],
@@ -2483,14 +2863,30 @@
           "with": "Cancer treatment",
           "level": "caution",
           "effect": "Some tumors depend on NAD+. Ask your oncologist first.",
+          "refs": [
+            "navas-2022"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with Parkinson's disease, given the 2026 trial",
-        "People with active or recent cancer, unless an oncologist agrees",
-        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+        {
+          "text": "People with Parkinson's disease, given the 2026 trial",
+          "refs": [
+            "brakedal-2026"
+          ]
+        },
+        {
+          "text": "People with active or recent cancer, unless an oncologist agrees",
+          "refs": [
+            "navas-2022"
+          ]
+        },
+        {
+          "text": "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+          "refs": []
+        }
       ],
       "cycling": "No evidence for or against cycling."
     },
@@ -2530,6 +2926,11 @@
         "id": "prokopidis-2025",
         "citation": "Prokopidis K, et al. The effect of nicotinamide mononucleotide and riboside on skeletal muscle mass and function: a systematic review and meta-analysis. J Cachexia Sarcopenia Muscle. 2025;16(3):e13799.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40275690/"
+      },
+      {
+        "id": "navas-2022",
+        "citation": "Navas LE, Carnero A. Nicotinamide Adenine Dinucleotide (NAD) Metabolism as a Relevant Target in Cancer. Cells. 2022;11(17):2627.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36078035/"
       }
     ]
   },
@@ -2683,8 +3084,13 @@
     ],
     "typical_dosage": {
       "range": "5–10 g per day of psyllium, on top of food. Aim for about 25–38 g of total fiber.",
+      "range_refs": [
+        "jovanovski-2018",
+        "gibb-2023"
+      ],
       "food": "With or without food",
       "timing_notes": "Start with 3 g and build up over 2 weeks. Drink a full glass of water with every dose.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -2695,14 +3101,23 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Gas, bloating and cramps, especially if you start too fast"
+        {
+          "text": "Gas, bloating and cramps, especially if you start too fast",
+          "refs": []
+        }
       ],
       "upper_limit": "No upper limit has been set. Dry psyllium can swell and block the throat or gut, so never take it without plenty of water.",
+      "upper_limit_refs": [
+        "song-2026"
+      ],
       "interactions": [
         {
           "with": "All oral medicines",
           "level": "caution",
-          "effect": "Fiber can slow or reduce absorption. Take medicines 1 hour before or 2–4 hours after.",
+          "effect": "Fiber can slow or reduce absorption. Some people on levothyroxine needed a higher dose while taking it. Take medicines 1 hour before or 2–4 hours after.",
+          "refs": [
+            "liel-1996"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2710,6 +3125,9 @@
           "with": "Diabetes medicines and insulin",
           "level": "note",
           "effect": "May lower blood sugar further. Monitor when you start.",
+          "refs": [
+            "gholami-2024"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2717,6 +3135,7 @@
           "with": "Iron, zinc and calcium",
           "level": "note",
           "effect": "Large doses of fiber can reduce mineral absorption. Take them at different times.",
+          "refs": [],
           "matches_ids": [
             "iron",
             "zinc",
@@ -2726,8 +3145,16 @@
         }
       ],
       "who_should_avoid": [
-        "People with trouble swallowing or a narrowed gut or throat",
-        "Anyone with sudden bowel changes or bleeding should see a doctor first"
+        {
+          "text": "People with trouble swallowing or a narrowed gut or throat",
+          "refs": [
+            "song-2026"
+          ]
+        },
+        {
+          "text": "Anyone with sudden bowel changes or bleeding should see a doctor first",
+          "refs": []
+        }
       ],
       "cycling": "Safe to use daily long term."
     },
@@ -2782,6 +3209,11 @@
         "id": "song-2026",
         "citation": "Song J, Shin DY. Acute distal esophageal obstruction caused by a psyllium-associated bezoar in a previously healthy woman. Korean J Helicobacter Up Gastrointest Res. 2026;26(4):455–458.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43181281/"
+      },
+      {
+        "id": "liel-1996",
+        "citation": "Liel Y, et al. Evidence for a clinically important adverse effect of fiber-enriched diet on the bioavailability of levothyroxine in adult hypothyroid patients. J Clin Endocrinol Metab. 1996;81(2):857–859.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8636317/"
       }
     ]
   },
@@ -2926,8 +3358,12 @@
     ],
     "typical_dosage": {
       "range": "Use the dose tested for the strain, usually 1–10 billion CFU per day, for at least 4 weeks.",
+      "range_refs": [
+        "xi-2026"
+      ],
       "food": "With food",
       "timing_notes": "During antibiotics, take bacterial strains at least 2 hours apart from each dose.",
+      "timing_refs": [],
       "schedule": [
         {
           "slot": "With Meals",
@@ -2938,14 +3374,23 @@
     },
     "safety_and_interactions": {
       "side_effects": [
-        "Gas and bloating in the first days"
+        {
+          "text": "Gas and bloating in the first days",
+          "refs": [
+            "zhao-2022"
+          ]
+        }
       ],
       "upper_limit": "No upper limit has been set. Rare blood infections have been reported in seriously ill people.",
+      "upper_limit_refs": [
+        "yelin-2019"
+      ],
       "interactions": [
         {
           "with": "Antibiotics",
           "level": "note",
           "effect": "They kill bacterial strains. Space doses at least 2 hours apart.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2953,20 +3398,32 @@
           "with": "Antifungal medicines",
           "level": "note",
           "effect": "They kill Saccharomyces boulardii.",
+          "refs": [],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Medicines that suppress the immune system",
           "level": "avoid",
-          "effect": "Live microbes can cause infection. Take them only if your medical team agrees.",
+          "effect": "Live microbes can cause infection. In intensive care patients, probiotic bacteria passed from the capsule into the blood. Take them only if your medical team agrees.",
+          "refs": [
+            "yelin-2019"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
       ],
       "who_should_avoid": [
-        "People with a weakened immune system, a central line or critical illness",
-        "Premature babies, outside specialist care"
+        {
+          "text": "People with a weakened immune system, a central line or critical illness",
+          "refs": [
+            "yelin-2019"
+          ]
+        },
+        {
+          "text": "Premature babies, outside specialist care",
+          "refs": []
+        }
       ],
       "cycling": "Stop after 4–8 weeks if you notice no benefit."
     },
@@ -3031,6 +3488,11 @@
         "id": "treven-2024",
         "citation": "Treven P, et al. The effect of food matrix taken with probiotics on the survival of commercial probiotics in simulation of gastrointestinal digestion. Foods. 2024;13(19):3135.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/39410170/"
+      },
+      {
+        "id": "yelin-2019",
+        "citation": "Yelin I, et al. Genomic and epidemiological evidence of bacterial transmission from probiotic capsule to blood in ICU patients. Nat Med. 2019;25(11):1728–1732.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31700189/"
       }
     ]
   }

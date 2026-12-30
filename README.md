@@ -38,6 +38,7 @@ npm run build          # typecheck, validate data, then build to dist/
 
 1. Add it to the JSON file of its **first** category. That is its home aisle; its other categories make it appear in those aisles too, so never copy an entry between files.
 2. Every proven use must cite an entry in `references`. Read the abstract, not just a search snippet, before citing a study.
-3. For product-to-product interactions, fill in `matches_ids` or `matches_tags` so the stack builder raises them. Leave both empty for medicines.
-4. Tags such as `Stimulant`, `Vasodilator` and `Serotonergic` also trigger stack checks, so apply them only when the effect is real at normal doses.
-5. Set `research_status` to `reviewed` once the entry has had its full research pass, then run `npm run validate:data`.
+3. Cite the dose, upper limit, side effects, interactions and "who should avoid it" lines too, through their `refs` fields. If no listed study supports a line, leave its `refs` empty: the page then marks it "no study cited". Never attach a study that does not support the words.
+4. For product-to-product interactions, fill in `matches_ids` or `matches_tags` so the stack builder raises them. Leave both empty for medicines.
+5. Tags such as `Stimulant`, `Vasodilator` and `Serotonergic` also trigger stack checks, so apply them only when the effect is real at normal doses.
+6. Set `research_status` to `reviewed` once the entry has had its full research pass, then run `npm run validate:data`.

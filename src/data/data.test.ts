@@ -24,5 +24,14 @@ describe('schema guards', () => {
   it('rejects unknown fields', () => rejects({ price: 10 }));
   it('rejects a vascular flag that contradicts the tags', () => rejects({ primary_tags: ['Electrolyte'] }));
   it('rejects a dangling reference', () => rejects({ references: base.references.slice(1) }));
+  it('rejects a dangling reference in the dose and safety sections', () => {
+    const { typical_dosage: dose, safety_and_interactions: safety } = base;
+    const bad = ['no-such-study'];
+    rejects({ typical_dosage: { ...dose, range_refs: bad } });
+    rejects({ safety_and_interactions: { ...safety, upper_limit_refs: bad } });
+    for (const key of ['side_effects', 'interactions', 'who_should_avoid'] as const) {
+      rejects({ safety_and_interactions: { ...safety, [key]: [{ ...safety[key][0], refs: bad }] } });
+    }
+  });
   it('rejects a vitamin with no low-tier form', () => rejects({ best_forms: base.best_forms.slice(0, 2) }));
 });

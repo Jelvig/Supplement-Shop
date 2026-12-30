@@ -36,10 +36,10 @@ function Rows({ rows }: { rows: [string, ReactNode][] }) {
   );
 }
 
-const Bullets = ({ items }: { items: string[] }) => (
+const Bullets = ({ items }: { items: ReactNode[] }) => (
   <ul className="list-disc space-y-1 pl-5">
-    {items.map((t) => (
-      <li key={t}>{t}</li>
+    {items.map((t, i) => (
+      <li key={i}>{t}</li>
     ))}
   </ul>
 );
@@ -69,6 +69,19 @@ export function DetailPanel({ item, actions, onClose }: { item: Supplement; acti
         ]
       </span>
     );
+
+  /** For doses and safety, where a missing source matters, say so instead of leaving a gap. */
+  const citeOrFlag = (refs: string[]) => cite(refs) || <span className="text-sm text-soft"> (no study cited)</span>;
+  const citedList = (items: { text: string; refs: string[] }[]) => (
+    <Bullets
+      items={items.map((x) => (
+        <>
+          {x.text}
+          {citeOrFlag(x.refs)}
+        </>
+      ))}
+    />
+  );
 
   return (
     <Dialog title="Supplement facts" placement="modal" onClose={onClose}>
@@ -167,9 +180,9 @@ export function DetailPanel({ item, actions, onClose }: { item: Supplement; acti
         <Section title="Typical dose">
           <Rows
             rows={[
-              ['Studied range', dose.range],
+              ['Studied range', <>{dose.range}{citeOrFlag(dose.range_refs)}</>],
               ['Food', dose.food],
-              ['Timing', dose.timing_notes],
+              ['Timing', <>{dose.timing_notes}{cite(dose.timing_refs)}</>],
               ['Suggested slot', dose.schedule.map((e) => `${e.slot}: ${e.dose}. ${e.note}`).join(' ')],
               ['Cycling', safety.cycling],
             ]}
@@ -177,15 +190,20 @@ export function DetailPanel({ item, actions, onClose }: { item: Supplement; acti
         </Section>
 
         <Section title="Safety and interactions">
+          <p className="mb-2 max-w-[68ch] text-soft">
+            Numbers link to the study or official opinion behind a line. “No study cited” means we have not linked evidence for that
+            line yet. Still take those warnings seriously.
+          </p>
           <Rows
             rows={[
-              ['Side effects', <Bullets items={safety.side_effects} />],
-              ['Upper limit', safety.upper_limit],
-              ['Who should avoid it', <Bullets items={safety.who_should_avoid} />],
+              ['Side effects', citedList(safety.side_effects)],
+              ['Upper limit', <>{safety.upper_limit}{citeOrFlag(safety.upper_limit_refs)}</>],
+              ['Who should avoid it', citedList(safety.who_should_avoid)],
               ...safety.interactions.map((i): [string, ReactNode] => [
                 i.with,
                 <>
                   <b>{LEVEL_LABEL[i.level]}.</b> {i.effect}
+                  {citeOrFlag(i.refs)}
                 </>,
               ]),
             ]}
