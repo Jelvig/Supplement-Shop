@@ -20,11 +20,11 @@
       "Cognitive"
     ],
     "evidence_tier": "Tier A (Strong Human RCTs)",
-    "research_status": "sample",
+    "research_status": "reviewed",
     "proven_uses": [
       {
         "use": "Strength gains with resistance training",
-        "finding": "A 2024 meta-analysis of adults under 50 found that creatine plus resistance training increased upper- and lower-body strength more than training alone. The gain was significant in men but not in women.",
+        "finding": "Across 23 trials in adults under 50, creatine plus resistance training added about 4.4 kg to upper-body and 11.4 kg to lower-body strength compared with training on placebo. The gain was significant in men but not in women, who made up fewer than 50 of the participants.",
         "strength": "Strong",
         "refs": [
           "wang-2024",
@@ -41,8 +41,8 @@
       },
       {
         "use": "Lean mass and strength in older adults who lift",
-        "finding": "Meta-analyses in older adults found about 1.2 kg more lean mass, plus greater strength, than training with placebo. EFSA accepts a strength claim for adults over 55 who take creatine daily and do resistance training.",
-        "strength": "Strong",
+        "finding": "Meta-analysis supports extra lean mass and strength when older adults combine creatine with training, although the strength benefit was not clear in studies without a loading phase. EFSA accepts a strength claim for adults over 55 taking at least 3 g daily with regular resistance training.",
+        "strength": "Moderate",
         "refs": [
           "forbes-2021",
           "efsa-2016"
@@ -50,7 +50,7 @@
       },
       {
         "use": "Memory",
-        "finding": "A meta-analysis of 8 trials found a small improvement in memory (SMD 0.29), clearest in adults aged 66 to 76. In 2024 EFSA reviewed the evidence and judged that cause and effect was not established for cognitive function, so this remains unsettled.",
+        "finding": "A meta-analysis of 8 trials found a small overall improvement (SMD 0.29). It came from adults aged 66 to 76, with essentially no effect in people aged 11 to 31. In 2024 EFSA judged that cause and effect was not established for cognitive function.",
         "strength": "Limited",
         "refs": [
           "prokopidis-2023",
@@ -61,7 +61,7 @@
     "anecdotal_uses": [
       {
         "use": "Sharper everyday focus in rested young adults",
-        "reality": "The memory effect was much weaker in younger adults, and regulators have not accepted a cognitive claim.",
+        "reality": "The pooled memory effect in younger people was close to zero, and regulators have not accepted a cognitive claim.",
         "refs": [
           "prokopidis-2023",
           "efsa-2024"
@@ -76,7 +76,7 @@
       },
       {
         "use": "Causes hair loss",
-        "reality": "In a 12-week trial of 45 lifting men, 5 g per day did not change DHT or hair measures. The worry comes from a single 2009 study that did not measure hair. Longer trials are lacking.",
+        "reality": "In a 12-week trial of 45 lifting men (38 finished), 5 g per day did not change DHT or hair measures compared with placebo. Longer trials are lacking.",
         "refs": [
           "lak-2025"
         ]
@@ -136,9 +136,10 @@
         "rank": 4,
         "form": "Creatine gummies",
         "rating": "Situational",
-        "bioavailability": "Fine if the creatine is really there",
-        "why": "Several brands have failed label tests, with some of the creatine broken down to creatinine. Buy only with a finished-product test.",
+        "bioavailability": "Works if the creatine is really there",
+        "why": "A 2026 trial in volleyball players found performance benefits from creatine gummies. However, a competitor's tests found several brands far below their label dose, so look for a finished-product test.",
         "refs": [
+          "gummies-2026",
           "now-gummies-2024"
         ]
       },
@@ -221,7 +222,7 @@
       },
       {
         "id": "prokopidis-2023",
-        "citation": "Prokopidis K, et al. Effects of creatine supplementation on memory in healthy individuals. Nutr Rev. 2023;81(4).",
+        "citation": "Prokopidis K, et al. Effects of creatine supplementation on memory in healthy individuals: a systematic review and meta-analysis of randomized controlled trials. Nutr Rev. 2023;81(4):416–427.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35984306/"
       },
       {
@@ -236,7 +237,7 @@
       },
       {
         "id": "kidney-2025",
-        "citation": "Kabiri Naeini, et al. Effect of creatine supplementation on kidney function: a systematic review and meta-analysis. BMC Nephrol. 2025.",
+        "citation": "Naeini EK, et al. Effect of creatine supplementation on kidney function: a systematic review and meta-analysis. BMC Nephrol. 2025;26(1):622.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41199218/"
       },
       {
@@ -263,6 +264,11 @@
         "id": "now-gummies-2024",
         "citation": "NOW raises red flags after creatine gummy testing (industry test by a competing brand). NutraIngredients. March 2024.",
         "url": "https://www.nutraingredients.com/Article/2024/03/01/NOW-raises-red-flags-after-creatine-gummy-testing"
+      },
+      {
+        "id": "gummies-2026",
+        "citation": "Pereira F, et al. Effects of creatine monohydrate gummies on performance and body composition in female beach volleyball athletes. J Funct Morphol Kinesiol. 2026;11(1):105.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41900512/"
       }
     ]
   },
@@ -285,11 +291,11 @@
       "Protein Source"
     ],
     "evidence_tier": "Tier A (Strong Human RCTs)",
-    "research_status": "sample",
+    "research_status": "reviewed",
     "proven_uses": [
       {
         "use": "Small extra gains in muscle and strength with resistance training",
-        "finding": "Across 49 trials and 1,863 people, protein supplements of all types added about 0.3 kg of fat-free mass and improved one-rep-max strength beyond training alone. The added muscle levelled off once total protein reached about 1.6 g/kg per day.",
+        "finding": "Across 49 trials and 1,863 people, protein supplements of all types increased strength and muscle size, adding about 0.3 kg of fat-free mass beyond training alone. More protein stopped helping above about 1.6 g/kg per day in total.",
         "strength": "Strong",
         "refs": [
           "morton-2018"
@@ -297,7 +303,7 @@
       },
       {
         "use": "Lean mass and strength from whey specifically",
-        "finding": "A meta-analysis of 9 trials (192 people) found a small lean mass advantage for whey, alone or in multi-ingredient products. A larger analysis of 21 trials found a 0.46 kg lean mass difference in healthy people, but its confidence interval included zero.",
+        "finding": "A meta-analysis of 21 trials (837 people) found better strength, 0.6 kg less fat, and 0.46 kg more lean mass in healthy adults, though the lean mass interval just included zero. In already trained lifters, whey on its own showed only a non-significant trend.",
         "strength": "Moderate",
         "refs": [
           "naclerio-2016",
@@ -306,10 +312,11 @@
       },
       {
         "use": "Stimulating muscle protein synthesis after training",
-        "finding": "In young men, whey raised muscle protein synthesis after lifting by about 31% more than soy and 122% more than casein over the few hours measured. Short-term synthesis does not reliably predict long-term growth.",
-        "strength": "Moderate",
+        "finding": "In one small study (6 young men per group), whey hydrolysate raised muscle protein synthesis after lifting 31% more than soy and 122% more than casein. Another study found whey and casein equal, and short-term synthesis does not reliably predict growth.",
+        "strength": "Limited",
         "refs": [
-          "tang-2009"
+          "tang-2009",
+          "reitelseder-2011"
         ]
       }
     ],
@@ -334,6 +341,14 @@
         "reality": "It is a convenient way to reach a protein target. If meals already supply enough protein, a shake adds little.",
         "refs": [
           "morton-2018"
+        ]
+      },
+      {
+        "use": "Whey causes acne",
+        "reality": "The evidence conflicts. A 6-month randomized trial in 49 men with acne found no meaningful worsening on whey, while a case-control study linked whey use to acne.",
+        "refs": [
+          "acne-rct-2024",
+          "acne-cc-2024"
         ]
       }
     ],
@@ -360,9 +375,10 @@
         "rank": 1,
         "form": "Whey protein isolate (WPI)",
         "rating": "Top-Tier",
-        "bioavailability": "Very high; DIAAS above 100 for people older than 3",
+        "bioavailability": "Very high; digested better than soy, pea or wheat protein in a direct comparison",
         "why": "About 90% protein with little lactose or fat. Best choice if regular whey upsets your stomach.",
         "refs": [
+          "mathai-2017",
           "herreman-2020"
         ]
       },
@@ -370,10 +386,10 @@
         "rank": 2,
         "form": "Whey protein concentrate (WPC 80)",
         "rating": "Top-Tier",
-        "bioavailability": "Very high; same amino acids as isolate",
+        "bioavailability": "Very high; digested as well as isolate",
         "why": "The best value. It keeps more lactose, so it can cause gas in people who are lactose intolerant.",
         "refs": [
-          "herreman-2020"
+          "mathai-2017"
         ]
       },
       {
@@ -408,9 +424,9 @@
     "safety_and_interactions": {
       "side_effects": [
         "Bloating, gas or diarrhea, mostly from lactose in concentrate",
-        "Acne flare-ups are reported by some users"
+        "Acne flare-ups are reported by some users, though a small randomized trial did not confirm this"
       ],
-      "upper_limit": "No official upper limit for healthy adults.",
+      "upper_limit": "No official upper limit for healthy adults. A 2020 risk assessment found that typical use (1–3 servings a day) did not raise health risk from heavy metals, and whey had the lowest levels.",
       "interactions": [
         {
           "with": "Tetracycline and quinolone antibiotics",
@@ -470,7 +486,7 @@
       },
       {
         "id": "whey-2019",
-        "citation": "Whey protein supplementation during resistance training and lean body mass, fat mass and strength: a meta-analysis of 21 randomized trials. Food Funct. 2019.",
+        "citation": "Li M, Liu F. Effect of whey protein supplementation during resistance training sessions on body mass and muscular strength: a meta-analysis. Food Funct. 2019;10(5):2766–2773.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31041966/"
       },
       {
@@ -492,6 +508,36 @@
         "id": "consumer-reports-2025",
         "citation": "Consumer Reports. Protein powders and shakes contain high levels of lead. October 2025.",
         "url": "https://www.consumerreports.org/lead/protein-powders-and-shakes-contain-high-levels-of-lead-a4206364640/"
+      },
+      {
+        "id": "reitelseder-2011",
+        "citation": "Reitelseder S, et al. Whey and casein labeled with L-[1-13C]leucine and muscle protein synthesis: effect of resistance exercise and protein ingestion. Am J Physiol Endocrinol Metab. 2011;300(1):E231–E242.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21045172/"
+      },
+      {
+        "id": "mathai-2017",
+        "citation": "Mathai JK, Liu Y, Stein HH. Values for digestible indispensable amino acid scores (DIAAS) for some dairy and plant proteins may better describe protein quality than values calculated using the concept for PDCAAS. Br J Nutr. 2017;117(4):490–499.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28382889/"
+      },
+      {
+        "id": "acne-rct-2024",
+        "citation": "Sompochpruetikul K, et al. Whey protein and male acne: a double-blind, randomized controlled trial. J Dermatol. 2024;51(7):1022–1025.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38291989/"
+      },
+      {
+        "id": "acne-cc-2024",
+        "citation": "Muhaidat J, et al. The effect of whey protein supplements on acne vulgaris among male adolescents and young adults: a case-control study. Dermatol Res Pract. 2024;2024:2158229.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38633058/"
+      },
+      {
+        "id": "bandara-2020",
+        "citation": "Bandara SB, et al. A human health risk assessment of heavy metal ingestion among consumers of protein powder supplements. Toxicol Rep. 2020;7:1255–1262.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33005567/"
+      },
+      {
+        "id": "rusch-2023",
+        "citation": "Rusch C, et al. To restrict or not to restrict? Practical considerations for optimizing dietary protein interactions on levodopa absorption in Parkinson's disease. NPJ Parkinsons Dis. 2023;9(1):98.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37355689/"
       }
     ]
   },
@@ -511,11 +557,11 @@
       "Protein Source"
     ],
     "evidence_tier": "Tier B (Moderate/Mixed)",
-    "research_status": "sample",
+    "research_status": "reviewed",
     "proven_uses": [
       {
         "use": "Raising overnight muscle protein synthesis",
-        "finding": "In young men who trained in the evening, 40 g of casein before sleep raised overnight muscle protein synthesis by about 22% compared with placebo. A later study using 30 g found no increase, so dose seems to matter.",
+        "finding": "In 16 young men who trained in the evening, 40 g of casein before sleep raised overnight muscle protein synthesis by about 22%, a borderline result (P = 0.05). A later study of 30 g found better whole-body protein balance but no rise in muscle protein synthesis.",
         "strength": "Moderate",
         "refs": [
           "res-2012",
@@ -524,20 +570,22 @@
       },
       {
         "use": "Supporting muscle and strength as part of total protein",
-        "finding": "Protein supplements as a group modestly improve gains from lifting. In a head-to-head test after exercise, casein and whey gave a similar overall muscle-building response.",
+        "finding": "Protein supplements as a group modestly improve gains from lifting. Head-to-head results against whey conflict: one small study found an equal muscle-building response, while another found casein lower.",
         "strength": "Moderate",
         "refs": [
           "morton-2018",
-          "reitelseder-2011"
+          "reitelseder-2011",
+          "tang-2009"
         ]
       }
     ],
     "anecdotal_uses": [
       {
-        "use": "Casein at night builds more muscle than other protein",
-        "reality": "Long-term evidence is thin. The benefit in training studies may come from eating more total protein, not from casein or bedtime itself.",
+        "use": "Casein must be taken at bedtime to work",
+        "reality": "In a 10-week trial, 35 g of casein gave similar gains whether taken by day or at night. A systematic review found possible benefits of pre-sleep protein in young men, but groups often differed in total protein.",
         "refs": [
-          "snijders-2019"
+          "joy-2018",
+          "reis-2021"
         ]
       },
       {
@@ -569,9 +617,11 @@
         "rank": 1,
         "form": "Micellar casein",
         "rating": "Top-Tier",
-        "bioavailability": "High; digested slowly over several hours",
+        "bioavailability": "High; casein scores as an excellent-quality protein, digested over several hours",
         "why": "The intact, natural form and the one that gives the slow release people buy casein for.",
-        "refs": []
+        "refs": [
+          "herreman-2020"
+        ]
       },
       {
         "rank": 2,
@@ -601,7 +651,7 @@
       }
     ],
     "typical_dosage": {
-      "range": "30–40 g per serving. Pre-sleep studies that worked generally used about 40 g.",
+      "range": "30–40 g per serving. Reviews support 20–40 g before sleep, with the clearest overnight effect at 40 g.",
       "food": "With or without food",
       "timing_notes": "About 30 minutes before bed if you train in the evening or fall short on protein. Otherwise use it at any time.",
       "schedule": [
@@ -670,7 +720,7 @@
       },
       {
         "id": "trommelen-2018",
-        "citation": "Trommelen J, et al. Casein ingestion before sleep (30 g, with or without free leucine) and overnight muscle protein synthesis.",
+        "citation": "Trommelen J, et al. Presleep dietary protein-derived amino acids are incorporated in myofibrillar protein during postexercise overnight recovery. Am J Physiol Endocrinol Metab. 2018;314(5):E457–E467.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28536184/"
       },
       {
@@ -692,6 +742,31 @@
         "id": "trommelen-2023",
         "citation": "Trommelen J, et al. The anabolic response to protein ingestion during recovery from exercise has no upper limit in magnitude and duration in vivo in humans. Cell Rep Med. 2023;4(12):101324.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38118410/"
+      },
+      {
+        "id": "tang-2009",
+        "citation": "Tang JE, et al. Ingestion of whey hydrolysate, casein, or soy protein isolate: effects on mixed muscle protein synthesis at rest and following resistance exercise in young men. J Appl Physiol. 2009;107(3):987–992.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19589961/"
+      },
+      {
+        "id": "joy-2018",
+        "citation": "Joy JM, et al. Daytime and nighttime casein supplements similarly increase muscle size and strength in response to resistance training earlier in the day: a preliminary investigation. J Int Soc Sports Nutr. 2018;15(1):24.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29764464/"
+      },
+      {
+        "id": "reis-2021",
+        "citation": "Reis CEG, et al. Effects of pre-sleep protein consumption on muscle-related outcomes: a systematic review. J Sci Med Sport. 2021;24(2):177–182.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32811763/"
+      },
+      {
+        "id": "herreman-2020",
+        "citation": "Herreman L, et al. Comprehensive overview of the quality of plant- and animal-sourced proteins based on the digestible indispensable amino acid score. Food Sci Nutr. 2020;8(10):5379–5391.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33133540/"
+      },
+      {
+        "id": "rusch-2023",
+        "citation": "Rusch C, et al. To restrict or not to restrict? Practical considerations for optimizing dietary protein interactions on levodopa absorption in Parkinson's disease. NPJ Parkinsons Dis. 2023;9(1):98.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37355689/"
       }
     ]
   },
@@ -714,11 +789,11 @@
       "Heart Health"
     ],
     "evidence_tier": "Tier B (Moderate/Mixed)",
-    "research_status": "sample",
+    "research_status": "reviewed",
     "proven_uses": [
       {
         "use": "Building strength as well as animal protein",
-        "finding": "A 2025 meta-analysis of randomized trials found no significant difference between plant and animal protein for muscle strength. Animal protein had a small edge for muscle mass (SMD 0.20), but soy matched milk protein.",
+        "finding": "A 2025 meta-analysis found no significant difference between plant and animal protein for strength across 14 trials. For muscle mass, soy matched milk protein, but other plant proteins such as rice, oat and potato did worse than animal protein (SMD 0.58).",
         "strength": "Moderate",
         "refs": [
           "reid-mccann-2025"
@@ -726,7 +801,7 @@
       },
       {
         "use": "Muscle thickness from pea protein",
-        "finding": "In 161 men training for 12 weeks, 25 g of pea protein twice daily increased biceps thickness more than placebo and about as much as whey. Strength gains did not differ between groups. A pea protein maker helped fund the trial.",
+        "finding": "In 161 men training for 12 weeks, 25 g of pea protein twice daily showed only a trend toward thicker biceps overall. Among the weakest men at the start, pea protein beat placebo and did not differ from whey. Strength gains were the same in all groups.",
         "strength": "Limited",
         "refs": [
           "babault-2015"
@@ -734,7 +809,7 @@
       },
       {
         "use": "Small LDL cholesterol reduction (soy)",
-        "finding": "In the 46 trials reviewed by the FDA, about 25 g of soy protein per day lowered LDL by roughly 4.8 mg/dL. European regulators judged that cause and effect was not established for isolated soy protein.",
+        "finding": "Pooling 41 of the trials the FDA used to assess its soy claim, about 25 g of soy protein per day lowered LDL cholesterol by 4.8 mg/dL (3–4%).",
         "strength": "Moderate",
         "refs": [
           "blanco-mejia-2019"
@@ -751,7 +826,7 @@
       },
       {
         "use": "Plant protein is useless for muscle because it is incomplete",
-        "reality": "Lower leucine or lysine can be offset with a slightly larger serving, soy, or a pea and rice blend.",
+        "reality": "Soy performs as well as milk protein. Other single plant proteins do lag behind animal protein, so choose soy, a complementary blend or a larger serving.",
         "refs": [
           "reid-mccann-2025"
         ]
@@ -780,7 +855,7 @@
         "rank": 1,
         "form": "Soy protein isolate",
         "rating": "Top-Tier",
-        "bioavailability": "High; DIAAS about 90",
+        "bioavailability": "High; rated a high-quality protein (DIAAS 75 or above)",
         "why": "The best-studied plant option, and it matches milk protein for muscle mass in pooled trials.",
         "refs": [
           "reid-mccann-2025",
@@ -790,17 +865,19 @@
       {
         "rank": 2,
         "form": "Pea and rice blend",
-        "rating": "Top-Tier",
+        "rating": "Good",
         "bioavailability": "Good; each covers the amino acid the other lacks",
-        "why": "The best soy-free choice. Direct long-term trials of blends are few.",
-        "refs": []
+        "why": "The best soy-free choice on paper, because each protein covers the gap in the other. Direct long-term trials of blends are few.",
+        "refs": [
+          "herreman-2020"
+        ]
       },
       {
         "rank": 3,
         "form": "Pea protein isolate",
         "rating": "Good",
-        "bioavailability": "Moderate to good; DIAAS about 66–82 depending on the source",
-        "why": "One 12-week trial supports it. Low in methionine and cysteine.",
+        "bioavailability": "Moderate; DIAAS below 75, limited by sulfur amino acids",
+        "why": "One 12-week trial gives limited support, mostly in weaker beginners.",
         "refs": [
           "babault-2015",
           "herreman-2020"
@@ -810,10 +887,11 @@
         "rank": 4,
         "form": "Rice protein alone",
         "rating": "Situational",
-        "bioavailability": "Low; DIAAS about 37, limited by lysine",
+        "bioavailability": "Low; DIAAS below 75, limited by lysine",
         "why": "Needs a large serving to match other proteins. Better inside a blend.",
         "refs": [
-          "herreman-2020"
+          "herreman-2020",
+          "reid-mccann-2025"
         ]
       },
       {
@@ -842,7 +920,7 @@
         "Gas or bloating, especially with pea protein or added fibers and gums",
         "High sodium in some pea and soy isolates"
       ],
-      "upper_limit": "No official upper limit for healthy adults. Heavy metals are the more practical limit for heavy daily use.",
+      "upper_limit": "No official upper limit for healthy adults. A 2020 risk assessment found that typical use of protein powders did not raise health risk from heavy metals, but levels vary by product and tend to be higher in plant powders.",
       "interactions": [
         {
           "with": "Levothyroxine (thyroid medicine)",
@@ -866,7 +944,7 @@
       "cycling": "No need to cycle. Rotating brands or protein sources limits exposure to any one contaminant."
     },
     "quality_checklist": [
-      "Published heavy metal results for the exact lot. In 2025 Consumer Reports found about nine times more lead in plant powders than in dairy ones, on average",
+      "Published heavy metal results for the exact lot. Consumer Reports testing in 2025 found more lead in plant powders than in dairy ones",
       "Soy isolate, or a pea and rice blend, with the amounts shown",
       "At least 20 g of protein per serving",
       "Full amino acid profile on the label, ideally with 2.5 g or more of leucine",
@@ -875,7 +953,7 @@
     "references": [
       {
         "id": "reid-mccann-2025",
-        "citation": "Reid-McCann RJ, et al. Effect of plant versus animal protein on muscle mass, strength, physical performance, and sarcopenia: a systematic review and meta-analysis of randomized controlled trials. Nutr Rev. 2025.",
+        "citation": "Reid-McCann RJ, et al. Effect of plant versus animal protein on muscle mass, strength, physical performance, and sarcopenia: a systematic review and meta-analysis of randomized controlled trials. Nutr Rev. 2025;83(7):e1581–e1603.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/39813010/"
       },
       {
@@ -902,12 +980,22 @@
         "id": "consumer-reports-2025",
         "citation": "Consumer Reports. Protein powders and shakes contain high levels of lead. October 2025.",
         "url": "https://www.consumerreports.org/lead/protein-powders-and-shakes-contain-high-levels-of-lead-a4206364640/"
+      },
+      {
+        "id": "bandara-2020",
+        "citation": "Bandara SB, et al. A human health risk assessment of heavy metal ingestion among consumers of protein powder supplements. Toxicol Rep. 2020;7:1255–1262.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33005567/"
+      },
+      {
+        "id": "rusch-2023",
+        "citation": "Rusch C, et al. To restrict or not to restrict? Practical considerations for optimizing dietary protein interactions on levodopa absorption in Parkinson's disease. NPJ Parkinsons Dis. 2023;9(1):98.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37355689/"
       }
     ]
   },
   {
     "id": "essential-amino-acids",
-    "name": "Essential Amino Acids (EAA)",
+    "name": "Essential Amino Acids",
     "aliases": [
       "EAA",
       "EAAs",
@@ -920,7 +1008,7 @@
       "Muscle Building"
     ],
     "evidence_tier": "Tier B (Moderate/Mixed)",
-    "research_status": "sample",
+    "research_status": "reviewed",
     "proven_uses": [
       {
         "use": "Stimulating muscle protein synthesis",
@@ -974,10 +1062,10 @@
     "best_forms": [
       {
         "rank": 1,
-        "form": "Full-spectrum EAA with about 40% leucine",
+        "form": "Full-spectrum EAA rich in leucine",
         "rating": "Top-Tier",
         "bioavailability": "Very high; absorbed quickly with no digestion",
-        "why": "Contains all nine essentials, with the leucine share used in studies of older adults.",
+        "why": "Contains all nine essentials. Older adults need a larger share of leucine, though formulas have not been compared directly.",
         "refs": [
           "ferrando-2023"
         ]
@@ -1063,7 +1151,7 @@
     "references": [
       {
         "id": "ferrando-2023",
-        "citation": "Ferrando AA, et al. International Society of Sports Nutrition position stand: essential amino acid supplementation on skeletal muscle and performance. J Int Soc Sports Nutr. 2023;20(1):2263409.",
+        "citation": "Ferrando AA, et al. International Society of Sports Nutrition position stand: effects of essential amino acid supplementation on exercise and performance. J Int Soc Sports Nutr. 2023;20(1):2263409.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37800468/"
       },
       {
@@ -1075,6 +1163,11 @@
         "id": "wolfe-2017",
         "citation": "Wolfe RR. Branched-chain amino acids and muscle protein synthesis in humans: myth or reality? J Int Soc Sports Nutr. 2017;14:30.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5568273/"
+      },
+      {
+        "id": "rusch-2023",
+        "citation": "Rusch C, et al. To restrict or not to restrict? Practical considerations for optimizing dietary protein interactions on levodopa absorption in Parkinson's disease. NPJ Parkinsons Dis. 2023;9(1):98.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37355689/"
       }
     ]
   },
@@ -1092,11 +1185,11 @@
       "Muscle Building"
     ],
     "evidence_tier": "Tier B (Moderate/Mixed)",
-    "research_status": "sample",
+    "research_status": "reviewed",
     "proven_uses": [
       {
-        "use": "Slightly less soreness and muscle-damage markers after hard exercise",
-        "finding": "A 2024 meta-analysis of 18 studies found lower creatine kinase right after exercise and at 72 hours, plus less soreness. An overview of reviews rated the soreness effect as small and found no benefit for recovery of muscle performance.",
+        "use": "Less soreness after unusually hard exercise",
+        "finding": "A 2024 meta-analysis of 18 studies found less soreness from 24 to 96 hours, and lower creatine kinase right after exercise and at 72 hours. An overview of 11 reviews rated the soreness effect anywhere from small to large and found no benefit for recovery of muscle performance.",
         "strength": "Moderate",
         "refs": [
           "salem-2024",
@@ -1105,27 +1198,26 @@
       },
       {
         "use": "Hepatic encephalopathy in people with cirrhosis (medical use)",
-        "finding": "A Cochrane review of 16 trials (827 people) found that oral or intravenous BCAAs improved this brain complication of liver disease, without a clear effect on survival. This is treatment under medical care, not self-care.",
-        "strength": "Moderate",
+        "finding": "A 2026 Cochrane update of 18 trials (934 people) suggests BCAAs reduce this brain complication of liver disease, but with low certainty and no clear effect on survival. This is treatment under medical care, not self-care.",
+        "strength": "Limited",
         "refs": [
-          "gluud-2017"
+          "aamann-2026"
         ]
       }
     ],
     "anecdotal_uses": [
       {
         "use": "Building muscle",
-        "reality": "BCAAs alone cannot sustain muscle building because six other essential amino acids are missing. Reviews find no convincing benefit for size or strength when protein intake is adequate.",
+        "reality": "BCAAs alone cannot sustain muscle building because six other essential amino acids are missing. A 2017 review found no human study showing that oral BCAAs alone raise muscle protein synthesis.",
         "refs": [
-          "wolfe-2017",
-          "plotkin-2021"
+          "wolfe-2017"
         ]
       },
       {
         "use": "Protecting muscle during fasted training or dieting",
         "reality": "Enough total protein does this job better. BCAAs contain calories, so they also break a strict fast.",
         "refs": [
-          "plotkin-2021"
+          "wolfe-2017"
         ]
       }
     ],
@@ -1247,7 +1339,7 @@
       },
       {
         "id": "bcaa-overview-2024",
-        "citation": "Branched-chain amino acids supplementation and post-exercise recovery: an overview of systematic reviews. 2024.",
+        "citation": "Salem A, et al. Branched-chain amino acids supplementation and post-exercise recovery: an overview of systematic reviews. J Am Nutr Assoc. 2024;43(4):384–396.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38241335/"
       },
       {
@@ -1258,12 +1350,17 @@
       {
         "id": "plotkin-2021",
         "citation": "Plotkin DL, et al. Isolated leucine and branched-chain amino acid supplementation for enhancing muscular strength and hypertrophy: a narrative review. Int J Sport Nutr Exerc Metab. 2021;31(3):292–301.",
-        "url": "https://doi.org/10.1123/ijsnem.2020-0356"
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33741748/"
       },
       {
-        "id": "gluud-2017",
-        "citation": "Gluud LL, et al. Branched-chain amino acids for people with hepatic encephalopathy. Cochrane Database Syst Rev. 2017;CD001939.",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6481897/"
+        "id": "aamann-2026",
+        "citation": "Aamann L, et al. Branched-chain amino acids for people with cirrhosis and hepatic encephalopathy. Cochrane Database Syst Rev. 2026;1:CD001939.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41542879/"
+      },
+      {
+        "id": "rusch-2023",
+        "citation": "Rusch C, et al. To restrict or not to restrict? Practical considerations for optimizing dietary protein interactions on levodopa absorption in Parkinson's disease. NPJ Parkinsons Dis. 2023;9(1):98.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37355689/"
       }
     ]
   },
@@ -1284,15 +1381,15 @@
       "Muscle Building"
     ],
     "evidence_tier": "Tier B (Moderate/Mixed)",
-    "research_status": "sample",
+    "research_status": "reviewed",
     "proven_uses": [
       {
         "use": "Preserving muscle in older adults",
-        "finding": "A meta-analysis of 7 trials in people aged 65 and over found slightly more muscle mass with HMB. A 2025 analysis of 21 trials in people over 50 suggests that 3 g per day for more than 12 weeks works best. Adding HMB to exercise gave little or no extra benefit in several reviews.",
+        "finding": "In adults over 50, a 2025 meta-analysis of 21 trials (1,935 people) found small gains in lean mass (0.28 kg), grip strength and walking speed, best at 3 g per day for more than 12 weeks. When added to exercise, HMB gave little or no extra benefit.",
         "strength": "Moderate",
         "refs": [
-          "wu-2015",
           "hmb-2025",
+          "wu-2015",
           "courel-2019"
         ]
       }
@@ -1308,15 +1405,17 @@
       },
       {
         "use": "Steroid-like gains",
-        "reality": "A few studies reported dramatic results that independent groups have not reproduced. Pooled evidence shows trivial effects.",
+        "reality": "Pooled evidence in young adults shows a small rise in body weight but no significant gain in muscle or strength.",
         "refs": [
           "jakubowski-2020"
         ]
       },
       {
         "use": "Preventing muscle loss during bed rest or dieting",
-        "reality": "Plausible and studied in small trials, but not settled. Enough protein and some resistance work come first.",
-        "refs": []
+        "reality": "The ISSN says HMB may help limit muscle loss during illness or injury, but trials are small. Enough protein and some resistance work come first.",
+        "refs": [
+          "rathmacher-2025"
+        ]
       }
     ],
     "mechanism_of_action": {
@@ -1346,8 +1445,8 @@
         "rank": 1,
         "form": "Calcium HMB (CaHMB)",
         "rating": "Top-Tier",
-        "bioavailability": "High; absorbed fastest when dissolved in water",
-        "why": "Used in most trials, cheap and stable. A 2024 crossover study found it more bioavailable than the free acid.",
+        "bioavailability": "High in capsules or water; fastest in water",
+        "why": "Used in most trials, cheap and stable. In a 2024 crossover study of 16 people, the free acid reached only about 62% of its bioavailability.",
         "refs": [
           "hmb-pk-2024"
         ]
@@ -1357,9 +1456,10 @@
         "form": "HMB free acid (HMB-FA)",
         "rating": "Good",
         "bioavailability": "Disputed; better in 2011 and 2015 studies, worse in 2024",
-        "why": "Costs more. Human studies conflict, and neither form has proved better for muscle.",
+        "why": "Costs more. Two earlier studies favored it and the most recent one did not. Neither form has proved better for muscle.",
         "refs": [
           "fuller-2011",
+          "fuller-2015",
           "hmb-pk-2024"
         ]
       },
@@ -1439,13 +1539,13 @@
       },
       {
         "id": "hmb-2025",
-        "citation": "HMB supplementation and muscle health in adults over 50: a systematic review and meta-analysis of 21 randomized trials. Front Nutr. 2025;12:1522287.",
-        "url": "https://www.frontiersin.org/articles/10.3389/fnut.2025.1522287/full"
+        "citation": "Li N, et al. Effects of oral supplementation of β-hydroxy-β-methylbutyrate on muscle mass and strength in individuals over the age of 50: a meta-analysis. Front Nutr. 2025;12:1522287.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40248035/"
       },
       {
         "id": "courel-2019",
-        "citation": "Courel-Ibáñez J, et al. Supplementation with HMB in addition to exercise in adults aged 50 to 80: a systematic review. Nutrients. 2019.",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6769498/"
+        "citation": "Courel-Ibáñez J, et al. Health benefits of β-hydroxy-β-methylbutyrate (HMB) supplementation in addition to physical exercise in older adults: a systematic review with meta-analysis. Nutrients. 2019;11(9):2082.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31484462/"
       },
       {
         "id": "sanchez-2018",
@@ -1464,8 +1564,18 @@
       },
       {
         "id": "hmb-pk-2024",
-        "citation": "Superior bioavailability of the calcium salt form of HMB compared with the free acid form. Amino Acids. 2024.",
+        "citation": "Ribeiro HR, et al. Superior bioavailability of the calcium salt form of β-hydroxy-β-methylbutyrate compared with the free acid form. Amino Acids. 2024;56(1):27.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38564019/"
+      },
+      {
+        "id": "fuller-2015",
+        "citation": "Fuller JC, et al. Comparison of availability and plasma clearance rates of β-hydroxy-β-methylbutyrate delivery in the free acid and calcium salt forms. Br J Nutr. 2015;114(9):1403–1409.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26373270/"
+      },
+      {
+        "id": "rathmacher-2025",
+        "citation": "Rathmacher JA, et al. International Society of Sports Nutrition position stand: β-hydroxy-β-methylbutyrate (HMB). J Int Soc Sports Nutr. 2025;22(1):2434734.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39699070/"
       }
     ]
   }

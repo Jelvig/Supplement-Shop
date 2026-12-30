@@ -42,12 +42,12 @@
       },
       {
         "use": "Falling asleep faster",
-        "finding": "Three small trials in older adults showed sleep starting about 17 minutes sooner, with low to very low certainty. Newer trials of L-threonate and bisglycinate report modest gains, but they are small and short.",
+        "finding": "Three small trials in older adults showed sleep starting about 17 minutes sooner, with low to very low certainty. A 2025 trial of bisglycinate in 155 adults found only a small improvement in insomnia scores, and an L-threonate trial in 80 adults reported modest gains.",
         "strength": "Limited",
         "refs": [
           "mah-2021",
           "hausenblas-2024",
-          "bisglycinate-trial"
+          "schuster-2025"
         ]
       }
     ],
@@ -224,22 +224,22 @@
       },
       {
         "id": "holland-2012",
-        "citation": "Holland S, et al. NSAIDs and other complementary treatments for episodic migraine prevention in adults (AAN/AHS guideline). Neurology. 2012;78:1346–1353.",
+        "citation": "Holland S, et al. NSAIDs and other complementary treatments for episodic migraine prevention in adults (AAN/AHS guideline). Neurology. 2012;78(17):1346–1353.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3335449"
       },
       {
         "id": "mah-2021",
-        "citation": "Mah J, Pitre T. Oral magnesium supplementation for insomnia in older adults: a systematic review and meta-analysis. BMC Complement Med Ther. 2021;21.",
+        "citation": "Mah J, Pitre T. Oral magnesium supplementation for insomnia in older adults: a systematic review and meta-analysis. BMC Complement Med Ther. 2021;21(1):125.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33865376/"
       },
       {
         "id": "hausenblas-2024",
-        "citation": "Hausenblas HA, et al. Magnesium L-threonate and sleep quality in adults with self-reported sleep problems: a randomized controlled trial. Sleep Med X. 2024.",
+        "citation": "Hausenblas HA, et al. Magnesium-L-threonate improves sleep quality and daytime functioning in adults with self-reported sleep problems: a randomized controlled trial. Sleep Med X. 2024;8:100121.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/39252819/"
       },
       {
-        "id": "bisglycinate-trial",
-        "citation": "Magnesium bisglycinate supplementation in healthy adults reporting poor sleep: a randomized, placebo-controlled trial. Nat Sci Sleep. (DRKS00031494)",
+        "id": "schuster-2025",
+        "citation": "Schuster J, et al. Magnesium bisglycinate supplementation in healthy adults reporting poor sleep: a randomized, placebo-controlled trial. Nat Sci Sleep. 2025;17:2027–2040.",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12412596"
       },
       {

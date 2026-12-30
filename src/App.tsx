@@ -135,7 +135,7 @@ export function App() {
       <footer className="border-t-8 border-ink">
         <div className="mx-auto max-w-[1400px] px-4 py-6 text-[15px] text-soft sm:px-6">
           <p>Nothing here is for sale. This is educational information, not medical advice; check with a clinician before starting a supplement.</p>
-          {SUPPLEMENTS.some((s) => s.research_status === 'sample') && <p className="mt-1">Entries shown now are samples that set the format for the full database.</p>}
+          {SUPPLEMENTS.some((s) => s.research_status === 'sample') && <p className="mt-1">This database is still being filled. Entries that have not had a full research pass say so at the end of their facts panel.</p>}
         </div>
       </footer>
 

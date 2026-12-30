@@ -15,7 +15,9 @@ npm run build          # typecheck, validate data, then build to dist/
 ## Status
 
 - [x] **Phase 1:** app shell, schema, filters, compare, stack builder, two sample entries
-- [ ] **Phase 2:** researched entries, one aisle at a time (`muscle`, `endurance`, `health`, `vitamins`, `cognitive`, `mood`)
+- [ ] **Phase 2:** researched entries, one aisle at a time
+  - [ ] `muscle`: creatine, whey, casein, plant protein, EAA, BCAA and HMB done; betaine, phosphatidic acid, ecdysteroids and others to do
+  - [ ] `endurance`, `health`, `vitamins`, `cognitive`, `mood`
 
 ## Layout
 
@@ -31,7 +33,7 @@ npm run build          # typecheck, validate data, then build to dist/
 ## Adding a compound
 
 1. Add it to the JSON file of its **first** category. That is its home aisle; its other categories make it appear in those aisles too, so never copy an entry between files.
-2. Every proven use must cite an entry in `references`. Open each source before citing it.
+2. Every proven use must cite an entry in `references`. Read the abstract, not just a search snippet, before citing a study.
 3. For product-to-product interactions, fill in `matches_ids` or `matches_tags` so the stack builder raises them. Leave both empty for medicines.
 4. Tags such as `Stimulant`, `Vasodilator` and `Serotonergic` also trigger stack checks, so apply them only when the effect is real at normal doses.
 5. Set `research_status` to `reviewed` once the entry has had its full research pass, then run `npm run validate:data`.

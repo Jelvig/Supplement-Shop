@@ -10,7 +10,8 @@ export function Jar({ aisle, name, className = '' }: { aisle: CategoryId; name?:
   const [x, w, top] = tub ? [18, 124, 50] : [34, 92, 58];
   const words = name?.split(' ') ?? [];
   const longest = Math.max(...words.map((word) => word.length), 1);
-  const size = Math.min(19, (w - 14) / (longest * 0.6));
+  // Fit both the widest word and the number of lines inside the label.
+  const size = Math.min(19, (w - 14) / (longest * 0.6), 58 / (words.length * 1.08));
   return (
     <svg viewBox="0 0 160 190" className={`jar ${className}`} aria-hidden>
       <ellipse cx="86" cy="180" rx={w / 2 + 8} ry="7" fill="#000" opacity=".28" />
