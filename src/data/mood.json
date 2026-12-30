@@ -10,7 +10,8 @@
     ],
     "categories": [
       "mood",
-      "muscle"
+      "muscle",
+      "endurance"
     ],
     "primary_tags": [
       "Adaptogen",
@@ -36,6 +37,14 @@
         "strength": "Moderate",
         "refs": [
           "cheah-2021"
+        ]
+      },
+      {
+        "use": "Possibly better aerobic fitness",
+        "finding": "A 2020 meta-analysis of 4 trials (142 people) found maximal oxygen uptake about 3 mL/kg/min higher. Results varied widely, so the true size is uncertain.",
+        "strength": "Limited",
+        "refs": [
+          "perez-gomez-2020"
         ]
       }
     ],
@@ -284,6 +293,11 @@
         "id": "farrin-2026",
         "citation": "Farrin N, et al. The effects of Ashwagandha (Withania somnifera) supplementation on fasting blood glucose and HbA1c: a systematic review and dose-response meta-analysis of randomized controlled trials. Diabetes Res Clin Pract. 2026;241:113529.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42641800/"
+      },
+      {
+        "id": "perez-gomez-2020",
+        "citation": "Pérez-Gómez J, et al. Effects of Ashwagandha (Withania somnifera) on VO2max: A Systematic Review and Meta-Analysis. Nutrients. 2020;12(4):E1119.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32316411/"
       }
     ]
   },
