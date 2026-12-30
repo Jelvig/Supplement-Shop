@@ -18,7 +18,8 @@ npm run build          # typecheck, validate data, then build to dist/
 - [ ] **Phase 2:** researched entries, one aisle at a time
   - [x] `muscle`: creatine, whey, casein, plant protein, EAA, BCAA, HMB, betaine, phosphatidic acid, ecdysteroids, tongkat ali and fenugreek done
   - [x] `endurance`: citrulline, beetroot nitrate, beta-alanine, sodium bicarbonate, electrolytes, taurine, cordyceps, L-carnitine and glycerol done
-  - [ ] `health` (collagen done), `vitamins`, `cognitive`, `mood`
+  - [ ] `vitamins`: A, C, D3, E, K and all eight B vitamins done; minerals to do (magnesium needs its full pass)
+  - [ ] `health` (collagen done), `cognitive`, `mood`
 
 ## Layout
 

@@ -263,5 +263,2668 @@
         "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/"
       }
     ]
+  },
+  {
+    "id": "vitamin-a",
+    "name": "Vitamin A",
+    "aliases": [
+      "Retinol",
+      "Retinyl palmitate",
+      "Retinyl acetate",
+      "Beta-carotene",
+      "Provitamin A"
+    ],
+    "categories": [
+      "vitamins",
+      "health"
+    ],
+    "primary_tags": [
+      "Immune Support",
+      "Antioxidant"
+    ],
+    "evidence_tier": "Tier A (Strong Human RCTs)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Preventing death and illness in children where deficiency is common",
+        "finding": "A Cochrane review concluded that vitamin A supplements meaningfully reduce illness and death in children aged 6 months to 5 years in low- and middle-income countries. This does not apply to well-fed adults.",
+        "strength": "Strong",
+        "refs": [
+          "imdad-2022"
+        ]
+      },
+      {
+        "use": "Slowing age-related macular degeneration, as part of the AREDS formula",
+        "finding": "A Cochrane review found that the AREDS mix (beta-carotene with vitamins C and E and zinc) probably slows progression to late disease. Newer versions replace beta-carotene with lutein and zeaxanthin because of the lung cancer risk.",
+        "strength": "Moderate",
+        "refs": [
+          "evans-2023"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Preventing cancer",
+        "reality": "Beta-carotene supplements raised lung cancer risk by about 16% across 8 trials, and by about 21% in smokers and asbestos workers.",
+        "refs": [
+          "kordiak-2022"
+        ]
+      },
+      {
+        "use": "Beta-carotene always covers your needs",
+        "reality": "Conversion varies a lot. In one study, women with common gene variants converted 32–69% less of it.",
+        "refs": [
+          "leung-2009"
+        ]
+      },
+      {
+        "use": "More is better for skin and immunity",
+        "reality": "Most people in wealthy countries get enough from food. Extra preformed vitamin A is stored in the liver and can build up to toxic levels.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Vitamin A keeps your eyes, skin and immune defenses working. It comes in two types: preformed vitamin A from animal foods, which works right away but can be toxic in excess, and carotenoids from plants, which your body converts as needed.",
+      "physiology": "Retinal forms rhodopsin in the retina for low-light vision. Retinoic acid binds nuclear receptors that control genes for cell growth, immune function and healthy linings of the gut and airways. Retinyl esters are stored in the liver.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Gene transcription",
+          "effect": "Retinoic acid switches genes on and off through nuclear receptors."
+        },
+        {
+          "pathway": "Antioxidant defense",
+          "effect": "Carotenoids can neutralize some reactive molecules."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Retinyl palmitate or acetate, at or below 100% of the daily value",
+        "rating": "Top-Tier",
+        "bioavailability": "High, about 70–90% with some fat",
+        "why": "Reliable and does not depend on your genes. Best for people with a real shortfall. Keep the dose modest.",
+        "refs": []
+      },
+      {
+        "rank": 2,
+        "form": "Mixed carotenoids from food (carrots, sweet potato, leafy greens)",
+        "rating": "Top-Tier",
+        "bioavailability": "Moderate and variable; better cooked and eaten with fat",
+        "why": "Your body converts only what it needs, so toxicity is not a concern. The best choice for most people.",
+        "refs": [
+          "leung-2009"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Cod liver oil",
+        "rating": "Situational",
+        "bioavailability": "High",
+        "why": "Supplies vitamins A and D with omega-3s, but it is easy to take too much vitamin A.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "High-dose beta-carotene supplements",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Low to moderate, and highly variable",
+        "why": "Unreliable as a vitamin A source, and raises lung cancer risk in smokers.",
+        "refs": [
+          "kordiak-2022",
+          "leung-2009"
+        ]
+      },
+      {
+        "rank": 5,
+        "form": "Preformed vitamin A above 10,000 IU",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "High, which is the problem",
+        "why": "Linked to birth defects and liver damage. Use only under medical care.",
+        "refs": [
+          "rothman-1995"
+        ]
+      }
+    ],
+    "typical_dosage": {
+      "range": "The recommended intake is 900 mcg RAE per day for men and 700 mcg for women, food included. Most people need no supplement.",
+      "food": "With fat",
+      "timing_notes": "Take it with a meal that contains fat. A multivitamin dose is plenty.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "Up to 700–900 mcg RAE",
+          "note": "Only if your diet falls short."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Headache, nausea, dry skin and hair loss with long-term excess",
+        "Liver damage at high doses",
+        "Orange skin from too much carotene, which is harmless"
+      ],
+      "upper_limit": "3,000 mcg (10,000 IU) of preformed vitamin A per day for adults. A US evidence review also noted a possible link to hip fracture.",
+      "interactions": [
+        {
+          "with": "Isotretinoin, acitretin and other retinoid medicines",
+          "level": "avoid",
+          "effect": "These act like vitamin A. Together they can cause toxicity.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Orlistat and bile acid binders",
+          "level": "note",
+          "effect": "These reduce absorption of fat-soluble vitamins.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Warfarin and similar blood thinners",
+          "level": "caution",
+          "effect": "High doses may increase bleeding risk.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "Anyone pregnant or trying to conceive should avoid high-dose retinol. In one study, more than 10,000 IU per day from supplements was linked to birth defects",
+        "Smokers, former smokers and asbestos workers should avoid beta-carotene supplements",
+        "People with liver disease"
+      ],
+      "cycling": "Do not take high doses long term."
+    },
+    "quality_checklist": [
+      "States how much is retinol and how much is beta-carotene",
+      "No more than 100% of the daily value as preformed vitamin A",
+      "Listed in mcg RAE, not just IU",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "imdad-2022",
+        "citation": "Imdad A, et al. Vitamin A supplementation for preventing morbidity and mortality in children from six months to five years of age. Cochrane Database Syst Rev. 2022;3:CD008524.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35294044/"
+      },
+      {
+        "id": "evans-2023",
+        "citation": "Evans JR, Lawrenson JG. Antioxidant vitamin and mineral supplements for slowing the progression of age-related macular degeneration. Cochrane Database Syst Rev. 2023;9:CD000254.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37702300/"
+      },
+      {
+        "id": "kordiak-2022",
+        "citation": "Kordiak J, et al. Role of beta-carotene in lung cancer primary chemoprevention: a systematic review with meta-analysis and meta-regression. Nutrients. 2022;14(7):1361.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35405977/"
+      },
+      {
+        "id": "leung-2009",
+        "citation": "Leung WC, et al. Two common single nucleotide polymorphisms in the gene encoding beta-carotene 15,15'-monoxygenase alter beta-carotene metabolism in female volunteers. FASEB J. 2009;23(4):1041–1053.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19103647/"
+      },
+      {
+        "id": "rothman-1995",
+        "citation": "Rothman KJ, et al. Teratogenicity of high vitamin A intake. N Engl J Med. 1995;333(21):1369–1373.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7477116/"
+      },
+      {
+        "id": "oconnor-2022",
+        "citation": "O'Connor EA, et al. Vitamin and mineral supplements for the primary prevention of cardiovascular disease and cancer: updated evidence report and systematic review for the US Preventive Services Task Force. JAMA. 2022;327(23):2334–2347.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35727272/"
+      }
+    ]
+  },
+  {
+    "id": "vitamin-c",
+    "name": "Vitamin C",
+    "aliases": [
+      "Ascorbic acid",
+      "Ascorbate",
+      "Ester-C",
+      "Sodium ascorbate",
+      "Calcium ascorbate"
+    ],
+    "categories": [
+      "vitamins",
+      "health"
+    ],
+    "primary_tags": [
+      "Antioxidant",
+      "Immune Support",
+      "Enzyme Cofactor",
+      "Joint & Skin"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Milder and shorter colds when taken regularly",
+        "finding": "A 2023 meta-analysis of 10 trials using at least 1 g per day found that colds were about 15% less severe. A Cochrane review found that regular use shortens colds, but that starting after symptoms begin did not reliably help.",
+        "strength": "Moderate",
+        "refs": [
+          "hemila-2023",
+          "hemila-2013"
+        ]
+      },
+      {
+        "use": "Slightly lower blood pressure",
+        "finding": "A meta-analysis of 20 trials (890 people) found a 3 mmHg fall in systolic pressure, with slightly larger effects in people with hypertension or diabetes.",
+        "strength": "Moderate",
+        "refs": [
+          "lbban-2023"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Preventing colds",
+        "reality": "Routine use does not prevent colds in the general population. People under brief, extreme physical stress, such as marathon runners, may benefit.",
+        "refs": [
+          "hemila-2013"
+        ]
+      },
+      {
+        "use": "Preventing heart disease or cancer",
+        "reality": "A review of 84 studies for the US Preventive Services Task Force found little or no benefit from vitamin supplements such as this one.",
+        "refs": [
+          "oconnor-2022"
+        ]
+      },
+      {
+        "use": "Better recovery and muscle growth",
+        "reality": "A review of strength-training trials found no benefit when vitamins C and E were taken together, and a possible slowing of muscle growth.",
+        "refs": [
+          "dutra-2020"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Vitamin C helps your body build collagen, absorb iron from plants and protect cells from damage. Your blood fills up at modest doses, so most of a megadose ends up in the toilet.",
+      "physiology": "Ascorbate keeps iron and copper enzymes active, including those that cross-link collagen and make carnitine and noradrenaline. It donates electrons to neutralize oxidants and regenerates vitamin E. Gut transporters and kidney reabsorption saturate as doses rise.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No strong direct effect. Pooled trials show a small fall in systolic blood pressure."
+      },
+      "pathways": [
+        {
+          "pathway": "Antioxidant defense",
+          "effect": "Neutralizes oxidants and recycles vitamin E."
+        },
+        {
+          "pathway": "Enzyme cofactor",
+          "effect": "Keeps collagen-building enzymes working."
+        },
+        {
+          "pathway": "Structural protein synthesis",
+          "effect": "Needed to form stable collagen."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Plain ascorbic acid, 100–500 mg",
+        "rating": "Top-Tier",
+        "bioavailability": "Complete at 200 mg; falls from 500 mg upward",
+        "why": "Cheap and just as well absorbed as vitamin C from kiwifruit in a 6-week trial.",
+        "refs": [
+          "levine-1996",
+          "carr-2013"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Sodium or calcium ascorbate (buffered)",
+        "rating": "Good",
+        "bioavailability": "Similar to ascorbic acid",
+        "why": "Gentler on a sensitive stomach. Sodium ascorbate adds some sodium.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Liposomal vitamin C",
+        "rating": "Situational",
+        "bioavailability": "About 20% higher blood levels in one trial; higher in 9 of 10 studies",
+        "why": "Absorption gains are real, but nobody has shown better health results. It costs far more.",
+        "refs": [
+          "purpura-2024",
+          "carr-2025"
+        ]
+      },
+      {
+        "rank": 4,
+        "form": "Megadose tablets and drink mixes (1,000 mg or more at once)",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Falling; the excess absorbed is excreted in urine",
+        "why": "You pay for vitamin C you cannot use, and oxalate in urine rises.",
+        "refs": [
+          "levine-1996"
+        ]
+      }
+    ],
+    "typical_dosage": {
+      "range": "100–200 mg per day covers most needs. Trials for colds used 1 g or more per day.",
+      "food": "With or without food",
+      "timing_notes": "Split doses above 500 mg. Take it with plant-based iron to improve iron absorption.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "100–500 mg",
+          "note": "With breakfast. Split larger amounts."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Diarrhea and cramps at high doses",
+        "More oxalate in urine from about 1,000 mg per day"
+      ],
+      "upper_limit": "2,000 mg per day for adults. In men, supplement use was linked to a higher risk of kidney stones; the link was not seen in women.",
+      "interactions": [
+        {
+          "with": "Iron supplements",
+          "level": "note",
+          "effect": "Improves absorption of plant-based and supplemental iron. Helpful if you are low, harmful if you have iron overload.",
+          "matches_ids": [
+            "iron"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Chemotherapy and radiation",
+          "level": "caution",
+          "effect": "High-dose antioxidants may interfere. Ask your oncology team.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Warfarin and similar blood thinners",
+          "level": "caution",
+          "effect": "Very high doses may weaken the medicine's effect.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Vitamin B12",
+          "level": "note",
+          "effect": "Some older lab work suggested that large doses degrade B12. Separating them is a simple precaution.",
+          "matches_ids": [
+            "vitamin-b12"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with a history of kidney stones, especially men",
+        "People with hemochromatosis or other iron overload",
+        "People with G6PD deficiency should avoid high doses"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "500 mg or less per serving",
+      "Plain ascorbic acid or ascorbate; no need for a premium form",
+      "Low sugar, especially in gummies and fizzy tablets",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "hemila-2023",
+        "citation": "Hemilä H, Chalker E. Vitamin C reduces the severity of common colds: a meta-analysis. BMC Public Health. 2023;23(1):2468.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38082300/"
+      },
+      {
+        "id": "hemila-2013",
+        "citation": "Hemilä H, Chalker E. Vitamin C for preventing and treating the common cold. Cochrane Database Syst Rev. 2013;(1):CD000980.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23440782/"
+      },
+      {
+        "id": "lbban-2023",
+        "citation": "Lbban E, et al. Vitamin C supplementation showed greater effects on systolic blood pressure in hypertensive and diabetic patients: an updated systematic review and meta-analysis of randomised clinical trials. Int J Food Sci Nutr. 2023;74(8):814–825.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37791386/"
+      },
+      {
+        "id": "oconnor-2022",
+        "citation": "O'Connor EA, et al. Vitamin and mineral supplements for the primary prevention of cardiovascular disease and cancer: updated evidence report and systematic review for the US Preventive Services Task Force. JAMA. 2022;327(23):2334–2347.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35727272/"
+      },
+      {
+        "id": "dutra-2020",
+        "citation": "Dutra MT, et al. The effects of strength training combined with vitamin C and E supplementation on skeletal muscle mass and strength: a systematic review and meta-analysis. J Sports Med (Hindawi Publ Corp). 2020;2020:3505209.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31970196/"
+      },
+      {
+        "id": "levine-1996",
+        "citation": "Levine M, et al. Vitamin C pharmacokinetics in healthy volunteers: evidence for a recommended dietary allowance. Proc Natl Acad Sci U S A. 1996;93(8):3704–3709.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8623000/"
+      },
+      {
+        "id": "carr-2013",
+        "citation": "Carr AC, et al. A randomized steady-state bioavailability study of synthetic versus natural (kiwifruit-derived) vitamin C. Nutrients. 2013;5(9):3684–3695.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24067392/"
+      },
+      {
+        "id": "purpura-2024",
+        "citation": "Purpura M, et al. Liposomal delivery enhances absorption of vitamin C into plasma and leukocytes: a double-blind, placebo-controlled, randomized trial. Eur J Nutr. 2024;63(8):3037–3046.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39237620/"
+      },
+      {
+        "id": "carr-2025",
+        "citation": "Carr AC. Do liposomal vitamin C formulations have improved bioavailability? A scoping review identifying future research directions. Basic Clin Pharmacol Toxicol. 2025;137(1):e70067.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40506693/"
+      },
+      {
+        "id": "jiang-2019",
+        "citation": "Jiang K, et al. Ascorbic acid supplements and kidney stones incidence among men and women: a systematic review and meta-analysis. Urol J. 2019;16(2):115–120.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30178451/"
+      }
+    ]
+  },
+  {
+    "id": "vitamin-d3",
+    "name": "Vitamin D3",
+    "aliases": [
+      "Cholecalciferol",
+      "Vitamin D",
+      "25-hydroxyvitamin D",
+      "Sunshine vitamin",
+      "D3 + K2"
+    ],
+    "categories": [
+      "vitamins",
+      "health",
+      "mood"
+    ],
+    "primary_tags": [
+      "Bone Health",
+      "Immune Support"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Correcting low vitamin D and preventing rickets",
+        "finding": "Supplements reliably raise blood levels. The 2024 Endocrine Society guideline concluded that vitamin D reduces rickets in children.",
+        "strength": "Strong",
+        "refs": [
+          "balachandar-2021",
+          "pilz-2026"
+        ]
+      },
+      {
+        "use": "Specific higher-need groups",
+        "finding": "The same guideline recommends routine vitamin D above standard intakes for ages 1–18, adults 75 and over, pregnant women and people with prediabetes. It cites lower mortality in the oldest group and slower progression to diabetes.",
+        "strength": "Moderate",
+        "refs": [
+          "pilz-2026"
+        ]
+      },
+      {
+        "use": "Lower cancer mortality with daily dosing",
+        "finding": "A 2022 meta-analysis found 13% lower cancer mortality with daily doses, and no benefit from occasional large doses. It did not reduce overall cancer cases.",
+        "strength": "Moderate",
+        "refs": [
+          "keum-2022"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Preventing fractures in healthy adults",
+        "reality": "In the large VITAL trial, vitamin D3 did not lower fracture risk in generally healthy older adults, whatever their starting level.",
+        "refs": [
+          "leboff-2022"
+        ]
+      },
+      {
+        "use": "Preventing colds and flu",
+        "reality": "A 2025 update with 40 studies (61,589 people) found a 6% reduction that was no longer statistically significant.",
+        "refs": [
+          "jolliffe-2025"
+        ]
+      },
+      {
+        "use": "Must be taken with K2 to be safe",
+        "reality": "K2 is a reasonable partner, but there is no proof that normal vitamin D doses are harmful without it. See the Vitamin K entry for the artery data.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Your skin makes vitamin D in sunlight. It helps you absorb calcium and keeps bones strong. Fixing a deficiency matters. Taking extra when your level is already fine does surprisingly little.",
+      "physiology": "The liver converts D3 to 25-hydroxyvitamin D, the form measured in blood tests, and the kidney makes the active hormone calcitriol. Calcitriol raises calcium absorption in the gut, controls parathyroid hormone and regulates many genes. These steps need magnesium.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Hormonal signaling",
+          "effect": "Acts as a hormone that controls calcium balance."
+        },
+        {
+          "pathway": "Gene transcription",
+          "effect": "Binds the vitamin D receptor in many tissues."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Vitamin D3 (cholecalciferol) in oil, taken daily",
+        "rating": "Top-Tier",
+        "bioavailability": "High with a meal containing fat",
+        "why": "Raises blood levels about 16 nmol/L more than D2 in pooled trials. Daily doses beat large, occasional ones.",
+        "refs": [
+          "balachandar-2021",
+          "keum-2022"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Vitamin D3 with K2 (MK-7)",
+        "rating": "Top-Tier",
+        "bioavailability": "Same D3; MK-7 is also well absorbed",
+        "why": "Convenient if you want both. Pooled trials found better bone density with the pair. Not suitable with warfarin.",
+        "refs": [
+          "kuang-2020"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Vegan D3 from lichen",
+        "rating": "Good",
+        "bioavailability": "Same molecule as other D3",
+        "why": "The right choice for vegans, usually at a higher price.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Calcifediol (25-hydroxyvitamin D)",
+        "rating": "Situational",
+        "bioavailability": "Very high; raises levels faster than D3",
+        "why": "Useful in malabsorption or obesity, under medical care. Easier to overdo.",
+        "refs": [
+          "bouden-2025"
+        ]
+      },
+      {
+        "rank": 5,
+        "form": "Vitamin D2 (ergocalciferol)",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Lower; less effective at raising and holding blood levels",
+        "why": "Works, but is weaker than D3 at the same dose.",
+        "refs": [
+          "balachandar-2021"
+        ]
+      },
+      {
+        "rank": 6,
+        "form": "Monthly or yearly megadoses",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "High, but levels swing",
+        "why": "Large bolus doses lacked the benefits seen with daily use.",
+        "refs": [
+          "keum-2022"
+        ]
+      }
+    ],
+    "typical_dosage": {
+      "range": "600–800 IU (15–20 mcg) per day is the standard intake. 1,000–2,000 IU per day is a common supplement dose. Higher doses should follow a blood test.",
+      "food": "With fat",
+      "timing_notes": "Take it with your largest meal. Consistency matters more than time of day.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "1,000–2,000 IU",
+          "note": "With a meal that contains fat."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Rare at normal doses",
+        "Nausea, thirst, confusion and kidney stones from high blood calcium when overdosed"
+      ],
+      "upper_limit": "4,000 IU (100 mcg) per day for adults, confirmed by European regulators in 2023.",
+      "interactions": [
+        {
+          "with": "Thiazide diuretics",
+          "level": "caution",
+          "effect": "Both raise calcium. Levels can climb too high.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Digoxin",
+          "level": "caution",
+          "effect": "High calcium from too much vitamin D can cause dangerous heart rhythms.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Orlistat, some epilepsy medicines and steroids",
+          "level": "note",
+          "effect": "These lower vitamin D levels, so you may need more.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Magnesium",
+          "level": "note",
+          "effect": "Your body needs magnesium to activate vitamin D, so low magnesium can blunt the response.",
+          "matches_ids": [
+            "magnesium"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Calcium supplements",
+          "level": "caution",
+          "effect": "Vitamin D raises calcium absorption. Count your total calcium.",
+          "matches_ids": [
+            "calcium"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with high blood calcium, sarcoidosis or an overactive parathyroid gland",
+        "People with kidney disease or kidney stones, unless a clinician agrees"
+      ],
+      "cycling": "No need to cycle. Recheck your blood level after about 3 months if you were low."
+    },
+    "quality_checklist": [
+      "Says D3 or cholecalciferol, not D2",
+      "1,000–2,000 IU per serving, in oil",
+      "Dose shown in both IU and mcg",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "balachandar-2021",
+        "citation": "Balachandar R, et al. Relative efficacy of vitamin D2 and vitamin D3 in improving vitamin D status: systematic review and meta-analysis. Nutrients. 2021;13(10):3328.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34684328/"
+      },
+      {
+        "id": "pilz-2026",
+        "citation": "Pilz S, et al. The 2024 Endocrine Society guideline on vitamin D: comprehensive summary and critical appraisal. Nutrients. 2026;18(9):1472.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42124073/"
+      },
+      {
+        "id": "keum-2022",
+        "citation": "Keum N, et al. Vitamin D supplementation and total cancer incidence and mortality by daily vs. infrequent large-bolus dosing strategies: a meta-analysis of randomised controlled trials. Br J Cancer. 2022;127(5):872–878.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35676320/"
+      },
+      {
+        "id": "leboff-2022",
+        "citation": "LeBoff MS, et al. Supplemental vitamin D and incident fractures in midlife and older adults. N Engl J Med. 2022;387(4):299–309.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35939577/"
+      },
+      {
+        "id": "jolliffe-2025",
+        "citation": "Jolliffe DA, et al. Vitamin D supplementation to prevent acute respiratory infections: systematic review and meta-analysis of stratified aggregate data. Lancet Diabetes Endocrinol. 2025;13(4):307–320.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39993397/"
+      },
+      {
+        "id": "kuang-2020",
+        "citation": "Kuang X, et al. The combination effect of vitamin K and vitamin D on human bone quality: a meta-analysis of randomized controlled trials. Food Funct. 2020;11(4):3280–3297.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32219282/"
+      },
+      {
+        "id": "bouden-2025",
+        "citation": "Bouden S, et al. Effect of cholecalciferol versus calcifediol on serum 25(OH)D concentrations: a systematic review with meta-analysis. Eur J Clin Nutr. 2025;79(4):296–305.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39385006/"
+      },
+      {
+        "id": "efsa-d-2023",
+        "citation": "EFSA Panel on Nutrition, Novel Foods and Food Allergens. Scientific opinion on the tolerable upper intake level for vitamin D, including the derivation of a conversion factor for calcidiol monohydrate. EFSA J. 2023;21(8):e08145.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37560437/"
+      }
+    ]
+  },
+  {
+    "id": "vitamin-e",
+    "name": "Vitamin E",
+    "aliases": [
+      "Alpha-tocopherol",
+      "d-alpha-tocopherol",
+      "RRR-alpha-tocopherol",
+      "dl-alpha-tocopherol",
+      "Mixed tocopherols",
+      "Tocotrienols"
+    ],
+    "categories": [
+      "vitamins",
+      "health"
+    ],
+    "primary_tags": [
+      "Antioxidant",
+      "Blood Thinning"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Fatty liver inflammation, under medical care",
+        "finding": "A 2025 meta-analysis of randomized trials using 300–800 mg per day in adults with steatohepatitis found lower liver enzymes and improved fibrosis. Full resolution of the disease was not significantly better.",
+        "strength": "Moderate",
+        "refs": [
+          "hussaini-2025"
+        ]
+      },
+      {
+        "use": "Slowing decline in mild to moderate Alzheimer's disease",
+        "finding": "In a large US veterans trial, 2,000 IU per day slowed loss of daily function compared with placebo. Use this dose only with a doctor.",
+        "strength": "Limited",
+        "refs": [
+          "dysken-2014"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Preventing prostate cancer",
+        "reality": "The opposite happened. In the SELECT trial, 400 IU per day of synthetic vitamin E raised prostate cancer risk by 17% in healthy men.",
+        "refs": [
+          "klein-2011"
+        ]
+      },
+      {
+        "use": "Preventing strokes",
+        "reality": "Vitamin E alone did not reduce strokes. Taken with other antioxidants, it was linked to fewer clot strokes but 22% more bleeding strokes.",
+        "refs": [
+          "maggio-2024"
+        ]
+      },
+      {
+        "use": "Living longer",
+        "reality": "A meta-analysis of 57 trials (246,371 people) found no effect on death from any cause.",
+        "refs": [
+          "abner-2011"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Vitamin E protects the fatty parts of your cells from damage. You need it, but nuts, seeds and oils usually supply enough. High-dose pills have disappointed in large trials, and some caused harm.",
+      "physiology": "Alpha-tocopherol sits in cell membranes and stops chain reactions of lipid oxidation. A liver transfer protein favors the natural RRR shape and clears the others. High doses also reduce platelet clumping and interfere with vitamin K.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Antioxidant defense",
+          "effect": "Stops chain reactions that damage fats."
+        },
+        {
+          "pathway": "Cell membrane integrity",
+          "effect": "Protects fatty acids inside cell membranes."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Natural d-alpha (RRR-alpha) tocopherol, low dose",
+        "rating": "Top-Tier",
+        "bioavailability": "High; about twice the availability of synthetic",
+        "why": "The shape your liver keeps. Doubled blood and tissue levels against synthetic in a labeled human study.",
+        "refs": [
+          "burton-1998"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Natural mixed tocopherols",
+        "rating": "Good",
+        "bioavailability": "High for the alpha part; others clear faster",
+        "why": "Closer to what food provides. Better health outcomes are not proven.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Tocotrienols",
+        "rating": "Situational",
+        "bioavailability": "Low; cleared quickly",
+        "why": "Interesting early research, but little human proof.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Synthetic dl-alpha (all-rac) tocopherol",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "About half as available as natural",
+        "why": "Only some of its eight shapes are active in the body. Synthetic vitamin E was the form used in SELECT.",
+        "refs": [
+          "burton-1998",
+          "klein-2011"
+        ]
+      },
+      {
+        "rank": 5,
+        "form": "Any form at 400 IU or more, without a medical reason",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "High, which is the problem",
+        "why": "Raised prostate cancer risk in one large trial and can increase bleeding.",
+        "refs": [
+          "klein-2011"
+        ]
+      }
+    ],
+    "typical_dosage": {
+      "range": "The recommended intake is 15 mg per day, food included. A handful of almonds or sunflower seeds covers about half. Most people need no supplement.",
+      "food": "With fat",
+      "timing_notes": "Take it with a meal that contains fat.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "Up to 15 mg (22 IU natural)",
+          "note": "Only if your diet falls short."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Easy bruising or bleeding at high doses",
+        "Nausea and diarrhea at high doses"
+      ],
+      "upper_limit": "European regulators set 300 mg per day for adults. The US limit is 1,000 mg. Neither applies if you take blood thinners.",
+      "interactions": [
+        {
+          "with": "Warfarin and similar blood thinners",
+          "level": "avoid",
+          "effect": "High doses add to the thinning effect and raise bleeding risk.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Aspirin, clopidogrel and other antiplatelet medicines",
+          "level": "caution",
+          "effect": "Both reduce platelet clumping, so bleeding risk adds up.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Vitamin K",
+          "level": "note",
+          "effect": "High-dose vitamin E can work against vitamin K.",
+          "matches_ids": [
+            "vitamin-k"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Selenium",
+          "level": "caution",
+          "effect": "In SELECT, men with high vitamin E levels who took selenium had more high-grade prostate cancer.",
+          "matches_ids": [
+            "selenium"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "Men with prostate cancer or a high risk of it should avoid high doses",
+        "People with a bleeding disorder or a past bleeding stroke",
+        "Anyone having surgery within 2 weeks"
+      ],
+      "cycling": "Do not take high doses long term without medical advice."
+    },
+    "quality_checklist": [
+      "Label says d-alpha, not dl-alpha",
+      "Low dose: about 15–30 mg, not 400 IU",
+      "Mixed tocopherols are a plus",
+      "Fresh, with an expiry date, because it oxidizes"
+    ],
+    "references": [
+      {
+        "id": "hussaini-2025",
+        "citation": "Hussaini H, et al. Efficacy and safety of vitamin E in adults with metabolic dysfunction-associated steatohepatitis: a systematic review and meta-analysis of randomized controlled trials. Cureus. 2025;17(7):e88949.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40895855/"
+      },
+      {
+        "id": "dysken-2014",
+        "citation": "Dysken MW, et al. Effect of vitamin E and memantine on functional decline in Alzheimer disease: the TEAM-AD VA cooperative randomized trial. JAMA. 2014;311(1):33–44.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24381967/"
+      },
+      {
+        "id": "klein-2011",
+        "citation": "Klein EA, et al. Vitamin E and the risk of prostate cancer: the Selenium and Vitamin E Cancer Prevention Trial (SELECT). JAMA. 2011;306(14):1549–1556.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21990298/"
+      },
+      {
+        "id": "albanes-2014",
+        "citation": "Albanes D, et al. Plasma tocopherols and risk of prostate cancer in the Selenium and Vitamin E Cancer Prevention Trial (SELECT). Cancer Prev Res (Phila). 2014;7(9):886–895.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24961880/"
+      },
+      {
+        "id": "maggio-2024",
+        "citation": "Maggio E, et al. Vitamin E supplementation (alone or with other antioxidants) and stroke: a meta-analysis. Nutr Rev. 2024;82(8):1069–1078.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37698992/"
+      },
+      {
+        "id": "abner-2011",
+        "citation": "Abner EL, et al. Vitamin E and all-cause mortality: a meta-analysis. Curr Aging Sci. 2011;4(2):158–170.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21235492/"
+      },
+      {
+        "id": "burton-1998",
+        "citation": "Burton GW, et al. Human plasma and tissue alpha-tocopherol concentrations in response to supplementation with deuterated natural and synthetic vitamin E. Am J Clin Nutr. 1998;67(4):669–684.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9537614/"
+      },
+      {
+        "id": "efsa-e-2024",
+        "citation": "EFSA Panel on Nutrition, Novel Foods and Food Allergens. Scientific opinion on the tolerable upper intake level for vitamin E. EFSA J. 2024;22(8):e8953.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39099617/"
+      }
+    ]
+  },
+  {
+    "id": "vitamin-k",
+    "name": "Vitamin K (K1 & K2)",
+    "aliases": [
+      "Vitamin K2",
+      "MK-7",
+      "Menaquinone-7",
+      "MK-4",
+      "Menaquinone-4",
+      "Phylloquinone",
+      "Vitamin K1"
+    ],
+    "categories": [
+      "vitamins",
+      "health"
+    ],
+    "primary_tags": [
+      "Bone Health",
+      "Heart Health",
+      "Enzyme Cofactor"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Slowing calcium build-up in heart arteries",
+        "finding": "In the 2026 DANCODE trial of 400 people with severe calcification, 720 mcg of K2 with vitamin D3 for 2 years slowed the rise in calcium score. A smaller trial of 360 mcg of MK-7 agreed. Neither showed fewer heart attacks.",
+        "strength": "Moderate",
+        "refs": [
+          "hasific-2026",
+          "vossen-2026"
+        ]
+      },
+      {
+        "use": "Activating bone proteins and supporting spine bone density",
+        "finding": "A 2024 meta-analysis found that vitamin K activates osteocalcin and may help maintain spine bone density, mainly in women. Fewer fractures have not been shown.",
+        "strength": "Moderate",
+        "refs": [
+          "xie-2024"
+        ]
+      },
+      {
+        "use": "Night-time leg cramps in older adults",
+        "finding": "In a 2024 trial, 180 mcg of MK-7 per day for 8 weeks cut the number, intensity and length of cramps. One trial is not enough to be sure.",
+        "strength": "Limited",
+        "refs": [
+          "tan-2024"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Reversing hardened arteries",
+        "reality": "Trials show slower progression, not reversal.",
+        "refs": [
+          "hasific-2026",
+          "li-2023"
+        ]
+      },
+      {
+        "use": "K1 is useless",
+        "reality": "K1 from greens fully supports clotting, and your body turns some of it into MK-4. K2 as MK-7 simply lasts longer in the blood.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Vitamin K helps your blood clot and helps put calcium in the right place: into bones and away from arteries. K1 comes from leafy greens. K2 comes from fermented foods, and its MK-7 form stays in your blood for days.",
+      "physiology": "Vitamin K is a cofactor for gamma-glutamyl carboxylase, which activates clotting factors in the liver, osteocalcin in bone and matrix Gla protein in vessel walls. MK-7's long half-life lets it reach tissues beyond the liver.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "Does not widen or narrow vessels. It may slow calcium build-up in artery walls."
+      },
+      "pathways": [
+        {
+          "pathway": "Enzyme cofactor",
+          "effect": "Activates the proteins that manage clotting and calcium."
+        },
+        {
+          "pathway": "Structural protein synthesis",
+          "effect": "Activates osteocalcin, a protein found in bone."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "All-trans MK-7 (menaquinone-7)",
+        "rating": "Top-Tier",
+        "bioavailability": "High; still detectable 48 hours after a dose",
+        "why": "Raises blood levels at everyday doses and is the form used in the artery and cramp trials.",
+        "refs": [
+          "sato-2012",
+          "vossen-2026"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Vitamin K1 (phylloquinone)",
+        "rating": "Good",
+        "bioavailability": "Low from raw greens; better from supplements or with fat",
+        "why": "Cheap and enough for clotting. Clears from the blood within hours.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "MK-4 (menaquinone-4)",
+        "rating": "Situational",
+        "bioavailability": "Very low at normal doses; not detectable after 420 mcg",
+        "why": "Works only at prescription-size doses (45 mg) used in Japan.",
+        "refs": [
+          "sato-2012"
+        ]
+      },
+      {
+        "rank": 4,
+        "form": "MK-7 without a stated all-trans content",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Unreliable; cis forms are inactive",
+        "why": "In one analysis, most products had less active MK-7 than claimed, and one had none.",
+        "refs": [
+          "szterk-2018"
+        ]
+      }
+    ],
+    "typical_dosage": {
+      "range": "90–180 mcg of MK-7 per day is typical. Artery trials used 360–720 mcg. Adequate intake of all vitamin K is 90–120 mcg per day.",
+      "food": "With fat",
+      "timing_notes": "Take it with a meal that contains fat, often alongside vitamin D3.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "90–180 mcg MK-7",
+          "note": "With a fatty meal and your vitamin D3."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Well tolerated in trials"
+      ],
+      "upper_limit": "No upper limit has been set, because no toxicity is known for K1 or K2 in healthy people.",
+      "interactions": [
+        {
+          "with": "Warfarin and similar blood thinners",
+          "level": "avoid",
+          "effect": "Directly blocks these medicines. As little as 10 mcg of MK-7 per day changed clotting tests in some volunteers.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Vitamin E in high doses",
+          "level": "note",
+          "effect": "High-dose vitamin E can work against vitamin K.",
+          "matches_ids": [
+            "vitamin-e"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Long-term antibiotics, orlistat and bile acid binders",
+          "level": "note",
+          "effect": "These can lower vitamin K.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Vitamin D3",
+          "level": "note",
+          "effect": "A sensible pair. Pooled trials found better bone density with both.",
+          "matches_ids": [
+            "vitamin-d3"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "Anyone taking warfarin or a similar medicine, unless their clinic agrees and adjusts the dose"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "Says MK-7, with \"all-trans\" content stated",
+      "90–180 mcg per serving",
+      "Named source such as MenaQ7 is a plus",
+      "No soy if you are allergic, because some MK-7 comes from natto"
+    ],
+    "references": [
+      {
+        "id": "hasific-2026",
+        "citation": "Hasific S, et al. Vitamin K2 and D3 supplementation in patients with severe coronary artery calcification: the DANCODE trial. Circulation. 2026;154(17):1656–1665.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42661461/"
+      },
+      {
+        "id": "vossen-2026",
+        "citation": "Vossen LM, et al. Two years of menaquinone-7 supplementation and coronary artery calcification: a randomized clinical trial. JAMA Cardiol. 2026;11(8):719–726.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42268593/"
+      },
+      {
+        "id": "xie-2024",
+        "citation": "Xie C, et al. Effects of vitamin K supplementation on bone mineral density at different sites and bone metabolism in the middle-aged and elderly population. Bone Joint Res. 2024;13(12):750–763.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39657786/"
+      },
+      {
+        "id": "tan-2024",
+        "citation": "Tan J, et al. Vitamin K2 in managing nocturnal leg cramps: a randomized clinical trial. JAMA Intern Med. 2024;184(12):1443–1447.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39466236/"
+      },
+      {
+        "id": "li-2023",
+        "citation": "Li T, et al. Vitamin K supplementation and vascular calcification: a systematic review and meta-analysis of randomized controlled trials. Front Nutr. 2023;10:1115069.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37252246/"
+      },
+      {
+        "id": "sato-2012",
+        "citation": "Sato T, et al. Comparison of menaquinone-4 and menaquinone-7 bioavailability in healthy women. Nutr J. 2012;11:93.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23140417/"
+      },
+      {
+        "id": "szterk-2018",
+        "citation": "Szterk A, et al. Identification of cis/trans isomers of menaquinone-7 in food as exemplified by dietary supplements. Food Chem. 2018;243:403–409.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29146356/"
+      },
+      {
+        "id": "theuwissen-2013",
+        "citation": "Theuwissen E, et al. Effect of low-dose supplements of menaquinone-7 (vitamin K2) on the stability of oral anticoagulant treatment: dose-response relationship in healthy volunteers. J Thromb Haemost. 2013;11(6):1085–1092.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23530987/"
+      }
+    ]
+  },
+  {
+    "id": "vitamin-b1",
+    "name": "Vitamin B1 (Thiamine)",
+    "aliases": [
+      "Thiamin",
+      "Thiamine HCl",
+      "Thiamine mononitrate",
+      "Benfotiamine",
+      "Sulbutiamine"
+    ],
+    "categories": [
+      "vitamins"
+    ],
+    "primary_tags": [
+      "Enzyme Cofactor"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Correcting thiamine deficiency",
+        "finding": "Supplements restore thiamine status, including in people with heart failure. People who drink heavily, take diuretics or have had weight-loss surgery are at higher risk.",
+        "strength": "Strong",
+        "refs": [
+          "he-2024"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Improving heart failure itself",
+        "reality": "A 2024 meta-analysis found no improvement in heart function, walking distance or symptoms beyond fixing the deficiency.",
+        "refs": [
+          "he-2024"
+        ]
+      },
+      {
+        "use": "Healing diabetic nerve damage",
+        "reality": "In a 12-month trial, benfotiamine raised thiamine levels but did not significantly improve any nerve measure.",
+        "refs": [
+          "ziegler-2026"
+        ]
+      },
+      {
+        "use": "More energy",
+        "reality": "It helps only if you are low. Extra thiamine does not speed up a metabolism that already has enough.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Thiamine helps turn carbohydrates into energy, especially in your brain, nerves and heart. Your body stores only a few weeks' worth. Severe shortage is a medical emergency, most often seen with heavy alcohol use.",
+      "physiology": "Thiamine diphosphate is the cofactor for pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase and transketolase, which link sugar breakdown to the energy cycle.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Enzyme cofactor",
+          "effect": "Runs key enzymes in carbohydrate metabolism."
+        },
+        {
+          "pathway": "Mitochondrial function",
+          "effect": "Links sugar breakdown to energy production."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Thiamine HCl or mononitrate",
+        "rating": "Top-Tier",
+        "bioavailability": "Good at small doses; the fraction absorbed falls above about 5 mg",
+        "why": "Cheap, proven and enough for everyday needs.",
+        "refs": []
+      },
+      {
+        "rank": 2,
+        "form": "Benfotiamine",
+        "rating": "Good",
+        "bioavailability": "About 11 times more thiamine in plasma than thiamine HCl in one study",
+        "why": "Clearly better absorbed, but better health results are not proven. EFSA could not confirm its long-term safety in 2026.",
+        "refs": [
+          "xie-2014",
+          "ziegler-2026",
+          "efsa-b1-2026"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Sulbutiamine",
+        "rating": "Situational",
+        "bioavailability": "Crosses into the brain in animal studies",
+        "why": "Sold for fatigue with weak evidence.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Megadose B1 \"energy\" products",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Poor; most of a large dose is not absorbed",
+        "why": "No benefit for people who are not deficient.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "1.1–1.2 mg per day covers normal needs. Supplements of 5–100 mg are common.",
+      "food": "With or without food",
+      "timing_notes": "Any time of day.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "1.2–10 mg",
+          "note": "Usually as part of a multivitamin or B-complex."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Very well tolerated by mouth"
+      ],
+      "upper_limit": "No upper limit has been set, because no toxicity is known from oral use.",
+      "interactions": [
+        {
+          "with": "Loop diuretics (such as furosemide)",
+          "level": "note",
+          "effect": "These increase thiamine losses, so you may need more.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Alcohol",
+          "level": "caution",
+          "effect": "Heavy drinking blocks absorption and is the leading cause of deficiency.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "Confusion, unsteady walking or eye problems in someone who drinks heavily needs emergency care, not a supplement"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "States the form and amount in mg",
+      "No megadose needed for daily use",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "he-2024",
+        "citation": "He S, et al. Role of thiamine supplementation in the treatment of chronic heart failure: an updated meta-analysis of randomized controlled trials. Clin Cardiol. 2024;47(7):e24309.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38940395/"
+      },
+      {
+        "id": "ziegler-2026",
+        "citation": "Ziegler D, et al. Effects of benfotiamine treatment over 12 months on morphometric, neurophysiological and clinical measures in type 2 diabetes patients with symptomatic polyneuropathy: a randomized, placebo-controlled, double-blind clinical trial (BOND study). BMJ Open Diabetes Res Care. 2026;14(1):e005773.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41571333/"
+      },
+      {
+        "id": "xie-2014",
+        "citation": "Xie F, et al. Pharmacokinetic study of benfotiamine and the bioavailability assessment compared to thiamine hydrochloride. J Clin Pharmacol. 2014;54(6):688–695.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24399744/"
+      },
+      {
+        "id": "efsa-b1-2026",
+        "citation": "EFSA Panel on Nutrition, Novel Foods and Food Allergens. Safety of benfotiamine as a novel food pursuant to Regulation (EU) 2015/2283 and the bioavailability of benfotiamine as a source of thiamin in the context of Directive 2002/46/EC on food supplements. EFSA J. 2026;24(10):e10301.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42856988/"
+      }
+    ]
+  },
+  {
+    "id": "vitamin-b2",
+    "name": "Vitamin B2 (Riboflavin)",
+    "aliases": [
+      "Riboflavin",
+      "Riboflavin-5-phosphate",
+      "R5P",
+      "FMN"
+    ],
+    "categories": [
+      "vitamins"
+    ],
+    "primary_tags": [
+      "Enzyme Cofactor"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Fewer migraine attacks",
+        "finding": "A 2026 meta-analysis found about 1.4 fewer attacks and shorter ones, with larger effects at up to 400 mg per day. The trials were small and varied widely.",
+        "strength": "Moderate",
+        "refs": [
+          "amini-2026",
+          "striegel-2026"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Lowering blood pressure in people with the MTHFR TT gene variant",
+        "reality": "People with this variant tend to have higher blood pressure, and better riboflavin status is linked to lower risk. The authors call for a trial in people without hypertension.",
+        "refs": [
+          "ward-2020"
+        ]
+      },
+      {
+        "use": "Bright yellow urine means it is working",
+        "reality": "It means that you absorbed more than you needed and are getting rid of it.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Riboflavin helps your cells release energy and keeps other B vitamins active. High doses are a cheap, low-risk option that some doctors suggest for preventing migraine.",
+      "physiology": "Riboflavin forms FMN and FAD, which carry electrons in the mitochondrial energy chain. FAD is also the cofactor for MTHFR and for glutathione reductase, which ties it to folate metabolism and antioxidant defense.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No direct effect. It may help blood pressure in people with the MTHFR 677TT genotype."
+      },
+      "pathways": [
+        {
+          "pathway": "Mitochondrial function",
+          "effect": "Carries electrons in the energy chain."
+        },
+        {
+          "pathway": "Enzyme cofactor",
+          "effect": "Keeps the MTHFR enzyme and other flavin enzymes working."
+        },
+        {
+          "pathway": "Methylation",
+          "effect": "Supports the enzyme that activates folate."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Riboflavin",
+        "rating": "Top-Tier",
+        "bioavailability": "High with food, up to about 25–30 mg per dose",
+        "why": "The form used in the migraine trials, and cheap.",
+        "refs": [
+          "amini-2026"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Riboflavin-5-phosphate (R5P)",
+        "rating": "Good",
+        "bioavailability": "Similar; mostly converted back to riboflavin before absorption",
+        "why": "Marketed as \"active,\" but no clear advantage is proven.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "One very large dose for general health",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Falling; the gut can only take up so much at once",
+        "why": "Unless you are treating migraine, most of it turns your urine yellow.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "1.1–1.3 mg per day covers normal needs. Migraine trials used up to 400 mg per day.",
+      "food": "With food",
+      "timing_notes": "For migraine, allow up to 3 months. Splitting the dose may help absorption.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "1.3 mg, or 400 mg for migraine",
+          "note": "Discuss the high dose with your doctor."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Bright yellow urine, which is harmless",
+        "Occasional diarrhea at high doses"
+      ],
+      "upper_limit": "No upper limit has been set, because no toxicity is known.",
+      "interactions": [
+        {
+          "with": "Tetracycline antibiotics",
+          "level": "note",
+          "effect": "Can reduce absorption of the antibiotic. Take them a few hours apart.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "Anyone pregnant or breastfeeding should not take high doses unless a clinician agrees"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "States riboflavin in mg",
+      "400 mg capsules if used for migraine",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "amini-2026",
+        "citation": "Amini S, et al. The effect of riboflavin on the mean attack frequency, severity, and duration of migraine headaches: a systematic review and dose-response meta-analysis of clinical trials. J Res Med Sci. 2026;31:1.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41769676/"
+      },
+      {
+        "id": "striegel-2026",
+        "citation": "Striegel H, et al. Riboflavin and migraine prophylaxis: a narrative review of current evidence 2026. Headache. 2026.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43121054/"
+      },
+      {
+        "id": "ward-2020",
+        "citation": "Ward M, et al. Impact of the common MTHFR 677C→T polymorphism on blood pressure in adulthood and role of riboflavin in modifying the genetic risk of hypertension: evidence from the JINGO project. BMC Med. 2020;18(1):318.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33172445/"
+      }
+    ]
+  },
+  {
+    "id": "vitamin-b3",
+    "name": "Vitamin B3 (Niacin)",
+    "aliases": [
+      "Niacin",
+      "Nicotinic acid",
+      "Niacinamide",
+      "Nicotinamide",
+      "Inositol hexanicotinate",
+      "No-flush niacin"
+    ],
+    "categories": [
+      "vitamins",
+      "health"
+    ],
+    "primary_tags": [
+      "Vasodilator",
+      "Enzyme Cofactor"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Fewer new skin cancers in high-risk people (niacinamide)",
+        "finding": "In a trial of 386 people with past skin cancers, 500 mg of niacinamide twice daily cut new non-melanoma cancers by 23% over a year. It did not help organ transplant recipients in a later trial.",
+        "strength": "Moderate",
+        "refs": [
+          "chen-2015",
+          "allen-2023"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Preventing heart attacks (nicotinic acid)",
+        "reality": "Niacin improves cholesterol numbers, but in the HPS2-THRIVE trial, adding it (with an anti-flushing drug) to statins did not reduce heart events and caused serious side effects.",
+        "refs": [
+          "hps2-2014",
+          "dandrea-2019"
+        ]
+      },
+      {
+        "use": "Boosting NAD for energy and aging",
+        "reality": "All B3 forms raise NAD, but longer or healthier life in humans has not been shown.",
+        "refs": []
+      },
+      {
+        "use": "The flush cleans out toxins",
+        "reality": "Flushing is just blood vessels opening in your skin.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Vitamin B3 comes in two main forms that act very differently at high doses. Nicotinic acid (\"niacin\") changes cholesterol and makes you flush. Niacinamide does neither, and is the form studied for skin.",
+      "physiology": "Both forms make NAD, which hundreds of enzymes need for energy and DNA repair. Nicotinic acid also activates the GPR109A receptor, which releases prostaglandins that widen skin vessels. Excess B3 is broken down to 2PY and 4PY.",
+      "vascular_effect": {
+        "type": "vasodilator",
+        "note": "Vasodilator in the nicotinic acid form, which causes skin flushing. Niacinamide does not widen vessels."
+      },
+      "pathways": [
+        {
+          "pathway": "Enzyme cofactor",
+          "effect": "Supplies NAD for energy and repair enzymes."
+        },
+        {
+          "pathway": "Mitochondrial function",
+          "effect": "NAD carries electrons for energy production."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Niacinamide (nicotinamide)",
+        "rating": "Top-Tier",
+        "bioavailability": "High",
+        "why": "No flush. The form with skin cancer evidence, and the best choice for meeting daily needs.",
+        "refs": [
+          "chen-2015"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Immediate-release nicotinic acid",
+        "rating": "Situational",
+        "bioavailability": "High",
+        "why": "Affects cholesterol but causes flushing. Use gram doses only under medical care.",
+        "refs": [
+          "dandrea-2019"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Sustained-release nicotinic acid from supplement shops",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "High, but harder on the liver",
+        "why": "Less flushing, but a higher risk of liver damage.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "\"No-flush\" niacin (inositol hexanicotinate)",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Poor; releases very little free nicotinic acid",
+        "why": "It does not flush because little niacin reaches your blood.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "14–16 mg per day covers normal needs. Skin cancer trials used 500 mg of niacinamide twice daily, under a doctor's care.",
+      "food": "With food",
+      "timing_notes": "Food reduces stomach upset and flushing.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "14–16 mg",
+          "note": "A multivitamin dose is enough for most people."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Flushing, itching and warmth (nicotinic acid)",
+        "Raised blood sugar and gout flares at gram doses of nicotinic acid",
+        "Liver injury at high doses, especially sustained-release"
+      ],
+      "upper_limit": "35 mg per day of supplemental nicotinic acid in the US, based on flushing. A 2024 study linked breakdown products of excess niacin to blood vessel inflammation and more heart events, so avoid needless high doses.",
+      "interactions": [
+        {
+          "with": "Statins",
+          "level": "caution",
+          "effect": "Gram doses of nicotinic acid raise the risk of muscle and liver injury.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Diabetes medicines",
+          "level": "caution",
+          "effect": "High doses can raise blood sugar.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Blood pressure medicines",
+          "level": "caution",
+          "effect": "Nicotinic acid widens vessels and may lower blood pressure further.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Alcohol",
+          "level": "caution",
+          "effect": "Worsens flushing and liver strain.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with liver disease, active stomach ulcers or gout should avoid high doses",
+        "People with diabetes, unless a clinician agrees to high doses"
+      ],
+      "cycling": "Do not take high doses long term without blood tests."
+    },
+    "quality_checklist": [
+      "Label says which form: niacinamide or nicotinic acid",
+      "No \"no-flush\" or sustained-release niacin",
+      "Close to 100% of the daily value for general use",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "chen-2015",
+        "citation": "Chen AC, et al. A phase 3 randomized trial of nicotinamide for skin-cancer chemoprevention. N Engl J Med. 2015;373(17):1618–1626.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26488693/"
+      },
+      {
+        "id": "allen-2023",
+        "citation": "Allen NC, et al. Nicotinamide for skin-cancer chemoprevention in transplant recipients. N Engl J Med. 2023;388(9):804–812.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36856616/"
+      },
+      {
+        "id": "hps2-2014",
+        "citation": "HPS2-THRIVE Collaborative Group. Effects of extended-release niacin with laropiprant in high-risk patients. N Engl J Med. 2014;371(3):203–212.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25014686/"
+      },
+      {
+        "id": "dandrea-2019",
+        "citation": "D'Andrea E, et al. Assessment of the role of niacin in managing cardiovascular disease outcomes: a systematic review and meta-analysis. JAMA Netw Open. 2019;2(4):e192224.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30977858/"
+      },
+      {
+        "id": "ferrell-2024",
+        "citation": "Ferrell M, et al. A terminal metabolite of niacin promotes vascular inflammation and contributes to cardiovascular disease risk. Nat Med. 2024;30(2):424–434.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38374343/"
+      }
+    ]
+  },
+  {
+    "id": "vitamin-b5",
+    "name": "Vitamin B5 (Pantothenic Acid)",
+    "aliases": [
+      "Pantothenic acid",
+      "Calcium pantothenate",
+      "Pantethine",
+      "Panthenol"
+    ],
+    "categories": [
+      "vitamins"
+    ],
+    "primary_tags": [
+      "Enzyme Cofactor"
+    ],
+    "evidence_tier": "Tier C (Preliminary/Anecdotal)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Modestly lower LDL cholesterol (pantethine only)",
+        "finding": "In a 16-week trial of 32 people, 600–900 mg of pantethine per day lowered LDL by 11%, while placebo rose 3%. Plain pantothenic acid does not do this.",
+        "strength": "Limited",
+        "refs": [
+          "evans-2014"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Clearing acne",
+        "reality": "High-dose B5 is popular online, but the evidence is thin. We did not find a strong independent trial.",
+        "refs": []
+      },
+      {
+        "use": "Fixing \"adrenal fatigue\"",
+        "reality": "B5 is needed to make stress hormones, but extra does not improve them. Deficiency is extremely rare, because it is in almost every food.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Your body uses B5 to make coenzyme A, which it needs to burn fat and carbohydrate. It is found in nearly all foods, so shortages almost never happen.",
+      "physiology": "Pantothenic acid is the precursor of coenzyme A and acyl carrier protein, central to fatty acid, cholesterol and steroid synthesis. Pantethine enters the same pathway and may reduce cholesterol synthesis in the liver.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Enzyme cofactor",
+          "effect": "Forms coenzyme A, used in hundreds of reactions."
+        },
+        {
+          "pathway": "Mitochondrial function",
+          "effect": "Coenzyme A feeds fuel into the energy cycle."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Calcium pantothenate",
+        "rating": "Top-Tier",
+        "bioavailability": "About 50% from food; supplements are well absorbed at small doses",
+        "why": "Stable, cheap and more than enough for daily needs.",
+        "refs": []
+      },
+      {
+        "rank": 2,
+        "form": "Pantethine",
+        "rating": "Situational",
+        "bioavailability": "Broken down to pantetheine and B5 in the gut",
+        "why": "Only worth considering for cholesterol. It is expensive, with small trials.",
+        "refs": [
+          "evans-2014",
+          "chen-2015-b5"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Megadose B5 for acne (5–10 g)",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Poor at these amounts",
+        "why": "Unproven, and causes diarrhea.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "5 mg per day covers normal needs. Pantethine trials used 600–900 mg per day.",
+      "food": "With food",
+      "timing_notes": "Any meal.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "5–10 mg",
+          "note": "Usually already in a multivitamin."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Very well tolerated",
+        "Diarrhea at several grams per day"
+      ],
+      "upper_limit": "No upper limit has been set.",
+      "interactions": [
+        {
+          "with": "Statins and other cholesterol medicines",
+          "level": "note",
+          "effect": "Pantethine may add to the effect. Tell your doctor if you use it.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Biotin in high doses",
+          "level": "note",
+          "effect": "They share a transporter, so megadoses of one can reduce uptake of the other.",
+          "matches_ids": [
+            "vitamin-b7"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "No specific group at normal doses. High-dose pantethine is untested in pregnancy"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "For cholesterol, the label must say pantethine, not pantothenic acid",
+      "No need for megadoses",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "evans-2014",
+        "citation": "Evans M, et al. Pantethine, a derivative of vitamin B5, favorably alters total, LDL and non-HDL cholesterol in low to moderate cardiovascular risk subjects eligible for statin therapy: a triple-blinded placebo and diet-controlled investigation. Vasc Health Risk Manag. 2014;10:89–100.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24600231/"
+      },
+      {
+        "id": "chen-2015-b5",
+        "citation": "Chen YQ, et al. Efficacy and tolerability of coenzyme A vs pantethine for the treatment of patients with hyperlipidemia: a randomized, double-blind, multicenter study. J Clin Lipidol. 2015;9(5):692–697.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26350816/"
+      }
+    ]
+  },
+  {
+    "id": "vitamin-b6",
+    "name": "Vitamin B6",
+    "aliases": [
+      "Pyridoxine",
+      "Pyridoxine HCl",
+      "Pyridoxal-5-phosphate",
+      "P5P",
+      "PLP"
+    ],
+    "categories": [
+      "vitamins",
+      "mood"
+    ],
+    "primary_tags": [
+      "Enzyme Cofactor"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Easing nausea in pregnancy",
+        "finding": "A 2023 meta-analysis found that B6, alone or with another ingredient, improved nausea scores. Doctors often recommend it first, usually with doxylamine.",
+        "strength": "Moderate",
+        "refs": [
+          "jayawardena-2023",
+          "gao-2026"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Treating nerve pain",
+        "reality": "High doses can cause nerve damage, not cure it. A review found no trials of B6 on its own for neuropathy.",
+        "refs": [
+          "muhamad-2023"
+        ]
+      },
+      {
+        "use": "Reducing stress and improving mood",
+        "reality": "A 2019 meta-analysis found a small benefit for stress from B vitamins as a group, but not for anxiety or low mood. That does not show that B6 works on its own.",
+        "refs": [
+          "young-2019"
+        ]
+      },
+      {
+        "use": "It is water-soluble, so you cannot take too much",
+        "reality": "Untrue for B6. Long-term high doses can cause numbness and tingling in the hands and feet.",
+        "refs": [
+          "efsa-b6-2023",
+          "muhamad-2023"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "B6 helps your body handle protein and make brain chemicals such as serotonin and dopamine. It is the one B vitamin where too much is a real danger, because high doses can damage nerves.",
+      "physiology": "Pyridoxal-5-phosphate is a cofactor for more than 100 enzymes in amino acid metabolism, neurotransmitter synthesis, heme production and homocysteine clearance. In cell studies, excess pyridoxine blocks the active form, which may explain the nerve toxicity.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Enzyme cofactor",
+          "effect": "Runs more than 100 enzymes, mostly for protein."
+        },
+        {
+          "pathway": "Neurotransmitter modulation",
+          "effect": "Needed to make serotonin, dopamine and GABA."
+        },
+        {
+          "pathway": "Methylation",
+          "effect": "Helps clear homocysteine."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Pyridoxal-5-phosphate (P5P), low dose",
+        "rating": "Top-Tier",
+        "bioavailability": "Good; converted in the gut and rebuilt in the liver",
+        "why": "The active form. In cell studies it was not toxic to nerve cells, unlike pyridoxine. Fewer human trials.",
+        "refs": [
+          "vrolijk-2017"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Pyridoxine HCl, 10 mg or less",
+        "rating": "Top-Tier",
+        "bioavailability": "High",
+        "why": "Cheap, stable and used in nearly all human trials. Safe at low doses.",
+        "refs": [
+          "jayawardena-2023"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Pyridoxine at 50 mg or more per day",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "High, which is the problem",
+        "why": "Linked to nerve damage with long-term use. Many products sold for other purposes hide this much.",
+        "refs": [
+          "efsa-b6-2023",
+          "staiger-2026"
+        ]
+      }
+    ],
+    "typical_dosage": {
+      "range": "1.3–1.7 mg per day covers normal needs. Pregnancy nausea is usually treated with 10–25 mg three or four times daily, under medical care.",
+      "food": "With or without food",
+      "timing_notes": "Add up B6 from every product you take: multivitamins, magnesium blends, sleep aids and energy drinks.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "1.3–10 mg",
+          "note": "Usually already in a multivitamin."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Numbness, tingling or burning in hands and feet with long-term excess",
+        "Nausea at high doses"
+      ],
+      "upper_limit": "The US limit is 100 mg per day. European regulators set a far lower 12 mg in 2023. A 2026 label survey found that 1 in 20 US adult B6 supplements direct at least the full US limit daily.",
+      "interactions": [
+        {
+          "with": "Levodopa without carbidopa",
+          "level": "avoid",
+          "effect": "B6 breaks levodopa down before it reaches the brain.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Phenytoin and phenobarbital",
+          "level": "caution",
+          "effect": "High doses can lower levels of these epilepsy medicines.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Isoniazid",
+          "level": "note",
+          "effect": "This tuberculosis medicine depletes B6. Doctors often prescribe it alongside.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Magnesium blends (ZMA, \"magnesium + B6\")",
+          "level": "caution",
+          "effect": "Some magnesium products contain added B6. Check the label and count it toward your daily total.",
+          "matches_ids": [
+            "magnesium",
+            "zma"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "Anyone with unexplained numbness or tingling should stop B6 and see a doctor",
+        "People already taking several B6-containing products"
+      ],
+      "cycling": "Do not take more than 12 mg per day long term without medical advice."
+    },
+    "quality_checklist": [
+      "10 mg or less per serving",
+      "States the form: P5P or pyridoxine HCl",
+      "Check the B6 content of all your other products",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "jayawardena-2023",
+        "citation": "Jayawardena R, et al. The effects of pyridoxine (vitamin B6) supplementation in nausea and vomiting during pregnancy: a systematic review and meta-analysis. Arch Gynecol Obstet. 2023;308(4):1075–1084.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36719452/"
+      },
+      {
+        "id": "gao-2026",
+        "citation": "Gao Z, et al. Vitamin B6 in nausea and vomiting of pregnancy: metabolism, mechanisms, and clinical implications-a narrative review. Front Nutr. 2026;13:1836915.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42625731/"
+      },
+      {
+        "id": "muhamad-2023",
+        "citation": "Muhamad R, et al. The role of vitamin B6 in peripheral neuropathy: a systematic review. Nutrients. 2023;15(13):2823.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37447150/"
+      },
+      {
+        "id": "young-2019",
+        "citation": "Young LM, et al. A systematic review and meta-analysis of B vitamin supplementation on depressive symptoms, anxiety, and stress: effects on healthy and 'at-risk' individuals. Nutrients. 2019;11(9):E2232.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31527485/"
+      },
+      {
+        "id": "efsa-b6-2023",
+        "citation": "EFSA Panel on Nutrition, Novel Foods and Food Allergens. Scientific opinion on the tolerable upper intake level for vitamin B6. EFSA J. 2023;21(5):e08006.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37207271/"
+      },
+      {
+        "id": "vrolijk-2017",
+        "citation": "Vrolijk MF, et al. The vitamin B6 paradox: supplementation with high concentrations of pyridoxine leads to decreased vitamin B6 function. Toxicol In Vitro. 2017;44:206–212.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28716455/"
+      },
+      {
+        "id": "staiger-2026",
+        "citation": "Staiger B. Vitamin B6 doses on United States dietary supplement labels relative to the tolerable upper intake level: a census of the National Institutes of Health Dietary Supplement Label Database. Cureus. 2026;18(10):e118244.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42903915/"
+      }
+    ]
+  },
+  {
+    "id": "vitamin-b7",
+    "name": "Vitamin B7 (Biotin)",
+    "aliases": [
+      "Biotin",
+      "D-biotin",
+      "Vitamin H"
+    ],
+    "categories": [
+      "vitamins"
+    ],
+    "primary_tags": [
+      "Enzyme Cofactor"
+    ],
+    "evidence_tier": "Tier C (Preliminary/Anecdotal)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Correcting a true biotin deficiency",
+        "finding": "A 2024 review of hair trials found no strong support for general use. Biotin clearly helps only in the rare people who are deficient or have an inherited biotin disorder.",
+        "strength": "Limited",
+        "refs": [
+          "yelich-2024"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Thicker, faster-growing hair",
+        "reality": "The best-designed trial in a 2024 review found no difference between biotin and placebo.",
+        "refs": [
+          "yelich-2024"
+        ]
+      },
+      {
+        "use": "Stronger nails",
+        "reality": "Based on small, old studies without proper placebo groups.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Biotin helps your body process fats, carbs and protein. It is sold for hair and nails, but good studies do not back that up. High doses can also make important lab tests wrong.",
+      "physiology": "Biotin is attached to five carboxylase enzymes used in fatty acid synthesis, glucose production and amino acid breakdown. Gut bacteria and food supply enough for almost everyone.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Enzyme cofactor",
+          "effect": "Attached to five enzymes that process fat, sugar and protein."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "D-biotin, 30–100 mcg",
+        "rating": "Top-Tier",
+        "bioavailability": "High; close to complete",
+        "why": "The natural, active form, at a dose that covers your needs.",
+        "refs": []
+      },
+      {
+        "rank": 2,
+        "form": "D-biotin in a multivitamin or B-complex",
+        "rating": "Good",
+        "bioavailability": "High",
+        "why": "All that most people could need, with no separate pill.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "\"Hair, skin and nails\" megadoses (5,000–10,000 mcg)",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "High, which is the problem",
+        "why": "No proven benefit, and enough to distort blood tests.",
+        "refs": [
+          "yelich-2024",
+          "chiu-2025"
+        ]
+      }
+    ],
+    "typical_dosage": {
+      "range": "30 mcg per day covers normal needs, and food usually provides it.",
+      "food": "With or without food",
+      "timing_notes": "Tell your doctor and stop high doses at least 2–3 days before blood tests, or longer if told to.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "30–100 mcg",
+          "note": "Only if you want insurance; most people need none."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "No direct toxicity known",
+        "False lab results at high doses"
+      ],
+      "upper_limit": "No upper limit has been set, but the lab test problem is a practical one.",
+      "interactions": [
+        {
+          "with": "Blood tests (heart troponin, thyroid, hormones, tumor markers)",
+          "level": "avoid",
+          "effect": "High doses can give falsely high or low results. A missed heart attack is the biggest worry.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Some epilepsy medicines (carbamazepine, phenytoin)",
+          "level": "note",
+          "effect": "Long-term use can lower biotin levels.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Pantothenic acid in high doses",
+          "level": "note",
+          "effect": "They share a transporter, so megadoses of one can reduce uptake of the other.",
+          "matches_ids": [
+            "vitamin-b5"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "Anyone having blood tests soon should avoid high doses",
+        "People being checked for chest pain or thyroid disease"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "100 mcg or less per serving",
+      "Says D-biotin",
+      "Skip \"hair growth\" products with 5,000 mcg or more",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "yelich-2024",
+        "citation": "Yelich A, et al. Biotin for hair loss: teasing out the evidence. J Clin Aesthet Dermatol. 2024;17(8):56–61.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39148962/"
+      },
+      {
+        "id": "chiu-2025",
+        "citation": "Chiu KC, et al. Biotin interference in routine clinical immunoassays. Pract Lab Med. 2025;45:e00472.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40417451/"
+      }
+    ]
+  },
+  {
+    "id": "vitamin-b9",
+    "name": "Vitamin B9 (Folate)",
+    "aliases": [
+      "Folate",
+      "Folic acid",
+      "5-MTHF",
+      "L-methylfolate",
+      "Methylfolate",
+      "Metafolin",
+      "Quatrefolic",
+      "Folinic acid"
+    ],
+    "categories": [
+      "vitamins",
+      "health",
+      "mood"
+    ],
+    "primary_tags": [
+      "Enzyme Cofactor",
+      "Methylated Form",
+      "Heart Health",
+      "Mood"
+    ],
+    "evidence_tier": "Tier A (Strong Human RCTs)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Preventing neural tube defects",
+        "finding": "Evidence reviews for the US Preventive Services Task Force support folic acid before and during early pregnancy. This applies to anyone who could become pregnant.",
+        "strength": "Strong",
+        "refs": [
+          "viswanathan-2023",
+          "li-2026"
+        ]
+      },
+      {
+        "use": "Preventing stroke where flour is not fortified",
+        "finding": "In 12 trials (75,042 people), folic acid lowered first strokes by 22% in areas without fortified grain. There was no significant effect overall.",
+        "strength": "Moderate",
+        "refs": [
+          "yang-2024"
+        ]
+      },
+      {
+        "use": "Add-on for depression (L-methylfolate)",
+        "finding": "A meta-analysis found a small benefit when L-methylfolate was added to an antidepressant. It is not a replacement for treatment.",
+        "strength": "Moderate",
+        "refs": [
+          "maruf-2022"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "People with an MTHFR variant cannot use folic acid",
+        "reality": "They can. Folic acid raises folate in all MTHFR types. 5-MTHF is a fine alternative, not a requirement.",
+        "refs": []
+      },
+      {
+        "use": "5-MTHF is proven better for pregnancy",
+        "reality": "Recent trials show that it raises folate as well as folic acid and leaves less unmetabolized folic acid. No trial has shown that it prevents neural tube defects, because only folic acid was tested.",
+        "refs": [
+          "draicchio-2026",
+          "ernawati-2026"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Folate helps your cells copy DNA and divide, which matters most in early pregnancy. Folic acid is the synthetic form in fortified food and most pills. 5-MTHF is the ready-to-use form found in your blood.",
+      "physiology": "Folic acid is reduced by dihydrofolate reductase and converted by MTHFR to 5-MTHF, which gives its methyl group to homocysteine with help from vitamin B12. Other folate forms build DNA bases.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Methylation",
+          "effect": "Supplies the methyl group that recycles homocysteine."
+        },
+        {
+          "pathway": "Enzyme cofactor",
+          "effect": "Needed to build DNA in dividing cells."
+        },
+        {
+          "pathway": "Neurotransmitter modulation",
+          "effect": "Supports the methylation used to make brain chemicals."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "5-MTHF (L-methylfolate, calcium or glucosamine salt)",
+        "rating": "Top-Tier",
+        "bioavailability": "High; equal to or better than folic acid",
+        "why": "Skips the conversion step and leaves less unmetabolized folic acid. Best for general use and as an add-on in depression. Less stable and costs more.",
+        "refs": [
+          "draicchio-2026",
+          "schon-2025"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Folic acid, 400 mcg",
+        "rating": "Top-Tier",
+        "bioavailability": "High, about 85% with food",
+        "why": "The only form proven to prevent neural tube defects. Cheap and stable. The standard choice before and during early pregnancy.",
+        "refs": [
+          "viswanathan-2023",
+          "li-2026"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Folinic acid (calcium folinate)",
+        "rating": "Situational",
+        "bioavailability": "High",
+        "why": "Has specific medical uses, such as with methotrexate. Little reason to choose it otherwise.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Folic acid above 1,000 mcg without medical advice",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "High, but overwhelms conversion",
+        "why": "Leaves folic acid unprocessed in the blood and can hide a B12 deficiency.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "400 mcg per day for adults, and for anyone who could become pregnant, starting at least 1–3 months before conception. Higher doses (4–5 mg) are for high-risk pregnancies under medical care.",
+      "food": "With or without food",
+      "timing_notes": "Take it daily. Do not wait for a positive pregnancy test.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "400 mcg",
+          "note": "Daily, with vitamin B12 if you are over 50 or vegan."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Well tolerated at normal doses",
+        "Irritability or trouble sleeping reported by some at high doses of methylfolate"
+      ],
+      "upper_limit": "1,000 mcg per day of folic acid from supplements and fortified food for adults. Natural food folate has no limit.",
+      "interactions": [
+        {
+          "with": "Methotrexate",
+          "level": "caution",
+          "effect": "Folate can reduce its effect in cancer treatment, yet it is often prescribed alongside low doses for arthritis. Follow your doctor.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Phenytoin and some other epilepsy medicines",
+          "level": "caution",
+          "effect": "Folate can lower drug levels, and the drugs lower folate.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Vitamin B12",
+          "level": "note",
+          "effect": "High folate can hide the anemia of B12 deficiency while nerve damage continues.",
+          "matches_ids": [
+            "vitamin-b12"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with untreated B12 deficiency should not take high doses",
+        "People being treated for cancer, unless their team agrees"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "States the form and the amount in mcg DFE",
+      "400 mcg per serving",
+      "For pregnancy, a prenatal with at least 400 mcg of folic acid",
+      "For 5-MTHF, a named source such as Metafolin or Quatrefolic",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "viswanathan-2023",
+        "citation": "Viswanathan M, et al. Folic acid supplementation to prevent neural tube defects: a limited systematic review update for the U.S. Preventive Services Task Force. Rockville, MD: Agency for Healthcare Research and Quality; 2023.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37552787/"
+      },
+      {
+        "id": "li-2026",
+        "citation": "Li J, et al. Best evidence summary of folic acid supplementation for prevention of neural tube defects in women of childbearing age. Nutrients. 2026;18(4):641.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41754157/"
+      },
+      {
+        "id": "yang-2024",
+        "citation": "Yang J, et al. Folic acid for the primary prevention of stroke: a systematic review and meta-analysis. Front Nutr. 2024;11:1288417.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39155933/"
+      },
+      {
+        "id": "maruf-2022",
+        "citation": "Maruf AA, et al. Systematic review and meta-analysis of L-methylfolate augmentation in depressive disorders. Pharmacopsychiatry. 2022;55(3):139–147.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34794190/"
+      },
+      {
+        "id": "draicchio-2026",
+        "citation": "Draicchio F, et al. Using 6S-5-methyltetrahydrofolate instead of folic acid in prenatal multivitamin reduces unmetabolized folic acid concentrations in the mother-fetus dyad: a 24-week randomized controlled trial. Front Nutr. 2026;13:1679067.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41971363/"
+      },
+      {
+        "id": "ernawati-2026",
+        "citation": "Ernawati E, et al. Comparative bioavailability of 5-methyltetrahydrofolate and folic acid in pregnant women: a randomized controlled trial. Clin Nutr ESPEN. 2026;76:105107.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42716224/"
+      },
+      {
+        "id": "schon-2025",
+        "citation": "Schön C, et al. Pharmacokinetics of (6S)-5-methyltetrahydrofolate dicholine salt compared to folic acid: a randomized double-blind single dose cross-over study. Food Nutr Res. 2025;69.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41059007/"
+      }
+    ]
+  },
+  {
+    "id": "vitamin-b12",
+    "name": "Vitamin B12",
+    "aliases": [
+      "Cobalamin",
+      "Methylcobalamin",
+      "Cyanocobalamin",
+      "Hydroxocobalamin",
+      "Adenosylcobalamin"
+    ],
+    "categories": [
+      "vitamins",
+      "cognitive"
+    ],
+    "primary_tags": [
+      "Enzyme Cofactor",
+      "Methylated Form"
+    ],
+    "evidence_tier": "Tier A (Strong Human RCTs)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Correcting B12 deficiency",
+        "finding": "High-dose pills work about as well as injections for raising B12, even in many people who absorb it poorly. Severe deficiency or nerve symptoms still need a doctor.",
+        "strength": "Strong",
+        "refs": [
+          "mazur-2025",
+          "butler-2006",
+          "chan-2016"
+        ]
+      },
+      {
+        "use": "A very small benefit for thinking in older adults (B vitamins as a group)",
+        "finding": "A 2025 meta-analysis found high-certainty evidence of a very small gain in overall cognition from B6, folate or B12.",
+        "strength": "Moderate",
+        "refs": [
+          "berg-2025"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "More energy if your level is normal",
+        "reality": "B12 helps fatigue caused by deficiency. A 2024 meta-analysis found no significant effect on memory or low mood from B12 in general groups.",
+        "refs": [
+          "alzahrani-2024"
+        ]
+      },
+      {
+        "use": "Methylcobalamin clearly beats cyanocobalamin",
+        "reality": "The proof is weaker than the marketing. In young children, sublingual methylcobalamin worked as well as oral or injected cyanocobalamin, not better.",
+        "refs": [
+          "orhan-2021"
+        ]
+      },
+      {
+        "use": "Spirulina or seaweed as a vegan source",
+        "reality": "Most contain look-alike molecules that your body cannot use.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "B12 keeps your nerves and blood healthy. It is found only in animal foods and fortified products, so vegans need a supplement. Older adults and people on metformin or acid reducers often absorb too little.",
+      "physiology": "Methylcobalamin helps methionine synthase recycle homocysteine, and adenosylcobalamin helps mitochondria process certain fats and amino acids. Absorption needs intrinsic factor, which saturates at about 2 mcg per dose. Only about 1% of larger doses gets through by diffusion.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Methylation",
+          "effect": "Helps recycle homocysteine to methionine."
+        },
+        {
+          "pathway": "Enzyme cofactor",
+          "effect": "Runs two essential enzymes for nerves and blood."
+        },
+        {
+          "pathway": "Mitochondrial function",
+          "effect": "Adenosylcobalamin helps process certain fats."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Methylcobalamin, 500–1,000 mcg",
+        "rating": "Top-Tier",
+        "bioavailability": "About 1% of large doses, like other forms, which is enough",
+        "why": "A form your body uses directly, with no cyanide part to remove. A reasonable first choice, though not proven more effective. Less stable, so buy fresh.",
+        "refs": [
+          "orhan-2021"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Cyanocobalamin, 500–1,000 mcg",
+        "rating": "Top-Tier",
+        "bioavailability": "Similar at high doses; the most stable form",
+        "why": "The cheapest and best-studied form. The cyanide amount is tiny and harmless for most people. Smokers and people with kidney disease may prefer another form.",
+        "refs": [
+          "gomollon-2017",
+          "butler-2006"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Hydroxocobalamin",
+        "rating": "Good",
+        "bioavailability": "Stays in the body longest when injected",
+        "why": "Common in medical injections. Less often sold as pills.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Adenosylcobalamin",
+        "rating": "Situational",
+        "bioavailability": "Little human data by mouth",
+        "why": "Usually sold in mixes with methylcobalamin. No proven extra benefit.",
+        "refs": []
+      },
+      {
+        "rank": 5,
+        "form": "Spirulina, seaweed and other \"natural plant B12\"",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Poor; mostly inactive look-alikes",
+        "why": "Can raise blood test numbers without fixing the deficiency.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "2.4 mcg per day covers normal needs. Vegans often take 50–100 mcg daily or 2,000 mcg weekly. Deficiency is treated with 1,000–2,000 mcg per day.",
+      "food": "With or without food",
+      "timing_notes": "Sublingual tablets are not clearly better than swallowed ones.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "50–1,000 mcg",
+          "note": "Higher end if you are vegan, over 60 or on metformin."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Very well tolerated",
+        "Rarely, acne-like breakouts at high doses"
+      ],
+      "upper_limit": "No upper limit has been set, because no toxicity is known.",
+      "interactions": [
+        {
+          "with": "Metformin",
+          "level": "note",
+          "effect": "Long-term use lowers B12. Ask for a yearly blood test.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Acid reducers (omeprazole, famotidine)",
+          "level": "note",
+          "effect": "Long-term use reduces absorption from food. Supplements are still absorbed.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Folate in high doses",
+          "level": "note",
+          "effect": "High folate can hide the anemia of B12 deficiency while nerve damage continues.",
+          "matches_ids": [
+            "vitamin-b9"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Nitrous oxide (medical or recreational)",
+          "level": "avoid",
+          "effect": "Inactivates B12 and can cause sudden nerve damage in people who are low.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with Leber hereditary optic neuropathy should avoid cyanocobalamin",
+        "Anyone with numbness, balance problems or memory loss should be tested before self-treating"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "States the form: methylcobalamin or cyanocobalamin",
+      "At least 50 mcg for daily use",
+      "Light-proof packaging for methylcobalamin",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "mazur-2025",
+        "citation": "Mazur M, et al. Efficacy of sublingual and oral vitamin B12 versus intramuscular administration: insights from a systematic review and meta-analysis. Front Pharmacol. 2025;16:1602976.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41487531/"
+      },
+      {
+        "id": "butler-2006",
+        "citation": "Butler CC, et al. Oral vitamin B12 versus intramuscular vitamin B12 for vitamin B12 deficiency: a systematic review of randomized controlled trials. Fam Pract. 2006;23(3):279–285.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16585128/"
+      },
+      {
+        "id": "chan-2016",
+        "citation": "Chan CQ, et al. Oral vitamin B12 replacement for the treatment of pernicious anemia. Front Med (Lausanne). 2016;3:38.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27602354/"
+      },
+      {
+        "id": "berg-2025",
+        "citation": "Berg J, et al. Efficacy of B vitamin supplementation on global cognitive function in older adults: a systematic review and meta-analysis. Nutr Rev. 2025;83(12):2256–2267.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40966571/"
+      },
+      {
+        "id": "alzahrani-2024",
+        "citation": "Alzahrani H. Assessment of vitamin B12 efficacy on cognitive memory function and depressive symptoms: a systematic review and meta-analysis. Cureus. 2024;16(11):e73350.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39655146/"
+      },
+      {
+        "id": "orhan-2021",
+        "citation": "Orhan Kiliç B, et al. Sublingual methylcobalamin treatment is as effective as intramuscular and peroral cyanocobalamin in children age 0-3 years. Hematology. 2021;26(1):1013–1017.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34871525/"
+      },
+      {
+        "id": "gomollon-2017",
+        "citation": "Gomollón F, et al. Oral cyanocobalamin is effective in the treatment of vitamin B12 deficiency in Crohn's disease. Nutrients. 2017;9(3):E308.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28335526/"
+      }
+    ]
   }
 ]
