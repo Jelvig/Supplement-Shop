@@ -1,1 +1,37 @@
-# Supplement-Shop
+# Supplement Shop
+
+An interactive supplement shop and research database: React, Tailwind CSS and validated JSON data. Nothing is for sale, and nothing here is medical advice.
+
+## Run it
+
+```sh
+npm install
+npm run dev            # local dev server
+npm test               # logic and data tests
+npm run validate:data  # data files only
+npm run build          # typecheck, validate data, then build to dist/
+```
+
+## Status
+
+- [x] **Phase 1:** app shell, schema, filters, compare, stack builder, two sample entries
+- [ ] **Phase 2:** researched entries, one aisle at a time (`muscle`, `endurance`, `health`, `vitamins`, `cognitive`, `mood`)
+
+## Layout
+
+| Path | Purpose |
+| --- | --- |
+| `src/schema/constants.ts` | Allowed categories, tags, pathways, tiers and time slots |
+| `src/schema/supplement.ts` | The Zod schema and the `Supplement` type |
+| `src/data/*.json` | One file per aisle |
+| `src/lib/filter.ts` | Search, filters and sorting |
+| `src/lib/stack.ts` | Schedule, shared mechanisms and interaction checks |
+| `src/components/` | UI |
+
+## Adding a compound
+
+1. Add it to the JSON file of its **first** category. That is its home aisle; its other categories make it appear in those aisles too, so never copy an entry between files.
+2. Every proven use must cite an entry in `references`. Open each source before citing it.
+3. For product-to-product interactions, fill in `matches_ids` or `matches_tags` so the stack builder raises them. Leave both empty for medicines.
+4. Tags such as `Stimulant`, `Vasodilator` and `Serotonergic` also trigger stack checks, so apply them only when the effect is real at normal doses.
+5. Set `research_status` to `reviewed` once the entry has had its full research pass, then run `npm run validate:data`.

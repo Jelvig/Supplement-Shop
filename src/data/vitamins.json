@@ -1,0 +1,160 @@
+[
+  {
+    "id": "magnesium",
+    "name": "Magnesium",
+    "aliases": ["Mg", "Magnesium glycinate", "Magnesium citrate", "Magnesium L-threonate"],
+    "categories": ["vitamins", "mood", "health"],
+    "primary_tags": ["Vasodilator", "Electrolyte", "Enzyme Cofactor", "Sleep", "Heart Health"],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "sample",
+    "proven_uses": [
+      {
+        "use": "Small reduction in blood pressure",
+        "finding": "Across 34 double-blind trials (2,028 people), a median 368 mg per day for 3 months lowered blood pressure by 2.0 mmHg systolic and 1.8 mmHg diastolic.",
+        "strength": "Moderate",
+        "refs": ["zhang-2016"]
+      },
+      {
+        "use": "Migraine prevention",
+        "finding": "A 2012 US neurology guideline (since retired) rated magnesium probably effective, Level B. The NIH describes the supporting studies as small and the benefit as modest.",
+        "strength": "Moderate",
+        "refs": ["holland-2012", "nih-ods"]
+      },
+      {
+        "use": "Falling asleep faster",
+        "finding": "Three small trials in older adults showed sleep starting about 17 minutes sooner, with low to very low certainty. Newer trials of L-threonate and bisglycinate report modest gains, but they are small and short.",
+        "strength": "Limited",
+        "refs": ["mah-2021", "hausenblas-2024", "bisglycinate-trial"]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Stopping muscle cramps",
+        "reality": "A Cochrane review found magnesium unlikely to give meaningful cramp relief in older adults. It found no randomized trials of exercise cramps.",
+        "refs": ["garrison-2020"]
+      },
+      {
+        "use": "Calming anxiety and everyday stress",
+        "reality": "Widely reported, but the trials are small and mixed. Benefit is most plausible in people whose intake is low.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Magnesium acts as a natural brake. It helps blood vessels and muscles relax after they tighten, and it quiets overexcited nerve signals. Your cells also need it to use ATP, their main fuel.",
+      "physiology": "Magnesium competes with calcium at voltage-gated channels in vascular smooth muscle, which lowers vascular tone. It blocks the NMDA glutamate receptor in a voltage-dependent way. ATP is biologically active mainly as Mg-ATP, and magnesium is a cofactor for hundreds of enzymes.",
+      "vascular_effect": {
+        "type": "vasodilator",
+        "note": "Mild vasodilator. It mainly works by limiting calcium entry into vessel walls, not as a direct nitric oxide booster like citrulline or nitrate."
+      },
+      "pathways": [
+        { "pathway": "Ion channels & electrolytes", "effect": "Limits calcium entry and supports normal potassium balance." },
+        { "pathway": "Nitric oxide & blood flow", "effect": "Relaxes vascular smooth muscle, mostly independently of nitric oxide." },
+        { "pathway": "Neurotransmitter modulation", "effect": "Blocks NMDA receptors at rest, dampening excitatory signaling." },
+        { "pathway": "Enzyme cofactor", "effect": "Required for reactions that use ATP." }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Magnesium citrate",
+        "rating": "Top-Tier",
+        "bioavailability": "High; best absorbed in a 60-day comparison with chelate and oxide",
+        "why": "The best-documented absorption of the common forms, at a low price. It loosens stools at higher doses."
+      },
+      {
+        "rank": 2,
+        "form": "Magnesium glycinate (bisglycinate)",
+        "rating": "Top-Tier",
+        "bioavailability": "Good; amino-acid chelate absorbed better than oxide",
+        "why": "Usually the gentlest on the gut, so it suits daily evening use. It has fewer absorption studies than citrate."
+      },
+      {
+        "rank": 3,
+        "form": "Magnesium chloride, lactate or aspartate",
+        "rating": "Good",
+        "bioavailability": "High; significantly better than oxide",
+        "why": "Well absorbed but less common on shelves. Chloride shows that a form need not be organic to absorb well."
+      },
+      {
+        "rank": 4,
+        "form": "Magnesium malate",
+        "rating": "Good",
+        "bioavailability": "Probably good; little direct human data",
+        "why": "A soluble organic salt that is generally well tolerated. Claims about energy and muscle pain are not well supported."
+      },
+      {
+        "rank": 5,
+        "form": "Magnesium L-threonate",
+        "rating": "Situational",
+        "bioavailability": "Absorbed, but supplies little elemental magnesium per gram",
+        "why": "Marketed for the brain, with small trials on sleep and cognition that are often industry-linked. It is expensive and a poor way to correct low intake."
+      },
+      {
+        "rank": 6,
+        "form": "Magnesium oxide",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Poor; about 4% absorbed in one study",
+        "why": "Its high elemental number on the label is misleading because so little is absorbed. It works as an antacid or laxative, and some sleep trials did use it at high doses."
+      }
+    ],
+    "typical_dosage": {
+      "range": "200–350 mg of elemental magnesium daily. RDA from all sources: 400–420 mg for men, 310–320 mg for women.",
+      "food": "With food",
+      "timing_notes": "Taking it with food reduces stomach upset. Evening is popular for sleep, but total daily intake matters more than timing. Split doses above 200 mg.",
+      "schedule": [{ "slot": "Evening", "dose": "200 mg elemental", "note": "With dinner or a snack, 1–2 hours before bed." }]
+    },
+    "safety_and_interactions": {
+      "side_effects": ["Diarrhea, nausea and cramping, especially with oxide and citrate", "Dangerously high blood magnesium, mainly in people with poor kidney function or at very high doses"],
+      "upper_limit": "350 mg per day from supplements and medicines (US adult limit, set to avoid diarrhea). Magnesium in food does not count.",
+      "interactions": [
+        {
+          "with": "Tetracycline and quinolone antibiotics",
+          "level": "avoid",
+          "effect": "Magnesium binds the antibiotic and blocks its absorption. Do not take them together; ask your pharmacist how far apart to space them.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Bisphosphonates (osteoporosis medicines)",
+          "level": "caution",
+          "effect": "Reduces absorption of the medicine. Separate them by at least 2 hours.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Blood pressure medicines",
+          "level": "caution",
+          "effect": "May add slightly to the blood-pressure-lowering effect.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "High-dose zinc",
+          "level": "note",
+          "effect": "Very high zinc doses can reduce magnesium absorption. Take them at different times.",
+          "matches_ids": ["zinc"],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": ["People with kidney disease, unless a clinician agrees", "People with heart block or myasthenia gravis, unless a clinician agrees"],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "Label states elemental magnesium, not just the weight of the compound",
+      "The exact form is named; \"magnesium blend\" often means mostly oxide",
+      "Glycinate is described as fully reacted or not buffered, since buffered versions contain oxide",
+      "Third-party tested (USP Verified or NSF), with heavy metal results available"
+    ],
+    "references": [
+      { "id": "zhang-2016", "citation": "Zhang X, et al. Effects of magnesium supplementation on blood pressure: a meta-analysis of randomized double-blind placebo-controlled trials. Hypertension. 2016;68(2):324–333.", "url": "https://pubmed.ncbi.nlm.nih.gov/27402922/" },
+      { "id": "holland-2012", "citation": "Holland S, et al. NSAIDs and other complementary treatments for episodic migraine prevention in adults (AAN/AHS guideline). Neurology. 2012;78:1346–1353.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3335449" },
+      { "id": "mah-2021", "citation": "Mah J, Pitre T. Oral magnesium supplementation for insomnia in older adults: a systematic review and meta-analysis. BMC Complement Med Ther. 2021;21.", "url": "https://pubmed.ncbi.nlm.nih.gov/33865376/" },
+      { "id": "hausenblas-2024", "citation": "Hausenblas HA, et al. Magnesium L-threonate and sleep quality in adults with self-reported sleep problems: a randomized controlled trial. Sleep Med X. 2024.", "url": "https://pubmed.ncbi.nlm.nih.gov/39252819/" },
+      { "id": "bisglycinate-trial", "citation": "Magnesium bisglycinate supplementation in healthy adults reporting poor sleep: a randomized, placebo-controlled trial. Nat Sci Sleep. (DRKS00031494)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12412596" },
+      { "id": "garrison-2020", "citation": "Garrison SR, et al. Magnesium for skeletal muscle cramps. Cochrane Database Syst Rev. 2020;CD009402.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8094171" },
+      { "id": "walker-2003", "citation": "Walker AF, et al. Mg citrate found more bioavailable than other Mg preparations in a randomised, double-blind study. Magnes Res. 2003;16(3):183–191.", "url": "https://pubmed.ncbi.nlm.nih.gov/14596323/" },
+      { "id": "firoz-2001", "citation": "Firoz M, Graber M. Bioavailability of US commercial magnesium preparations. Magnes Res. 2001;14(4):257–262.", "url": "https://pubmed.ncbi.nlm.nih.gov/11794633/" },
+      { "id": "nih-ods", "citation": "NIH Office of Dietary Supplements. Magnesium: fact sheet for health professionals.", "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/" }
+    ]
+  }
+]

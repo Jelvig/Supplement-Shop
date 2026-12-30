@@ -1,0 +1,134 @@
+[
+  {
+    "id": "creatine-monohydrate",
+    "name": "Creatine Monohydrate",
+    "aliases": ["Creatine", "CrM", "Micronized creatine"],
+    "categories": ["muscle", "endurance", "cognitive", "health"],
+    "primary_tags": ["Muscle Building", "ATP/Power", "Cell Volumizer", "Cognitive"],
+    "evidence_tier": "Tier A (Strong Human RCTs)",
+    "research_status": "sample",
+    "proven_uses": [
+      {
+        "use": "Strength gains with resistance training",
+        "finding": "A 2024 meta-analysis of adults under 50 found that creatine plus resistance training increased upper- and lower-body strength more than training alone. The gain was significant in men but not in women.",
+        "strength": "Strong",
+        "refs": ["wang-2024", "kreider-2017"]
+      },
+      {
+        "use": "High-intensity exercise performance and training adaptations",
+        "finding": "The ISSN position stand concludes that creatine consistently raises muscle creatine and can improve both performance and training adaptations. The benefit is for short, repeated, hard efforts rather than steady endurance pace.",
+        "strength": "Strong",
+        "refs": ["kreider-2017"]
+      },
+      {
+        "use": "Memory",
+        "finding": "A meta-analysis of 8 trials found a small improvement in memory (SMD 0.29), clearest in adults aged 66 to 76. In 2024 EFSA reviewed the evidence and judged that cause and effect was not established for cognitive function, so this remains unsettled.",
+        "strength": "Limited",
+        "refs": ["prokopidis-2023", "efsa-2024"]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Sharper everyday focus in rested young adults",
+        "reality": "The memory effect was much weaker in younger adults, and regulators have not accepted a cognitive claim.",
+        "refs": ["prokopidis-2023", "efsa-2024"]
+      },
+      {
+        "use": "Instant pre-workout boost",
+        "reality": "Creatine works by saturating muscle over days to weeks. A single scoop before training has no meaningful acute effect.",
+        "refs": ["hultman-1996"]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Muscles burn ATP for quick, hard efforts and run low within seconds. Creatine enlarges the reserve that rebuilds ATP, so you can squeeze out an extra rep or sprint. Those extra reps add up to more strength and muscle over months of training.",
+      "physiology": "Creatine enters muscle through the sodium-dependent transporter SLC6A8 and is phosphorylated by creatine kinase to phosphocreatine. Phosphocreatine donates its phosphate to ADP and regenerates ATP during maximal effort. Loading raises total muscle creatine by about 20%. Creatine is osmotically active, so it also draws water into the muscle cell.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "Neither a vasodilator nor a vasoconstrictor in any practical sense. Fuller-looking muscles come from water held inside the cell, not from increased blood flow."
+      },
+      "pathways": [
+        { "pathway": "ATP & phosphocreatine buffering", "effect": "Raises phosphocreatine, which speeds ATP regeneration in short, maximal efforts." },
+        { "pathway": "Cell hydration", "effect": "Draws water into muscle cells, which explains most early weight gain." }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Creatine monohydrate (including micronized)",
+        "rating": "Top-Tier",
+        "bioavailability": "Almost completely absorbed",
+        "why": "The form used in nearly all successful trials, and the cheapest. Micronizing helps it mix but does not make it more effective."
+      },
+      {
+        "rank": 2,
+        "form": "Creatine hydrochloride (HCl)",
+        "rating": "Situational",
+        "bioavailability": "Absorbed, with no good evidence that it beats monohydrate",
+        "why": "Dissolves more easily, which may suit people who dislike the grit. It costs more and has far fewer trials behind it."
+      },
+      {
+        "rank": 3,
+        "form": "Buffered creatine (Kre-Alkalyn)",
+        "rating": "Situational",
+        "bioavailability": "No demonstrated advantage",
+        "why": "A direct comparison found no greater benefit and no fewer side effects than monohydrate."
+      },
+      {
+        "rank": 4,
+        "form": "Creatine ethyl ester",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Partly degrades to creatinine during digestion",
+        "why": "Raises muscle creatine less than monohydrate, so you pay more for a weaker product."
+      }
+    ],
+    "typical_dosage": {
+      "range": "3–5 g daily. Optional loading phase: about 0.3 g/kg per day (roughly 20 g), split into 4 doses, for 5–7 days.",
+      "food": "With or without food",
+      "timing_notes": "Consistency matters far more than time of day. Loading fills muscle in about a week; 3 g daily reaches a similar level in about 4 weeks.",
+      "schedule": [{ "slot": "With Meals", "dose": "3–5 g", "note": "Any meal works. Take it on rest days too." }]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Early weight gain, mostly water held in muscle",
+        "Bloating or loose stools, mainly with large single doses during loading",
+        "A small rise in blood creatinine, which a 2025 meta-analysis attributed to creatine turnover rather than kidney damage"
+      ],
+      "upper_limit": "No official upper limit. The ISSN reports good tolerance in healthy people at up to 30 g per day for 5 years.",
+      "interactions": [
+        {
+          "with": "Caffeine",
+          "level": "note",
+          "effect": "Some studies suggest that high caffeine intake blunts creatine's benefit during loading, but the evidence is weak. The combination may also upset the stomach.",
+          "matches_ids": ["caffeine"],
+          "matches_tags": []
+        },
+        {
+          "with": "Medicines that can harm the kidneys (such as regular NSAIDs)",
+          "level": "caution",
+          "effect": "Creatine raises creatinine, which can confuse kidney monitoring. Tell your clinician before a blood test.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": ["People with kidney disease, unless a clinician agrees", "Anyone pregnant or breastfeeding, unless a clinician agrees, because human data are limited"],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "Label lists creatine monohydrate as the only active ingredient, with grams per serving",
+      "Third-party tested (NSF Certified for Sport or Informed Sport if you compete)",
+      "Certificate of analysis available, covering creatinine, dicyandiamide and heavy metals",
+      "Creapure or another named source is a plus, not a requirement",
+      "No proprietary blend hiding the creatine dose"
+    ],
+    "references": [
+      { "id": "kreider-2017", "citation": "Kreider RB, et al. ISSN position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr. 2017;14:18.", "url": "https://pubmed.ncbi.nlm.nih.gov/28615996/" },
+      { "id": "wang-2024", "citation": "Wang Z, et al. Effects of creatine supplementation and resistance training on muscle strength gains in adults <50 years of age. Nutrients. 2024;16(21):3665.", "url": "https://pubmed.ncbi.nlm.nih.gov/39519498/" },
+      { "id": "hultman-1996", "citation": "Hultman E, et al. Muscle creatine loading in men. J Appl Physiol. 1996;81(1):232–237.", "url": "https://pubmed.ncbi.nlm.nih.gov/8828669/" },
+      { "id": "prokopidis-2023", "citation": "Prokopidis K, et al. Effects of creatine supplementation on memory in healthy individuals. Nutr Rev. 2023;81(4).", "url": "https://pubmed.ncbi.nlm.nih.gov/35984306/" },
+      { "id": "efsa-2024", "citation": "EFSA NDA Panel. Creatine and improvement in cognitive function: evaluation of a health claim. EFSA Journal. 2024;22(11):e9100.", "url": "https://doi.org/10.2903/j.efsa.2024.9100" },
+      { "id": "kreider-2022", "citation": "Kreider RB, Jäger R, Purpura M. Bioavailability, efficacy, safety, and regulatory status of creatine and related compounds. Nutrients. 2022;14(5):1035.", "url": "https://mdpi.com/2072-6643/14/5/1035" },
+      { "id": "kidney-2025", "citation": "Kabiri Naeini, et al. Effect of creatine supplementation on kidney function: a systematic review and meta-analysis. BMC Nephrol. 2025.", "url": "https://pubmed.ncbi.nlm.nih.gov/41199218/" },
+      { "id": "trexler-2015", "citation": "Trexler ET, Smith-Ryan AE. Creatine and caffeine: considerations for concurrent supplementation. Int J Sport Nutr Exerc Metab. 2015;25(6):607–623.", "url": "https://pubmed.ncbi.nlm.nih.gov/26219105/" }
+    ]
+  }
+]
