@@ -16,8 +16,8 @@ npm run build          # typecheck, validate data, then build to dist/
 
 - [x] **Phase 1:** app shell, schema, filters, compare, stack builder, two sample entries
 - [ ] **Phase 2:** researched entries, one aisle at a time
-  - [ ] `muscle`: creatine, whey, casein, plant protein, EAA, BCAA and HMB done; betaine, phosphatidic acid, ecdysteroids and others to do
-  - [ ] `endurance`, `health`, `vitamins`, `cognitive`, `mood`
+  - [x] `muscle`: creatine, whey, casein, plant protein, EAA, BCAA, HMB, betaine, phosphatidic acid, ecdysteroids, tongkat ali and fenugreek done
+  - [ ] `health` (collagen done), `endurance`, `vitamins`, `cognitive`, `mood`
 
 ## Layout
 

@@ -1578,5 +1578,1019 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/39699070/"
       }
     ]
+  },
+  {
+    "id": "betaine-anhydrous",
+    "name": "Betaine Anhydrous",
+    "aliases": [
+      "Trimethylglycine",
+      "TMG",
+      "Glycine betaine"
+    ],
+    "categories": [
+      "muscle",
+      "health"
+    ],
+    "primary_tags": [
+      "Muscle Building",
+      "Cell Volumizer",
+      "Heart Health"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Lower-body strength",
+        "finding": "A 2024 meta-analysis of 17 studies (317 people) found that taking betaine for at least 7 days improved maximal strength by a small to moderate amount (SMD 0.47), mainly in the lower body. It found no significant gain in upper-body strength, sprint power or muscular endurance.",
+        "strength": "Moderate",
+        "refs": [
+          "zawieja-2024"
+        ]
+      },
+      {
+        "use": "Lowering homocysteine",
+        "finding": "A 2022 meta-analysis found that betaine lowered homocysteine by about 1.3 µmol/L. This is a change in a blood marker; it does not show fewer heart attacks or strokes.",
+        "strength": "Moderate",
+        "refs": [
+          "ashtary-2022"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Losing fat while lifting",
+        "reality": "In one 8-week trial, untrained college women on betaine lost more fat (2.0 kg vs 0.8 kg) but gained no extra strength or muscle. A 14-week trial in youth soccer players found no change in body fat.",
+        "refs": [
+          "cholewa-2018",
+          "nobari-2021"
+        ]
+      },
+      {
+        "use": "Raising testosterone",
+        "reality": "Testosterone rose in a trial of youth soccer players. That is thin evidence for adults, and lean mass did not improve in the same trial.",
+        "refs": [
+          "nobari-2021"
+        ]
+      },
+      {
+        "use": "Better endurance performance",
+        "reality": "A 2025 systematic review found only five studies with inconsistent results, all at high risk of bias.",
+        "refs": [
+          "perreras-2025"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Betaine helps cells hold water under stress and donates methyl groups, small chemical tags the body uses to recycle homocysteine and make creatine. It may help you produce a little more force, especially with your legs.",
+      "physiology": "As an organic osmolyte, betaine is taken up by cells to protect volume and protein structure. In the liver, betaine-homocysteine methyltransferase uses it to turn homocysteine into methionine, which feeds the methylation reactions needed for creatine synthesis. Which of these explains the strength effect is unknown.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No direct effect on blood vessels is established, and blood pressure did not change in pooled trials."
+      },
+      "pathways": [
+        {
+          "pathway": "Cell hydration",
+          "effect": "Acts as an osmolyte that helps cells keep their water and volume."
+        },
+        {
+          "pathway": "Methylation",
+          "effect": "Donates a methyl group to recycle homocysteine into methionine."
+        },
+        {
+          "pathway": "ATP & phosphocreatine buffering",
+          "effect": "May support creatine production indirectly by supplying methyl groups."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Betaine anhydrous (TMG) powder",
+        "rating": "Top-Tier",
+        "bioavailability": "High; blood levels rise several-fold with daily use",
+        "why": "The form used in the strength trials. Powder makes a full 2.5 g dose cheap and easy.",
+        "refs": [
+          "machek-2022",
+          "zawieja-2024"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Betaine anhydrous capsules",
+        "rating": "Good",
+        "bioavailability": "Same compound as the powder",
+        "why": "Equally valid, but a full dose often takes several capsules.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Food sources (wheat bran, spinach, beets)",
+        "rating": "Situational",
+        "bioavailability": "Well absorbed, in smaller amounts",
+        "why": "Good foods, but reaching trial doses every day from diet alone takes planning.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Betaine hydrochloride (betaine HCl)",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Absorbed, but delivers acid along with the betaine",
+        "why": "Sold as a stomach-acid product, not for performance. Gram-level doses would add a large acid load.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "2.5 g per day, often split into two doses of 1.25 g. Staying under 4 g per day avoids the cholesterol rise seen at higher doses.",
+      "food": "With or without food",
+      "timing_notes": "Take it daily. The strength benefit was seen after at least a week of use, not from single doses.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "2.5 g",
+          "note": "Take it all at once or split it across two meals."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Raised total cholesterol by about 14 mg/dL and LDL by about 10 mg/dL in pooled trials, mostly at 4 g per day or more",
+        "Stomach upset or loose stools at higher doses"
+      ],
+      "upper_limit": "EFSA considers 6 mg/kg per day (about 400 mg for an adult) safe on top of the diet, a cautious limit well below the 2.5 g used for performance. It noted cholesterol rises at 4 g per day in overweight people with metabolic syndrome.",
+      "interactions": [
+        {
+          "with": "Cholesterol-lowering medicines",
+          "level": "caution",
+          "effect": "Higher doses can raise LDL cholesterol, working against treatment.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Other methyl donors",
+          "level": "note",
+          "effect": "Choline, folate and vitamin B12 work on the same homocysteine pathway, so benefits may overlap.",
+          "matches_ids": [
+            "choline",
+            "alpha-gpc",
+            "citicoline"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with high LDL cholesterol, unless they monitor it",
+        "Anyone pregnant or breastfeeding, because safety data are lacking",
+        "People with homocystinuria, who need prescription betaine and medical monitoring instead"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "Label says betaine anhydrous or trimethylglycine, not betaine HCl",
+      "2.5 g per day at the labelled serving",
+      "Dose stated separately, not hidden in a pre-workout blend",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "zawieja-2024",
+        "citation": "Zawieja E, et al. Effects of chronic betaine supplementation on exercise performance: systematic review and meta-analysis. J Sports Sci. 2024;42(22):2131–2144.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39514262/"
+      },
+      {
+        "id": "ashtary-2022",
+        "citation": "Ashtary-Larky D, et al. Effects of betaine supplementation on cardiovascular markers: a systematic review and meta-analysis. Crit Rev Food Sci Nutr. 2022;62(23):6516–6533.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33764214/"
+      },
+      {
+        "id": "cholewa-2018",
+        "citation": "Cholewa JM, et al. The effects of chronic betaine supplementation on body composition and performance in collegiate females: a double-blind, randomized, placebo controlled trial. J Int Soc Sports Nutr. 2018;15(1):37.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30064450/"
+      },
+      {
+        "id": "nobari-2021",
+        "citation": "Nobari H, et al. The effects of 14-week betaine supplementation on endocrine markers, body composition and anthropometrics in professional youth soccer players. J Int Soc Sports Nutr. 2021;18(1):20.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33663545/"
+      },
+      {
+        "id": "perreras-2025",
+        "citation": "Perreras MSL, Kim J. Effects of betaine supplementation on endurance exercise performance: a systematic review. Phys Act Nutr. 2025;29(2):1–10.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40765066/"
+      },
+      {
+        "id": "machek-2022",
+        "citation": "Machek SB, et al. Human serum betaine and associated biomarker concentrations following a 14 day supplemental betaine loading protocol and during a 28 day washout period. Nutrients. 2022;14(3):498.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35276860/"
+      },
+      {
+        "id": "efsa-2017",
+        "citation": "EFSA Panel on Dietetic Products, Nutrition and Allergies. Safety of betaine as a novel food pursuant to Regulation (EC) No 258/97. EFSA J. 2017;15(11):e05057.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32625349/"
+      }
+    ]
+  },
+  {
+    "id": "phosphatidic-acid",
+    "name": "Phosphatidic Acid",
+    "aliases": [
+      "PA",
+      "Soy-derived phosphatidic acid",
+      "S-PA",
+      "Mediator"
+    ],
+    "categories": [
+      "muscle"
+    ],
+    "primary_tags": [
+      "Muscle Building"
+    ],
+    "evidence_tier": "Tier C (Preliminary/Anecdotal)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Extra muscle and strength from lifting",
+        "finding": "Results conflict. One 8-week trial of 750 mg per day in 28 trained men found 2.4 kg more lean mass and stronger legs than placebo. Three other small trials (250–750 mg per day) found no statistically significant advantage.",
+        "strength": "Limited",
+        "refs": [
+          "joy-2014",
+          "hoffman-2012",
+          "andre-2016",
+          "gonzalez-2017"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Works like a stronger form of leucine",
+        "reality": "It switches on mTOR in cell studies, but that has not reliably meant more muscle in people. In older men, a dose after exercise blunted the normal muscle-building response.",
+        "refs": [
+          "joy-2014",
+          "smeuninx-2019"
+        ]
+      },
+      {
+        "use": "Proof from branded blends",
+        "reality": "The blend that beat placebo in an 18-man trial also contained leucine, HMB and vitamin D3, so the result cannot be credited to phosphatidic acid.",
+        "refs": [
+          "escalante-2016"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Phosphatidic acid is a fat your muscles make when you lift. It helps switch on mTOR, the signal that starts muscle building. Swallowing more of it is supposed to strengthen that signal, but human trials disagree on whether it works.",
+      "physiology": "Mechanical loading raises phosphatidic acid inside muscle, where it binds the FRB domain of mTOR and helps activate mTORC1. Oral phosphatidic acid may act partly outside the cell after conversion to lysophosphatidic acid.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No known direct effect on blood vessels."
+      },
+      "pathways": [
+        {
+          "pathway": "mTOR signaling",
+          "effect": "Binds and helps activate mTORC1 in cell studies."
+        },
+        {
+          "pathway": "Cell membrane integrity",
+          "effect": "Is a building block for other membrane phospholipids."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Soy-derived phosphatidic acid, 750 mg",
+        "rating": "Good",
+        "bioavailability": "Absorbed; blood levels rise about 3 hours after a dose",
+        "why": "The source and dose behind the one clearly positive trial. In cells it activated mTOR signaling about three times as much as the egg form.",
+        "refs": [
+          "joy-2014",
+          "smeuninx-2019"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Egg-derived phosphatidic acid",
+        "rating": "Situational",
+        "bioavailability": "Not established",
+        "why": "A weaker signal in cells, with no direct muscle trials found.",
+        "refs": [
+          "joy-2014"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Lecithin or phosphatidylserine as a substitute",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Absorbed, but not the same compound",
+        "why": "Neither has been shown to match phosphatidic acid for muscle growth.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Muscle blends with an undisclosed amount",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Unknown",
+        "why": "You cannot tell whether they contain a trial-level dose.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "750 mg per day is the most studied dose. It is not reliably effective.",
+      "food": "With or without food",
+      "timing_notes": "Trials ran for 8 weeks. Dosing schedules differed, and no timing has proved best.",
+      "schedule": [
+        {
+          "slot": "Pre-Workout",
+          "dose": "750 mg",
+          "note": "On rest days, take it in the morning."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "No consistent side effects in small 8-week trials",
+        "Occasional stomach upset is possible"
+      ],
+      "upper_limit": "No official upper limit. No long-term safety data were found; trials lasted 8 weeks.",
+      "interactions": [
+        {
+          "with": "Rapamycin (sirolimus) and related medicines",
+          "level": "avoid",
+          "effect": "These medicines work by blocking mTOR, the same pathway this supplement is meant to activate.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Whey protein",
+          "level": "note",
+          "effect": "In rats, adding it to whey gave less muscle protein synthesis than whey alone. This has not been confirmed in people.",
+          "matches_ids": [
+            "whey-protein"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with a soy allergy, unless the product is soy-free",
+        "People being treated for cancer, unless their care team agrees, because mTOR also drives cell growth",
+        "Older adults hoping to prevent muscle loss, given the blunted response in one study",
+        "Anyone pregnant or breastfeeding, because safety data are lacking"
+      ],
+      "cycling": "No evidence for or against cycling. If you try it, judge the results after 8 weeks."
+    },
+    "quality_checklist": [
+      "States milligrams of phosphatidic acid, not total phospholipids or lecithin",
+      "750 mg per day at the labelled serving",
+      "Names the source (soy or egg)",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "joy-2014",
+        "citation": "Joy JM, et al. Phosphatidic acid enhances mTOR signaling and resistance exercise induced hypertrophy. Nutr Metab (Lond). 2014;11:29.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24959196/"
+      },
+      {
+        "id": "hoffman-2012",
+        "citation": "Hoffman JR, et al. Efficacy of phosphatidic acid ingestion on lean body mass, muscle thickness and strength gains in resistance-trained men. J Int Soc Sports Nutr. 2012;9(1):47.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23035701/"
+      },
+      {
+        "id": "andre-2016",
+        "citation": "Andre TL, et al. Eight weeks of phosphatidic acid supplementation in conjunction with resistance training does not differentially affect body composition and muscle strength in resistance-trained men. J Sports Sci Med. 2016;15(3):532–539.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27803633/"
+      },
+      {
+        "id": "gonzalez-2017",
+        "citation": "Gonzalez AM, et al. Effects of phosphatidic acid supplementation on muscle thickness and strength in resistance-trained men. Appl Physiol Nutr Metab. 2017;42(4):443–448.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28177725/"
+      },
+      {
+        "id": "escalante-2016",
+        "citation": "Escalante G, et al. The effects of phosphatidic acid supplementation on strength, body composition, muscular endurance, power, agility, and vertical jump in resistance trained men. J Int Soc Sports Nutr. 2016;13:24.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27274715/"
+      },
+      {
+        "id": "smeuninx-2019",
+        "citation": "Smeuninx B, et al. The effect of acute oral phosphatidic acid ingestion on myofibrillar protein synthesis and intracellular signaling in older males. Clin Nutr. 2019;38(3):1423–1432.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29970319/"
+      },
+      {
+        "id": "mobley-2015",
+        "citation": "Mobley CB, et al. Effects of oral phosphatidic acid feeding with or without whey protein on muscle protein synthesis and anabolic signaling in rodent skeletal muscle. J Int Soc Sports Nutr. 2015;12:32.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26279644/"
+      },
+      {
+        "id": "bond-2017",
+        "citation": "Bond P. Phosphatidic acid: biosynthesis, pharmacokinetics, mechanisms of action and effect on strength and body composition in resistance-trained individuals. Nutr Metab (Lond). 2017;14:12.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28184235/"
+      }
+    ]
+  },
+  {
+    "id": "ecdysteroids",
+    "name": "Ecdysteroids",
+    "aliases": [
+      "Ecdysterone",
+      "Beta-ecdysterone",
+      "20-hydroxyecdysone",
+      "20E",
+      "Turkesterone",
+      "Ajuga turkestanica",
+      "Cyanotis arachnoidea"
+    ],
+    "categories": [
+      "muscle"
+    ],
+    "primary_tags": [
+      "Muscle Building"
+    ],
+    "evidence_tier": "Tier C (Preliminary/Anecdotal)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Muscle and strength gains in young men who lift",
+        "finding": "Trials conflict. A 10-week study of 46 young men found more muscle and a better bench press with ecdysterone. An 8-week study that gave trained men 200 mg per day found no benefit for strength, body composition or hormones.",
+        "strength": "Limited",
+        "refs": [
+          "isenmann-2019",
+          "wilborn-2006"
+        ]
+      },
+      {
+        "use": "Walking speed in older adults with muscle loss",
+        "finding": "In a phase 2 trial of 233 people aged 65 and over, 350 mg of purified 20-hydroxyecdysone twice daily did not significantly improve walking speed in the main analysis. It did among those who followed the study plan. The pandemic cut the data short.",
+        "strength": "Limited",
+        "refs": [
+          "fielding-2025"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Turkesterone builds muscle like a mild steroid",
+        "reality": "We found no published trial showing that turkesterone builds muscle in people. In 11 men, single doses did not significantly change IGF-1 or metabolic rate.",
+        "refs": [
+          "harris-2024"
+        ]
+      },
+      {
+        "use": "Spinach or quinoa as a natural source",
+        "reality": "Large servings of quinoa and spinach delivered little: only about 2–3% was recovered in urine, which suggests poor bioavailability.",
+        "refs": [
+          "isenmann-2024"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Ecdysteroids are hormones that insects use to molt and that some plants make. In lab studies they enlarge muscle cells without acting like testosterone. Human evidence is thin, and many products contain far less than their label says.",
+      "physiology": "20-hydroxyecdysone is proposed to act through estrogen receptor beta and the Mas receptor rather than the androgen receptor. It enlarges cultured muscle cells and raises their IGF-1 expression. It clears quickly, with a half-life of roughly 2 to 5 hours.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No clinically relevant blood vessel effect is established."
+      },
+      "pathways": [
+        {
+          "pathway": "Hormonal signaling",
+          "effect": "Proposed to activate estrogen receptor beta, not the androgen receptor."
+        },
+        {
+          "pathway": "mTOR signaling",
+          "effect": "May promote muscle protein building downstream of its receptors; mostly cell and animal data."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Ecdysterone (20-hydroxyecdysone) with a lab-verified dose",
+        "rating": "Situational",
+        "bioavailability": "Low to modest; half-life about 2.4–4.9 hours",
+        "why": "The only ecdysteroid with any positive human trial. Verification matters because independent tests keep finding underfilled products.",
+        "refs": [
+          "isenmann-2019",
+          "dioh-2023",
+          "ambrosio-2020"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Turkesterone or Ajuga turkestanica extract",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Not established in humans",
+        "why": "More hype than data: no published trial shows muscle gains, and content varies widely between products.",
+        "refs": [
+          "harris-2024",
+          "todorova-2026"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Extracts claiming 80–95% ecdysterone without a lab report",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Unknown",
+        "why": "In a 2026 analysis, several contained far less than declared, some with none detectable.",
+        "refs": [
+          "todorova-2026"
+        ]
+      },
+      {
+        "rank": 4,
+        "form": "Spinach or quinoa as a dose source",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Very low",
+        "why": "Healthy foods, but poor sources of ecdysterone.",
+        "refs": [
+          "isenmann-2024"
+        ]
+      }
+    ],
+    "typical_dosage": {
+      "range": "No effective dose is established. Trials have used 200 mg per day with no benefit and up to 700 mg per day of a purified drug candidate.",
+      "food": "With food",
+      "timing_notes": "Trials lasted 8 to 10 weeks in lifters. Splitting the dose makes sense given the short half-life, but this is untested.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "No proven dose",
+          "note": "If you use it, follow the label and split it across two meals."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Well tolerated in trials, with side effects similar to placebo",
+        "Long-term safety is unknown"
+      ],
+      "upper_limit": "No official upper limit. Healthy adults tolerated up to 450 mg twice daily of a purified form for 14 days.",
+      "interactions": [
+        {
+          "with": "Anti-doping rules",
+          "level": "caution",
+          "effect": "Ecdysterone was added to the World Anti-Doping Agency monitoring list in 2020, and researchers have called for a ban. Tested athletes should check the current rules.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Hormone therapy and hormone-blocking medicines",
+          "level": "caution",
+          "effect": "It may act on estrogen receptors, and interactions have not been studied.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "Drug-tested athletes",
+        "People with a history of a hormone-sensitive cancer",
+        "Anyone under 18",
+        "Anyone pregnant or breastfeeding, because safety data are lacking"
+      ],
+      "cycling": "No evidence for or against cycling. Trials did not run beyond 10 weeks in lifters."
+    },
+    "quality_checklist": [
+      "A recent independent lab report for the exact batch showing ecdysterone content",
+      "States milligrams of ecdysterone, not just extract weight or a percentage",
+      "Tested for anabolic steroid contamination",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "isenmann-2019",
+        "citation": "Isenmann E, et al. Ecdysteroids as non-conventional anabolic agent: performance enhancement by ecdysterone supplementation in humans. Arch Toxicol. 2019;93(7):1807–1816.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31123801/"
+      },
+      {
+        "id": "wilborn-2006",
+        "citation": "Wilborn CD, et al. Effects of methoxyisoflavone, ecdysterone, and sulfo-polysaccharide supplementation on training adaptations in resistance-trained males. J Int Soc Sports Nutr. 2006;3:19–27.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18500969/"
+      },
+      {
+        "id": "fielding-2025",
+        "citation": "Fielding RA, et al. BIO101 in sarcopenic seniors at risk of mobility disability: results of a double-blind randomised interventional phase 2b trial. J Cachexia Sarcopenia Muscle. 2025;16(2):e13750.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40026058/"
+      },
+      {
+        "id": "dioh-2023",
+        "citation": "Dioh W, et al. A phase 1 study for safety and pharmacokinetics of BIO101 (20-hydroxyecdysone) in healthy young and older adults. J Cachexia Sarcopenia Muscle. 2023;14(3):1259–1273.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37057316/"
+      },
+      {
+        "id": "harris-2024",
+        "citation": "Harris DR, et al. The effects of multiple acute turkesterone doses on indirect measures of hypertrophy and metabolic measures: a preliminary investigation. Muscles. 2024;3(4):364–375.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40757520/"
+      },
+      {
+        "id": "ambrosio-2020",
+        "citation": "Ambrosio G, et al. How reliable is dietary supplement labelling? Experiences from the analysis of ecdysterone supplements. J Pharm Biomed Anal. 2020;177:112877.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31568967/"
+      },
+      {
+        "id": "todorova-2026",
+        "citation": "Todorova V, et al. Simultaneous LC-MS profiling of bioactive ecdysteroids in nutrient-dense plant sources and dietary supplements. Molecules. 2026;31(7):1090.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41976134/"
+      },
+      {
+        "id": "isenmann-2024",
+        "citation": "Isenmann E, et al. Quinoa as phytopharmaceutical? Urinary elimination of ecdysterone after consumption of quinoa alone and in combination with spinach. Arch Pharm (Weinheim). 2024;357(6):e2300689.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38400693/"
+      }
+    ]
+  },
+  {
+    "id": "tongkat-ali",
+    "name": "Tongkat Ali",
+    "aliases": [
+      "Eurycoma longifolia",
+      "Longjack",
+      "Malaysian ginseng",
+      "Pasak bumi"
+    ],
+    "categories": [
+      "muscle"
+    ],
+    "primary_tags": [
+      "Muscle Building"
+    ],
+    "evidence_tier": "Tier C (Preliminary/Anecdotal)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Raising low testosterone",
+        "finding": "A 2022 meta-analysis of 5 small trials found higher total testosterone, including in men with low levels. In the largest single trial here, 105 men aged 50 to 70 with low testosterone, 200 mg per day raised total but not free testosterone compared with placebo.",
+        "strength": "Limited",
+        "refs": [
+          "leisegang-2022",
+          "chinnappan-2021"
+        ]
+      },
+      {
+        "use": "Less fatigue and fewer aging symptoms in older men",
+        "finding": "In the same 12-week trial, fatigue and aging-male symptom scores improved more than with placebo. The product tested was a branded extract.",
+        "strength": "Limited",
+        "refs": [
+          "chinnappan-2021"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Building muscle and strength in healthy lifters",
+        "reality": "We found no good trial showing this. In the 105-man trial, strength improved only against the men's own starting point. In rugby players, 7 days of use changed neither hormones, performance nor muscle damage.",
+        "refs": [
+          "chinnappan-2021",
+          "zakaria-2023"
+        ]
+      },
+      {
+        "use": "Treating erectile dysfunction",
+        "reality": "A meta-analysis of 2 trials (139 men) found no significant improvement overall, though men with worse starting scores improved a little.",
+        "refs": [
+          "kotirum-2015"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Tongkat ali is a Southeast Asian root. It may nudge testosterone up in men whose levels are low, but that has not been shown to build muscle. European regulators could not confirm that it is safe.",
+      "physiology": "Eurycomanone and related quassinoids are thought to increase testosterone production in the testes, possibly by reducing its conversion to estrogen. This is based mainly on animal and cell work. SHBG did not change in the 105-man trial.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No direct effect on blood vessels is established in humans."
+      },
+      "pathways": [
+        {
+          "pathway": "Hormonal signaling",
+          "effect": "May modestly raise total testosterone, mainly when it starts low."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Standardized water extract of the root (such as Physta)",
+        "rating": "Situational",
+        "bioavailability": "Not well characterized in humans",
+        "why": "The type used in the better trials, at 100–200 mg per day. It is also the type for which EFSA could not establish safety.",
+        "refs": [
+          "chinnappan-2021",
+          "efsa-2021"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Extracts sold by ratio (100:1, 200:1)",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Unknown",
+        "why": "A ratio does not tell you how much active compound is in the capsule.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Raw root powder, coffees and \"male enhancement\" blends",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Unknown",
+        "why": "Doses are unclear, and products sold for sexual enhancement are a known risk for hidden drug ingredients.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "100–200 mg per day of a standardized water extract was used in trials. This is a studied dose, not a confirmed safe one.",
+      "food": "With or without food",
+      "timing_notes": "Trials ran for 12 weeks. Have a blood test before and after if low testosterone is the reason.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "200 mg",
+          "note": "Trial dose of a standardized extract. Read the safety section first."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Generally tolerated in 12-week trials",
+        "Restlessness or trouble sleeping reported by some users"
+      ],
+      "upper_limit": "No safe level is established. In 2021 EFSA concluded that a standardized root extract has the potential to damage DNA, especially in the stomach and upper gut, and that its safety was not established under any condition of use.",
+      "interactions": [
+        {
+          "with": "Testosterone or other hormone therapy",
+          "level": "avoid",
+          "effect": "It may shift hormone levels and confuse the monitoring of your treatment.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Diabetes medicines",
+          "level": "caution",
+          "effect": "It may lower blood sugar, based mainly on animal data.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Other testosterone boosters",
+          "level": "caution",
+          "effect": "Combining them adds unknowns without proven extra benefit.",
+          "matches_ids": [
+            "fenugreek"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with, or at high risk of, prostate or breast cancer",
+        "People with stomach or upper gut disease, given the EFSA concern",
+        "Anyone who is pregnant, breastfeeding or trying to conceive",
+        "Anyone under 18"
+      ],
+      "cycling": "No cycling plan has been tested. Trials lasted up to 6 months."
+    },
+    "quality_checklist": [
+      "Standardized water extract with eurycomanone content stated",
+      "Batch report covering lead, mercury and other heavy metals",
+      "Screened for hidden drugs such as sildenafil",
+      "Dose given in milligrams of extract, not just a ratio"
+    ],
+    "references": [
+      {
+        "id": "leisegang-2022",
+        "citation": "Leisegang K, et al. Eurycoma longifolia (Jack) improves serum total testosterone in men: a systematic review and meta-analysis of clinical trials. Medicina (Kaunas). 2022;58(8):1047.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36013514/"
+      },
+      {
+        "id": "chinnappan-2021",
+        "citation": "Chinnappan SM, et al. Effect of Eurycoma longifolia standardised aqueous root extract–Physta on testosterone levels and quality of life in ageing male subjects: a randomised, double-blind, placebo-controlled multicentre study. Food Nutr Res. 2021;65.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34262417/"
+      },
+      {
+        "id": "zakaria-2023",
+        "citation": "Zakaria AZ, et al. Effects of Eurycoma longifolia Jack supplementation on eccentric leg press exercise-induced muscle damage in rugby players. Biol Sport. 2023;40(3):691–697.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37398958/"
+      },
+      {
+        "id": "kotirum-2015",
+        "citation": "Kotirum S, et al. Efficacy of Tongkat Ali (Eurycoma longifolia) on erectile function improvement: systematic review and meta-analysis of randomized controlled trials. Complement Ther Med. 2015;23(5):693–698.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26365449/"
+      },
+      {
+        "id": "leitao-2021",
+        "citation": "Leitão AE, et al. A 6-month, double-blind, placebo-controlled, randomized trial to evaluate the effect of Eurycoma longifolia (Tongkat Ali) and concurrent training on erectile function and testosterone levels in androgen deficiency of aging males (ADAM). Maturitas. 2021;145:78–85.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33541567/"
+      },
+      {
+        "id": "efsa-2021",
+        "citation": "EFSA Panel on Nutrition, Novel Foods and Food Allergens. Safety of Eurycoma longifolia (Tongkat Ali) root extract as a novel food pursuant to Regulation (EU) 2015/2283. EFSA J. 2021;19(12):e06937.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34987621/"
+      }
+    ]
+  },
+  {
+    "id": "fenugreek",
+    "name": "Fenugreek",
+    "aliases": [
+      "Trigonella foenum-graecum",
+      "Methi",
+      "Testofen",
+      "Libifem",
+      "Fenu-FG"
+    ],
+    "categories": [
+      "muscle",
+      "health"
+    ],
+    "primary_tags": [
+      "Muscle Building",
+      "Glucose Lowering"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Lowering blood sugar",
+        "finding": "A 2025 meta-analysis of 26 trials found lower fasting glucose (about 17 mg/dL) and HbA1c (0.63 points). Results varied a lot, and the authors called for better trials.",
+        "strength": "Moderate",
+        "refs": [
+          "chehregosha-2025"
+        ]
+      },
+      {
+        "use": "Body composition with training",
+        "finding": "In 8-week trials alongside lifting, men taking 600 mg per day of an extract lost more body fat but were not stronger. Women taking 600 mg gained more lean mass and leg press strength than with placebo. These were small trials of branded extracts.",
+        "strength": "Limited",
+        "refs": [
+          "wankhede-2016",
+          "rao-2023"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Boosting testosterone",
+        "reality": "A 2026 meta-analysis found a small rise in total testosterone (SMD 0.25), no reliable change in free testosterone, and very low certainty. The authors said the evidence does not support testosterone-boosting claims.",
+        "refs": [
+          "yang-2026"
+        ]
+      },
+      {
+        "use": "Replacing the carbs taken with creatine",
+        "reality": "One small study found that creatine plus fenugreek worked about as well as creatine plus 70 g of sugar for training gains. Creatine works without either.",
+        "refs": [
+          "taylor-2011"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Fenugreek is a spice seed. Its fiber slows sugar absorption, which lowers blood sugar after meals. The testosterone claims on many labels are much weaker than they sound.",
+      "physiology": "Galactomannan fiber thickens gut contents and slows glucose uptake, while the amino acid 4-hydroxyisoleucine may increase insulin release. Its saponins are proposed to affect androgen metabolism, but free testosterone does not reliably change in trials.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No direct effect on blood vessels is established at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Glucose & AMPK signaling",
+          "effect": "Slows glucose absorption and may increase insulin release."
+        },
+        {
+          "pathway": "Hormonal signaling",
+          "effect": "May slightly raise total testosterone; free testosterone does not reliably change."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Standardized seed extract, 600 mg per day (for training)",
+        "rating": "Good",
+        "bioavailability": "Not well characterized; dose matches trials",
+        "why": "The type and dose used in the training studies. Results from one branded extract may not carry over to another.",
+        "refs": [
+          "wankhede-2016",
+          "rao-2023"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Ground or defatted seed powder (for blood sugar)",
+        "rating": "Good",
+        "bioavailability": "Works mainly in the gut, so absorption matters less",
+        "why": "Keeps the fiber that slows sugar absorption. Doses are several grams with meals.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Fenugreek tea",
+        "rating": "Situational",
+        "bioavailability": "Low; little fiber gets into the water",
+        "why": "Pleasant, but not a match for trial doses.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "\"Test booster\" blends with an undisclosed dose",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Unknown",
+        "why": "You cannot tell whether they reach the 600 mg used in trials.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "600 mg per day of a standardized extract for training. For blood sugar, trials mostly used several grams of seed powder per day.",
+      "food": "With food",
+      "timing_notes": "Training trials ran for 8 weeks. For blood sugar, take it with your main meals.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "300 mg twice daily",
+          "note": "Standardized extract, with two different meals."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Mild stomach upset, gas or loose stools",
+        "Sweat and urine may smell like maple syrup",
+        "Low blood sugar, mainly alongside diabetes medicines",
+        "Allergic reactions, including in people with peanut allergy"
+      ],
+      "upper_limit": "No official upper limit. A 2026 review of 60 articles found mostly mild side effects.",
+      "interactions": [
+        {
+          "with": "Diabetes medicines and insulin",
+          "level": "caution",
+          "effect": "It lowers blood sugar on its own, so the combination can drop it too far. Monitor and ask your prescriber.",
+          "matches_ids": [],
+          "matches_tags": [
+            "Glucose Lowering"
+          ]
+        },
+        {
+          "with": "Warfarin",
+          "level": "caution",
+          "effect": "One patient's INR rose twice while taking fenugreek with another herb, boldo. Do not combine without INR checks.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Other testosterone boosters",
+          "level": "caution",
+          "effect": "Combining them adds unknowns without proven extra benefit.",
+          "matches_ids": [
+            "tongkat-ali"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "Anyone pregnant, because supplement doses may stimulate the uterus",
+        "People allergic to peanut, chickpea or other legumes",
+        "People with a hormone-sensitive cancer, unless their care team agrees"
+      ],
+      "cycling": "No need to cycle is established. Training trials lasted 8 weeks."
+    },
+    "quality_checklist": [
+      "Names the extract and what it is standardized to",
+      "600 mg per day of extract at the labelled serving",
+      "Carries a legume or peanut cross-allergy warning",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "chehregosha-2025",
+        "citation": "Chehregosha F, et al. The effects of fenugreek (Trigonella foenum-graecum) seed on glycemic parameters: an updated systematic review and meta-analysis of randomized controlled trials. Avicenna J Phytomed. 2025;15(6):1677–1699.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41509111/"
+      },
+      {
+        "id": "yang-2026",
+        "citation": "Yang P, et al. Effects of oral fenugreek-derived preparations on testosterone-related outcomes in adult men: a systematic review and meta-analysis of randomized placebo-controlled trials. Front Nutr. 2026;13:1903508.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42688439/"
+      },
+      {
+        "id": "wankhede-2016",
+        "citation": "Wankhede S, et al. Beneficial effects of fenugreek glycoside supplementation in male subjects during resistance training: a randomized controlled pilot study. J Sport Health Sci. 2016;5(2):176–182.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30356905/"
+      },
+      {
+        "id": "rao-2023",
+        "citation": "Rao A, et al. Libifem (Trigonella foenum-graecum) in conjunction with exercise on muscle strength, power, endurance, and body composition in females aged between 25 and 45 years. Front Sports Act Living. 2023;5:1207013.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37637219/"
+      },
+      {
+        "id": "taylor-2011",
+        "citation": "Taylor L, et al. Effects of combined creatine plus fenugreek extract vs. creatine plus carbohydrate supplementation on resistance training adaptations. J Sports Sci Med. 2011;10(2):254–260.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24149869/"
+      },
+      {
+        "id": "amiri-2026",
+        "citation": "Amiri Ardekani E, et al. Exploring the adverse effects of fenugreek in humans: a scoping review. Iran J Med Sci. 2026;51(1):4–18.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41625343/"
+      },
+      {
+        "id": "lambert-2001",
+        "citation": "Lambert JP, Cormier J. Potential interaction between warfarin and boldo-fenugreek. Pharmacotherapy. 2001;21(4):509–512.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11310527/"
+      },
+      {
+        "id": "takei-2024",
+        "citation": "Takei M, et al. Fenugreek allergy caused by cross-reactivity with peanut: an in vitro analysis. J Allergy Clin Immunol Glob. 2024;3(3):100292.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39040656/"
+      }
+    ]
   }
 ]

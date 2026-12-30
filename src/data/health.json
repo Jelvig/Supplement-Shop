@@ -1,1 +1,223 @@
-[]
+[
+  {
+    "id": "collagen",
+    "name": "Collagen",
+    "aliases": [
+      "Collagen peptides",
+      "Hydrolyzed collagen",
+      "Collagen hydrolysate",
+      "Gelatin",
+      "UC-II"
+    ],
+    "categories": [
+      "health",
+      "muscle"
+    ],
+    "primary_tags": [
+      "Joint & Skin"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Thicker, stiffer tendons with heavy training",
+        "finding": "A 2026 review of 8 trials (257 people, nearly all men) found that 15–30 g with vitamin C, added to heavy training, increased tendon size and stiffness more than placebo. An earlier meta-analysis rated the tendon evidence as very low certainty.",
+        "strength": "Moderate",
+        "refs": [
+          "buchalski-2026",
+          "bischof-2024"
+        ]
+      },
+      {
+        "use": "Knee osteoarthritis pain and function",
+        "finding": "A 2025 meta-analysis of 11 trials (870 people) found better pain and function scores than placebo. An earlier review judged all four of its trials to be at high risk of bias.",
+        "strength": "Moderate",
+        "refs": [
+          "simental-2025",
+          "lin-2023"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Younger-looking skin",
+        "reality": "Pooled trials do show better skin hydration and elasticity. A 2025 meta-analysis of 23 trials found that the effect disappeared in high-quality studies and in those not funded by drug companies.",
+        "refs": [
+          "myung-2025",
+          "batool-2026"
+        ]
+      },
+      {
+        "use": "Building muscle as a main protein",
+        "reality": "Whey clearly wins. Over 10 weeks, untrained adults grew more muscle on whey than on collagen matched for leucine. In older women, whey raised muscle protein synthesis over several days and collagen did not.",
+        "refs": [
+          "jacinto-2022",
+          "oikawa-2020"
+        ]
+      },
+      {
+        "use": "Getting stronger",
+        "reality": "Reviews disagree. One found a very small gain (SMD 0.19) with low certainty, while the 2026 review found strong evidence of no added strength.",
+        "refs": [
+          "bischof-2024",
+          "buchalski-2026"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Collagen is the main protein in tendons, ligaments, skin and cartilage. Taken before loading a tendon, it supplies building blocks when that tissue is repairing itself. It is a poor protein for growing muscle.",
+      "physiology": "Digestion releases glycine, proline and hydroxyproline-containing peptides, which peak in blood about an hour after a dose. In a study of 8 men, 15 g of gelatin with vitamin C before rope skipping doubled a blood marker of collagen production. Vitamin C is required to stabilize new collagen. Collagen contains no tryptophan and little leucine.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels."
+      },
+      "pathways": [
+        {
+          "pathway": "Structural protein synthesis",
+          "effect": "Supplies the amino acids and peptides used to build tendon, cartilage and skin."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Hydrolyzed collagen peptides",
+        "rating": "Top-Tier",
+        "bioavailability": "High; absorbed as amino acids and small peptides",
+        "why": "Used in most trials, dissolves in cold drinks and has little taste. Bovine and marine sources both work.",
+        "refs": [
+          "bischof-2024",
+          "buchalski-2026"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Gelatin with vitamin C",
+        "rating": "Good",
+        "bioavailability": "High; amino acids peak about 1 hour after a dose",
+        "why": "The same protein, cheaper but it gels. Used in the study that doubled a collagen production marker.",
+        "refs": [
+          "shaw-2017"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Undenatured type II collagen (UC-II)",
+        "rating": "Situational",
+        "bioavailability": "Works through the immune system in the gut, not as a building block",
+        "why": "A different product for joints, taken at about 40 mg per day. It will not supply material for tendons or skin.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Bone broth, or collagen gummies and creams",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Unpredictable or too low a dose",
+        "why": "Broth varies widely, gummies rarely reach 10 g, and collagen in creams is too large to get through skin.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "15–30 g per day with at least 50 mg of vitamin C for tendons. Trials for knees and skin mostly used about 10 g per day or less.",
+      "food": "With or without food",
+      "timing_notes": "For tendons, take it about an hour before training that loads the tendon. Allow at least 3 months.",
+      "schedule": [
+        {
+          "slot": "Pre-Workout",
+          "dose": "15 g",
+          "note": "With at least 50 mg of vitamin C, about an hour before training."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Mild fullness, bloating or an unpleasant taste"
+      ],
+      "upper_limit": "No official upper limit. Trials have used up to 30 g per day.",
+      "interactions": [
+        {
+          "with": "Other protein powders",
+          "level": "note",
+          "effect": "Do not count collagen toward your muscle-building protein. It is low in leucine and has no tryptophan.",
+          "matches_ids": [],
+          "matches_tags": [
+            "Protein Source"
+          ]
+        },
+        {
+          "with": "Vitamin C",
+          "level": "note",
+          "effect": "A useful pairing: the body needs vitamin C to build collagen.",
+          "matches_ids": [
+            "vitamin-c"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People allergic to its source (fish, shellfish, beef, pork or egg)",
+        "People on a medically restricted protein diet",
+        "Vegetarians and vegans: true collagen comes from animals"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "Says \"hydrolyzed collagen\" or \"collagen peptides\" and gives grams per serving",
+      "Names the animal source",
+      "Batch testing for heavy metals. A 2025 analysis of marine collagen found every sample within EU limits, but levels varied by brand",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "buchalski-2026",
+        "citation": "Buchalski A, et al. Collagen supplementation on tendon-related structural and performance outcomes: a systematic review. J Funct Morphol Kinesiol. 2026;11(1):130.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41900537/"
+      },
+      {
+        "id": "bischof-2024",
+        "citation": "Bischof K, et al. Impact of collagen peptide supplementation in combination with long-term physical training on strength, musculotendinous remodeling, functional recovery, and body composition in healthy adults: a systematic review with meta-analysis. Sports Med. 2024;54(11):2865–2888.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39060741/"
+      },
+      {
+        "id": "simental-2025",
+        "citation": "Simental-Mendía M, et al. Effect of collagen supplementation on knee osteoarthritis: an updated systematic review and meta-analysis of randomised controlled trials. Clin Exp Rheumatol. 2025;43(1):126–134.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39212129/"
+      },
+      {
+        "id": "lin-2023",
+        "citation": "Lin CR, et al. Analgesic efficacy of collagen peptide in knee osteoarthritis: a meta-analysis of randomized controlled trials. J Orthop Surg Res. 2023;18(1):694.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37717022/"
+      },
+      {
+        "id": "myung-2025",
+        "citation": "Myung SK, Park Y. Effects of collagen supplements on skin aging: a systematic review and meta-analysis of randomized controlled trials. Am J Med. 2025;138(9):1264–1277.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40324552/"
+      },
+      {
+        "id": "batool-2026",
+        "citation": "Batool A, et al. Oral collagen peptides and skin rejuvenation: a systematic review and an updated meta-analysis of randomized controlled trials. J Cosmet Dermatol. 2026;25(7):e71041.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43047141/"
+      },
+      {
+        "id": "jacinto-2022",
+        "citation": "Jacinto JL, et al. Whey protein supplementation is superior to leucine-matched collagen peptides to increase muscle thickness during a 10-week resistance training program in untrained young adults. Int J Sport Nutr Exerc Metab. 2022;32(3):133–143.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35042187/"
+      },
+      {
+        "id": "oikawa-2020",
+        "citation": "Oikawa SY, et al. Whey protein but not collagen peptides stimulate acute and longer-term muscle protein synthesis with and without resistance exercise in healthy older women: a randomized controlled trial. Am J Clin Nutr. 2020;111(3):708–718.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31919527/"
+      },
+      {
+        "id": "shaw-2017",
+        "citation": "Shaw G, et al. Vitamin C-enriched gelatin supplementation before intermittent activity augments collagen synthesis. Am J Clin Nutr. 2017;105(1):136–143.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27852613/"
+      },
+      {
+        "id": "cammilleri-2025",
+        "citation": "Cammilleri G, et al. Toxic metals and metalloids in collagen supplements of fish and jellyfish origin: risk assessment for daily intake. Open Med (Wars). 2025;20(1):20251141.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40292256/"
+      }
+    ]
+  }
+]
