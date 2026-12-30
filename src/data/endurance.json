@@ -1013,7 +1013,9 @@
           "with": "Electrolyte products",
           "level": "caution",
           "effect": "Both add sodium. Count the total.",
-          "refs": [],
+          "refs": [
+            "inokuchi-2026"
+          ],
           "matches_ids": [
             "electrolytes"
           ],
@@ -1294,7 +1296,9 @@
           "with": "Sodium bicarbonate",
           "level": "caution",
           "effect": "Both add sodium. Count the total.",
-          "refs": [],
+          "refs": [
+            "inokuchi-2026"
+          ],
           "matches_ids": [
             "sodium-bicarbonate"
           ],
@@ -1384,6 +1388,11 @@
         "id": "mcduffee-2025",
         "citation": "McDuffee NS, et al. Unstable Lithium Levels in a Bodybuilder With Bipolar Disorder: The Impact of Sodium Intake and Anabolic Steroid Use. Prim Care Companion CNS Disord. 2025;27(6):25cr04028.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41380030/"
+      },
+      {
+        "id": "inokuchi-2026",
+        "citation": "Inokuchi R, et al. Severe metabolic alkalosis and hypernatremia induced by excessive sodium bicarbonate intake: a case report and literature review. Am J Emerg Med. 2026;103:45–49.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41650758/"
       }
     ]
   },
@@ -1560,7 +1569,7 @@
         {
           "with": "Lithium",
           "level": "caution",
-          "effect": "Taurine may affect how the kidneys clear lithium. Ask your prescriber.",
+          "effect": "No study of this pair was found. In theory, taurine may affect how the kidneys clear lithium. Ask your prescriber.",
           "refs": [],
           "matches_ids": [],
           "matches_tags": []
@@ -1802,16 +1811,21 @@
         {
           "with": "Diabetes medicines",
           "level": "caution",
-          "effect": "It may lower blood sugar, based mainly on animal data.",
-          "refs": [],
+          "effect": "It may lower blood sugar in animals, but a trial in healthy adults found no change. Monitor your glucose if you combine them.",
+          "refs": [
+            "ontawong-2024"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Medicines that suppress the immune system",
           "level": "caution",
-          "effect": "It may stimulate immune activity and work against them.",
-          "refs": [],
+          "effect": "It raised immune cell activity in small trials, so it may work against them.",
+          "refs": [
+            "kang-2015",
+            "jung-cs-2019"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
@@ -1884,6 +1898,21 @@
         "id": "hatton-2018",
         "citation": "Hatton MN, et al. Excessive postextraction bleeding associated with Cordyceps sinensis: a case report and review of select traditional medicines used by Vietnamese people living in the United States. Oral Surg Oral Med Oral Pathol Oral Radiol. 2018;126(6):494–500.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/30195658/"
+      },
+      {
+        "id": "ontawong-2024",
+        "citation": "Ontawong A, et al. A randomized controlled clinical trial examining the effects of Cordyceps militaris beverage on the immune response in healthy adults. Sci Rep. 2024;14(1):7994.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38580687/"
+      },
+      {
+        "id": "kang-2015",
+        "citation": "Kang HJ, et al. Cordyceps militaris Enhances Cell-Mediated Immunity in Healthy Korean Men. J Med Food. 2015;18(10):1164–1172.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26284906/"
+      },
+      {
+        "id": "jung-cs-2019",
+        "citation": "Jung SJ, et al. Immunomodulatory effects of a mycelium extract of Cordyceps (Paecilomyces hepiali; CBG-CS-2): a randomized and double-blind clinical trial. BMC Complement Altern Med. 2019;19(1):77.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30925876/"
       }
     ]
   },
@@ -2327,8 +2356,10 @@
         {
           "with": "Diuretics and heart failure medicines",
           "level": "avoid",
-          "effect": "Extra fluid in the blood adds strain and works against treatment.",
-          "refs": [],
+          "effect": "It makes your body hold extra water and expands blood volume. That adds strain on the heart and works against treatment.",
+          "refs": [
+            "jolicoeur-2023"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2336,7 +2367,9 @@
           "with": "Diabetes medicines",
           "level": "caution",
           "effect": "Your body can turn glycerol into glucose, which may raise blood sugar.",
-          "refs": [],
+          "refs": [
+            "shah-2022"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2432,6 +2465,11 @@
         "id": "polyviou-2012",
         "citation": "Polyviou TP, et al. Effects of glycerol and creatine hyperhydration on doping-relevant blood parameters. Nutrients. 2012;4(9):1171–1186.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/23112907/"
+      },
+      {
+        "id": "shah-2022",
+        "citation": "Shah A, et al. Differential Metabolism of Glycerol Based on Oral versus Intravenous Administration in Humans. Metabolites. 2022;12(10):890.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36295792/"
       }
     ]
   }

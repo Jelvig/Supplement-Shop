@@ -693,7 +693,10 @@
           "with": "Warfarin and similar blood thinners",
           "level": "caution",
           "effect": "Can add to the bleeding risk of blood thinners and high-dose vitamin E. Ask your prescriber or pharmacist first.",
-          "refs": [],
+          "refs": [
+            "abadi-2014",
+            "epo-case-2020"
+          ],
           "matches_ids": [],
           "matches_tags": [
             "Blood Thinning"
@@ -773,6 +776,16 @@
         "id": "puri-2007",
         "citation": "Puri BK. The safety of evening primrose oil in epilepsy. Prostaglandins Leukot Essent Fatty Acids. 2007;77(2):101–103.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17764919/"
+      },
+      {
+        "id": "abadi-2014",
+        "citation": "Abo-Gresha NM, et al. Evening primrose oil ameliorates platelet aggregation and improves cardiac recovery in myocardial-infarct hypercholesterolemic rats. Int J Physiol Pathophysiol Pharmacol. 2014;6(1):23–36.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24665356/"
+      },
+      {
+        "id": "epo-case-2020",
+        "citation": "Wang X, et al. Severe Thrombocytopenia Associated With Black Seed Oil and Evening Primrose Oil. Cureus. 2020;12(6):e8390.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32637272/"
       }
     ]
   },
@@ -1193,7 +1206,9 @@
           "with": "Warfarin and similar blood thinners",
           "level": "caution",
           "effect": "Can add to the bleeding risk of blood thinners and high-dose vitamin E. Ask your prescriber or pharmacist first.",
-          "refs": [],
+          "refs": [
+            "curcumin-case-2026"
+          ],
           "matches_ids": [],
           "matches_tags": [
             "Blood Thinning"
@@ -1293,6 +1308,11 @@
         "id": "pattanaik-2006",
         "citation": "Pattanaik S, et al. Effect of piperine on the steady-state pharmacokinetics of phenytoin in patients with epilepsy. Phytother Res. 2006;20(8):683–686.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/16767797/"
+      },
+      {
+        "id": "curcumin-case-2026",
+        "citation": "Rodrigues da Cunha M, Rodrigues da Cunha MT. Atypical bleeding following blepharoplasty associated with curcumin supplementation: a case report. J Surg Case Rep. 2026;2026(11):rjag1019.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42984652/"
       }
     ]
   },
@@ -2193,7 +2213,9 @@
           "with": "Warfarin and similar blood thinners",
           "level": "caution",
           "effect": "Can add to the bleeding risk of blood thinners and high-dose vitamin E. Ask your prescriber or pharmacist first.",
-          "refs": [],
+          "refs": [
+            "patel-2022"
+          ],
           "matches_ids": [],
           "matches_tags": [
             "Blood Thinning"
@@ -2277,6 +2299,11 @@
         "id": "liu-2016",
         "citation": "Liu Y, et al. Impact of quercetin‑induced changes in drug‑metabolizing enzyme and transporter expression on the pharmacokinetics of cyclosporine in rats. Mol Med Rep. 2016;14(4):3073–3085.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/27510982/"
+      },
+      {
+        "id": "patel-2022",
+        "citation": "Patel R, et al. Enhanced Anticoagulant Effect of Warfarin When Co-administered With Quercetin. J Pharm Technol. 2022;38(6):374–375.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36311308/"
       }
     ]
   },

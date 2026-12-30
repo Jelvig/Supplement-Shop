@@ -167,8 +167,10 @@
         {
           "with": "Isotretinoin, acitretin and other retinoid medicines",
           "level": "avoid",
-          "effect": "These act like vitamin A. Together they can cause toxicity.",
-          "refs": [],
+          "effect": "These are forms of vitamin A, so the effects can add up to toxicity. The isotretinoin label says to stop vitamin A supplements.",
+          "refs": [
+            "cf-isotretinoin-2026"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -270,6 +272,11 @@
         "id": "ward-2014",
         "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
+      },
+      {
+        "id": "cf-isotretinoin-2026",
+        "citation": "O'Mahony J, et al. Acne in Cystic Fibrosis: Tips for Prescribing Isotretinoin in the Genomodulatory Era. Case Rep Dermatol Med. 2026;2026:5545924.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42131496/"
       }
     ]
   },
@@ -816,8 +823,11 @@
         {
           "with": "Calcium supplements",
           "level": "caution",
-          "effect": "Vitamin D raises calcium absorption. Count your total calcium.",
-          "refs": [],
+          "effect": "High calcium in the urine is common in trials that combine the two, and high blood calcium also occurs. Count your total calcium.",
+          "refs": [
+            "gallagher-2014",
+            "aloia-2018"
+          ],
           "matches_ids": [
             "calcium"
           ],
@@ -907,6 +917,16 @@
         "id": "ross-2011",
         "citation": "Ross AC, et al. The 2011 report on dietary reference intakes for calcium and vitamin D from the Institute of Medicine: what clinicians need to know. J Clin Endocrinol Metab. 2011;96(1):53–58.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/21118827/"
+      },
+      {
+        "id": "gallagher-2014",
+        "citation": "Gallagher JC, et al. Incidence of hypercalciuria and hypercalcemia during vitamin D and calcium supplementation in older women. Menopause. 2014;21(11):1173–1180.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24937025/"
+      },
+      {
+        "id": "aloia-2018",
+        "citation": "Aloia JF, et al. Safety of calcium and vitamin D supplements, a randomized controlled trial. Clin Endocrinol (Oxf). 2018;89(6):742–749.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30180273/"
       }
     ]
   },
@@ -1611,8 +1631,10 @@
         {
           "with": "Alcohol",
           "level": "caution",
-          "effect": "Heavy drinking blocks absorption and is the leading cause of deficiency.",
-          "refs": [],
+          "effect": "Heavy drinking reduces absorption and is a leading cause of deficiency.",
+          "refs": [
+            "aud-thiamine-2025"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
@@ -1660,6 +1682,11 @@
         "id": "ward-2014",
         "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
+      },
+      {
+        "id": "aud-thiamine-2025",
+        "citation": "Kalapatapu N, et al. Thiamine Deficiency and Neuroinflammation Are Important Contributors to Alcohol Use Disorder. Pathophysiology. 2025;32(3):34.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40700076/"
       }
     ]
   },
@@ -2010,8 +2037,10 @@
         {
           "with": "Blood pressure medicines",
           "level": "caution",
-          "effect": "Nicotinic acid widens vessels and may lower blood pressure further.",
-          "refs": [],
+          "effect": "Nicotinic acid widens vessels. Extended-release niacin lowered blood pressure by about 2 to 3 points in a trial.",
+          "refs": [
+            "bays-2009"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2087,6 +2116,11 @@
         "id": "pan-2023",
         "citation": "Pan J, et al. Association between Dietary Niacin Intake and Nonalcoholic Fatty Liver Disease: NHANES 2003-2018. Nutrients. 2023;15(19):4128.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37836412/"
+      },
+      {
+        "id": "bays-2009",
+        "citation": "Bays HE, et al. Blood pressure-lowering effects of extended-release niacin alone and extended-release niacin/laropiprant combination: a post hoc analysis of a 24-week, placebo-controlled trial in dyslipidemic patients. Clin Ther. 2009;31(1):115–122.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19243712/"
       }
     ]
   },
@@ -2436,8 +2470,10 @@
         {
           "with": "Magnesium blends (ZMA, \"magnesium + B6\")",
           "level": "caution",
-          "effect": "Some magnesium products contain added B6. Check the label and count it toward your daily total.",
-          "refs": [],
+          "effect": "Some magnesium products contain added B6. Nerve damage has been reported even at 6 mg a day. Check the label and count it toward your daily total.",
+          "refs": [
+            "paluszny-2023"
+          ],
           "matches_ids": [
             "magnesium",
             "zma"
@@ -2525,6 +2561,11 @@
         "id": "choudhary-2018",
         "citation": "Choudhary CR, et al. Isoniazid induced early-onset of motor dominant neuropathy and treatment with high dose of pyridoxine. Indian J Tuberc. 2018;65(2):175–176.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29579435/"
+      },
+      {
+        "id": "paluszny-2023",
+        "citation": "Paluszny A, Qiu S. Vitamin B6 Toxicity Secondary to Daily Multivitamin Use: A Case Report. Cureus. 2023;15(11):e48792.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38098895/"
       }
     ]
   },
@@ -3527,8 +3568,11 @@
         {
           "with": "Bisphosphonates (osteoporosis medicines)",
           "level": "caution",
-          "effect": "Reduces absorption of the medicine. Separate them by at least 2 hours.",
-          "refs": [],
+          "effect": "Minerals can bind these medicines in the gut and reduce absorption, though direct human data on magnesium are missing. Separate them by at least 2 hours.",
+          "refs": [
+            "ogawa-2011",
+            "itoh-2016"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -3656,6 +3700,16 @@
         "id": "attinger-2025",
         "citation": "Attinger MC, et al. Single Center, Open-Label, Randomized Crossover Trial on Drug-Drug Interactions of Levothyroxine/Magnesium-Citrate and Levothyroxine/Magnesium-Aspartate in Healthy Subjects-The ThyroMag Trial. Clin Transl Sci. 2025;18(11):e70409.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41221788/"
+      },
+      {
+        "id": "ogawa-2011",
+        "citation": "Ogawa R, Echizen H. Clinically significant drug interactions with antacids: an update. Drugs. 2011;71(14):1839–1864.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21942976/"
+      },
+      {
+        "id": "itoh-2016",
+        "citation": "Itoh A, et al. Interaction between Bisphosphonates and Mineral Water: Study of Oral Risedronate Absorption in Rats. Biol Pharm Bull. 2016;39(3):323–328.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26934925/"
       }
     ]
   },
@@ -3876,8 +3930,10 @@
         {
           "with": "Penicillamine",
           "level": "caution",
-          "effect": "Zinc reduces absorption of this medicine.",
-          "refs": [],
+          "effect": "Iron and antacids sharply cut absorption of this medicine in a human study, and zinc is expected to do the same. Ask your pharmacist about spacing.",
+          "refs": [
+            "osman-1983"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
@@ -3972,6 +4028,11 @@
         "id": "molenda-2023",
         "citation": "Molenda M, Kolmas J. The Role of Zinc in Bone Tissue Health and Regeneration-a Review. Biol Trace Elem Res. 2023;201(12):5640–5651.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37002364/"
+      },
+      {
+        "id": "osman-1983",
+        "citation": "Osman MA, et al. Reduction in oral penicillamine absorption by food, antacid, and ferrous sulfate. Clin Pharmacol Ther. 1983;33(4):465–470.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6831825/"
       }
     ]
   },
@@ -4496,8 +4557,11 @@
         {
           "with": "Vitamin D3",
           "level": "caution",
-          "effect": "Vitamin D raises calcium absorption. Count your total calcium.",
-          "refs": [],
+          "effect": "High calcium in the urine is common in trials that combine the two, and high blood calcium also occurs. Count your total calcium.",
+          "refs": [
+            "gallagher-2014",
+            "aloia-2018"
+          ],
           "matches_ids": [
             "vitamin-d3"
           ],
@@ -4613,6 +4677,16 @@
         "id": "ward-2014",
         "citation": "Ward E. Addressing nutritional gaps with multivitamin and mineral supplements. Nutr J. 2014;13:72.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25027766/"
+      },
+      {
+        "id": "gallagher-2014",
+        "citation": "Gallagher JC, et al. Incidence of hypercalciuria and hypercalcemia during vitamin D and calcium supplementation in older women. Menopause. 2014;21(11):1173–1180.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24937025/"
+      },
+      {
+        "id": "aloia-2018",
+        "citation": "Aloia JF, et al. Safety of calcium and vitamin D supplements, a randomized controlled trial. Clin Endocrinol (Oxf). 2018;89(6):742–749.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30180273/"
       }
     ]
   },
@@ -5737,8 +5811,10 @@
         {
           "with": "Hormone therapy or hormone-sensitive conditions",
           "level": "caution",
-          "effect": "Boron may raise estrogen or testosterone slightly.",
-          "refs": [],
+          "effect": "In a study of eight men, 10 mg a day for a week raised free testosterone and lowered estradiol.",
+          "refs": [
+            "naghii-2011"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },

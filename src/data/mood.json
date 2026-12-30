@@ -154,7 +154,9 @@
           "with": "Sleeping pills, anti-anxiety medicines, opioids and alcohol",
           "level": "caution",
           "effect": "Drowsiness can add up. Do not drive after combining them.",
-          "refs": [],
+          "refs": [
+            "park-ashwa-2023"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -182,8 +184,10 @@
         {
           "with": "Diabetes and blood pressure medicines",
           "level": "caution",
-          "effect": "It may add to their effect.",
-          "refs": [],
+          "effect": "Pooled trials suggest a small drop in fasting blood sugar, with very low certainty. Its effect on blood pressure is less clear. Monitor both.",
+          "refs": [
+            "farrin-2026"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
@@ -270,6 +274,16 @@
         "id": "bjornsson-2020",
         "citation": "Björnsson HK, et al. Ashwagandha-induced liver injury: A case series from Iceland and the US Drug-Induced Liver Injury Network. Liver Int. 2020;40(4):825–829.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31991029/"
+      },
+      {
+        "id": "park-ashwa-2023",
+        "citation": "Park CW, et al. Sleep-promoting activity of amylase-treated Ashwagandha (Withania somnifera L. Dunal) root extract via GABA receptors. J Food Drug Anal. 2023;31(2):278–288.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37335157/"
+      },
+      {
+        "id": "farrin-2026",
+        "citation": "Farrin N, et al. The effects of Ashwagandha (Withania somnifera) supplementation on fasting blood glucose and HbA1c: a systematic review and dose-response meta-analysis of randomized controlled trials. Diabetes Res Clin Pract. 2026;241:113529.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42641800/"
       }
     ]
   },
@@ -403,8 +417,11 @@
         {
           "with": "Antidepressants (SSRIs, SNRIs, tricyclics, MAO inhibitors)",
           "level": "caution",
-          "effect": "It may raise serotonin. Combine only with your prescriber.",
-          "refs": [],
+          "effect": "A case report describes serotonin-type symptoms when it was added to paroxetine. A small trial alongside sertraline reported benefit. Combine only with your prescriber.",
+          "refs": [
+            "maniscalco-2015",
+            "gao-rhodiola-2020"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -459,6 +476,16 @@
         "id": "marchev-2020",
         "citation": "Marchev AS, et al. Authenticity and quality evaluation of different Rhodiola species and commercial products based on NMR-spectroscopy and HPLC. Phytochem Anal. 2020;31(6):756–769.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/32311178/"
+      },
+      {
+        "id": "maniscalco-2015",
+        "citation": "Maniscalco I, et al. The interaction of Rhodiola rosea and antidepressants. A case report. Neuropsychiatr. 2015;29(1):36–38.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25413939/"
+      },
+      {
+        "id": "gao-rhodiola-2020",
+        "citation": "Gao L, et al. Antidepressants effects of Rhodiola capsule combined with sertraline for major depressive disorder: A randomized double-blind placebo-controlled clinical trial. J Affect Disord. 2020;265:99–103.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32090788/"
       }
     ]
   },
@@ -762,8 +789,10 @@
         {
           "with": "Antidepressants (SSRIs, SNRIs, tricyclics, MAO inhibitors)",
           "level": "caution",
-          "effect": "It may raise serotonin. Combine only with your prescriber.",
-          "refs": [],
+          "effect": "It may act on the same brain chemicals. It has been tested as an add-on treatment in a small trial, but large safety studies are missing. Combine only with your prescriber.",
+          "refs": [
+            "corridori-2025"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -809,6 +838,11 @@
         "id": "lian-2022",
         "citation": "Lian J, et al. Effects of saffron supplementation on improving sleep quality: a meta-analysis of randomized controlled trials. Sleep Med. 2022;92:24–33.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35325766/"
+      },
+      {
+        "id": "corridori-2025",
+        "citation": "Corridori E, et al. Therapeutic Potential of Saffron Extract in Mild Depression: A Study of Its Role on Anhedonia in Rats and Humans. Phytother Res. 2025;39(3):1277–1291.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39754520/"
       }
     ]
   },
@@ -978,8 +1012,10 @@
         {
           "with": "Any other prescription medicine",
           "level": "caution",
-          "effect": "Ask a pharmacist first. Effects can last two weeks after you stop.",
-          "refs": [],
+          "effect": "Ask a pharmacist first. In one study its effect on drug breakdown took about a week to fade after stopping. Allow two weeks to be safe.",
+          "refs": [
+            "imai-2008"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
@@ -1065,6 +1101,11 @@
         "id": "yoshioka-2026",
         "citation": "Yoshioka D, et al. Acute mania and psychosis potentially triggered by St John's wort. PCN Rep. 2026;5(1):e70292.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41584739/"
+      },
+      {
+        "id": "imai-2008",
+        "citation": "Imai H, et al. The recovery time-course of CYP3A after induction by St John's wort administration. Br J Clin Pharmacol. 2008;65(5):701–707.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18294328/"
       }
     ]
   },
@@ -1181,15 +1222,20 @@
           "with": "Sleeping pills, anti-anxiety medicines, opioids and alcohol",
           "level": "caution",
           "effect": "Drowsiness can add up. Do not drive after combining them.",
-          "refs": [],
+          "refs": [
+            "jager-2009"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Warfarin and similar blood thinners",
           "level": "caution",
-          "effect": "It may slow the breakdown of warfarin in laboratory studies.",
-          "refs": [],
+          "effect": "It slowed CYP2C9, the enzyme that clears warfarin, in laboratory studies. It has not been shown in people.",
+          "refs": [
+            "apigenin-cyp-2016",
+            "si-2009"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1236,6 +1282,21 @@
         "id": "mao-2016",
         "citation": "Mao JJ, et al. Long-term chamomile (Matricaria chamomilla L.) treatment for generalized anxiety disorder: a randomized clinical trial. Phytomedicine. 2016;23(14):1735–1742.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/27912875/"
+      },
+      {
+        "id": "jager-2009",
+        "citation": "Jäger AK, et al. Bioassay-guided isolation of apigenin with GABA-benzodiazepine activity from Tanacetum parthenium. Phytother Res. 2009;23(11):1642–1644.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19441011/"
+      },
+      {
+        "id": "apigenin-cyp-2016",
+        "citation": "Wang Z, et al. Inhibitory Effect of Apigenin on Losartan Metabolism and CYP2C9 Activity in vitro. Pharmacology. 2016;98(3-4):183–189.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27287328/"
+      },
+      {
+        "id": "si-2009",
+        "citation": "Si D, et al. Mechanism of CYP2C9 inhibition by flavones and flavonols. Drug Metab Dispos. 2009;37(3):629–634.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19074529/"
       }
     ]
   },
@@ -1919,7 +1980,9 @@
           "with": "Sleeping pills, anti-anxiety medicines, opioids and alcohol",
           "level": "caution",
           "effect": "Drowsiness can add up. Do not drive after combining them.",
-          "refs": [],
+          "refs": [
+            "shinomiya-2005"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1988,6 +2051,11 @@
         "id": "casterline-1980",
         "citation": "Casterline CL. Allergy to chamomile tea. JAMA. 1980;244(4):330–331.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/7392117/"
+      },
+      {
+        "id": "shinomiya-2005",
+        "citation": "Shinomiya K, et al. Hypnotic activities of chamomile and passiflora extracts in sleep-disturbed rats. Biol Pharm Bull. 2005;28(5):808–810.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15863883/"
       }
     ]
   },
@@ -2112,15 +2180,19 @@
           "with": "Sleeping pills, anti-anxiety medicines, opioids and alcohol",
           "level": "caution",
           "effect": "Drowsiness can add up. Do not drive after combining them.",
-          "refs": [],
+          "refs": [
+            "kennedy-2002"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Thyroid medicines",
           "level": "caution",
-          "effect": "It may block thyroid hormone activity, based on laboratory studies.",
-          "refs": [],
+          "effect": "Its extract blocked thyroid-stimulating signals in laboratory studies. It has not been shown in people. Have your levels checked.",
+          "refs": [
+            "aufmkolk-1985"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
@@ -2156,6 +2228,16 @@
         "id": "oliveira-2025",
         "citation": "Oliveira MVB, et al. Unraveling the effects of Melissa officinalis L. on cognition and sleep quality: a narrative review. Int J Mol Sci. 2025;26(21):10566.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41226605/"
+      },
+      {
+        "id": "kennedy-2002",
+        "citation": "Kennedy DO, et al. Modulation of mood and cognitive performance following acute administration of Melissa officinalis (lemon balm). Pharmacol Biochem Behav. 2002;72(4):953–964.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12062586/"
+      },
+      {
+        "id": "aufmkolk-1985",
+        "citation": "Auf'mkolk M, et al. Extracts and auto-oxidized constituents of certain plants inhibit the receptor-binding and the biological activity of Graves' immunoglobulins. Endocrinology. 1985;116(5):1687–1693.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2985357/"
       }
     ]
   },
@@ -2312,8 +2394,10 @@
         {
           "with": "Diabetes medicines and insulin",
           "level": "caution",
-          "effect": "Blood sugar may drop too low.",
-          "refs": [],
+          "effect": "It lowered the risk of gestational diabetes in trials, so its effect may add to your medicine. Watch for low blood sugar.",
+          "refs": [
+            "inositol-gdm-2025"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2385,6 +2469,11 @@
         "id": "cantelmi-2022",
         "citation": "Cantelmi T, et al. Safety of inositol supplementation in patients taking lithium or valproic acid: a pilot clinical study. Eur Rev Med Pharmacol Sci. 2022;26(19):7269–7276.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36263538/"
+      },
+      {
+        "id": "inositol-gdm-2025",
+        "citation": "Wang RT, et al. Efficacy of inositol supplementation in the prevention and treatment of gestational diabetes mellitus: A meta-analysis. World J Diabetes. 2025;16(9):107871.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40980289/"
       }
     ]
   },
@@ -3293,8 +3382,11 @@
         {
           "with": "Diabetes medicines and blood thinners",
           "level": "caution",
-          "effect": "It may add to their effect.",
-          "refs": [],
+          "effect": "It lowered blood sugar in a small trial in people with type 2 diabetes, and slowed platelet clumping in the laboratory.",
+          "refs": [
+            "agrawal-1996",
+            "maaz-2026"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
@@ -3330,6 +3422,16 @@
         "id": "cmmg-2023",
         "citation": "C M MG, et al. Ocimum tenuiflorum extract (HOLIXER™): possible effects on hypothalamic-pituitary-adrenal (HPA) axis in modulating stress. PLoS One. 2023;18(5):e0285012.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37141281/"
+      },
+      {
+        "id": "agrawal-1996",
+        "citation": "Agrawal P, et al. Randomized placebo-controlled, single blind trial of holy basil leaves in patients with noninsulin-dependent diabetes mellitus. Int J Clin Pharmacol Ther. 1996;34(9):406–409.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8880292/"
+      },
+      {
+        "id": "maaz-2026",
+        "citation": "Maaz M, et al. Protective Effects of the Ethanolic Leaf Extract of Ocimum sanctum L. on Collagen-Induced Human Platelet Aggregation and CCl4-Induced Hepatotoxicity in Rats: Molecular Docking Analysis of Platelet Activation Signaling Targets. Molecules. 2026;31(16):2749.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42653832/"
       }
     ]
   },

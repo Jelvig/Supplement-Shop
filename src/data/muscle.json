@@ -1538,8 +1538,10 @@
         {
           "with": "Diabetes medicines",
           "level": "caution",
-          "effect": "BCAAs can affect insulin release and blood sugar. Monitor glucose if you use them.",
-          "refs": [],
+          "effect": "High BCAA intake was linked to insulin resistance in an observational study. Monitor glucose if you use them.",
+          "refs": [
+            "asghari-2018"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
@@ -1608,6 +1610,11 @@
         "id": "italian-als-1993",
         "citation": "The Italian ALS Study Group. Branched-chain amino acids and amyotrophic lateral sclerosis: a treatment failure? The Italian ALS Study Group. Neurology. 1993;43(12):2466–2470.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/8255440/"
+      },
+      {
+        "id": "asghari-2018",
+        "citation": "Asghari G, et al. High dietary intake of branched-chain amino acids is associated with an increased risk of insulin resistance in adults. J Diabetes. 2018;10(5):357–364.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29281182/"
       }
     ]
   },
@@ -2487,8 +2494,10 @@
         {
           "with": "Hormone therapy and hormone-blocking medicines",
           "level": "caution",
-          "effect": "It may act on estrogen receptors, and interactions have not been studied.",
-          "refs": [],
+          "effect": "It acts on an estrogen receptor in cell studies, and interactions have not been studied.",
+          "refs": [
+            "parr-2014"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
@@ -2559,6 +2568,11 @@
         "id": "isenmann-2024",
         "citation": "Isenmann E, et al. Quinoa as phytopharmaceutical? Urinary elimination of ecdysterone after consumption of quinoa alone and in combination with spinach. Arch Pharm (Weinheim). 2024;357(6):e2300689.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38400693/"
+      },
+      {
+        "id": "parr-2014",
+        "citation": "Parr MK, et al. Estrogen receptor beta is involved in skeletal muscle hypertrophy induced by the phytoecdysteroid ecdysterone. Mol Nutr Food Res. 2014;58(9):1861–1872.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24974955/"
       }
     ]
   },
@@ -2698,8 +2712,10 @@
         {
           "with": "Testosterone or other hormone therapy",
           "level": "avoid",
-          "effect": "It may shift hormone levels and confuse the monitoring of your treatment.",
-          "refs": [],
+          "effect": "It can raise total testosterone, which may confuse the monitoring of your treatment.",
+          "refs": [
+            "leisegang-2022"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2707,7 +2723,9 @@
           "with": "Diabetes medicines",
           "level": "caution",
           "effect": "It may lower blood sugar, based mainly on animal data.",
-          "refs": [],
+          "refs": [
+            "tsai-2020"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -2780,6 +2798,11 @@
         "id": "efsa-2021",
         "citation": "EFSA Panel on Nutrition, Novel Foods and Food Allergens. Safety of Eurycoma longifolia (Tongkat Ali) root extract as a novel food pursuant to Regulation (EU) 2015/2283. EFSA J. 2021;19(12):e06937.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34987621/"
+      },
+      {
+        "id": "tsai-2020",
+        "citation": "Tsai CH, et al. The Powdered Root of Eurycoma longifolia Jack Improves Beta-Cell Number and Pancreatic Islet Performance through PDX1 Induction and Shows Antihyperglycemic Activity in db/db Mice. Nutrients. 2020;12(7):E2111.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32708678/"
       }
     ]
   },

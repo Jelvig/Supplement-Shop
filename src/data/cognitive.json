@@ -133,7 +133,9 @@
           "with": "Citicoline and choline",
           "level": "caution",
           "effect": "All of these supply choline. Pick one.",
-          "refs": [],
+          "refs": [
+            "wiedeman-2018"
+          ],
           "matches_ids": [
             "citicoline",
             "choline"
@@ -143,7 +145,7 @@
         {
           "with": "Huperzine A",
           "level": "caution",
-          "effect": "Both raise acetylcholine. Too much can cause nausea, sweating and a slow heartbeat.",
+          "effect": "No study of this pair was found. Both raise acetylcholine, and too much can cause nausea, sweating and a slow heartbeat.",
           "refs": [],
           "matches_ids": [
             "huperzine-a"
@@ -153,8 +155,11 @@
         {
           "with": "Dementia medicines (donepezil, rivastigmine, galantamine)",
           "level": "caution",
-          "effect": "They act on the same system. Use together only under medical care.",
-          "refs": [],
+          "effect": "They act on the same system. Trials that added it to donepezil reported benefit, but only under medical care.",
+          "refs": [
+            "amenta-2014",
+            "carotenuto-2017"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -238,6 +243,21 @@
         "id": "kim-2025",
         "citation": "Kim HK, et al. Association between L-α glycerylphosphorylcholine use and delayed dementia conversion: a nationwide longitudinal study in South Korea. J Prev Alzheimers Dis. 2025;12(4):100059.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40155153/"
+      },
+      {
+        "id": "wiedeman-2018",
+        "citation": "Wiedeman AM, et al. Dietary Choline Intake: Current State of Knowledge Across the Life Cycle. Nutrients. 2018;10(10):E1513.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30332744/"
+      },
+      {
+        "id": "amenta-2014",
+        "citation": "Amenta F, et al. The ASCOMALVA (Association between the Cholinesterase Inhibitor Donepezil and the Cholinergic Precursor Choline Alphoscerate in Alzheimer's Disease) Trial: interim results after two years of treatment. J Alzheimers Dis. 2014;42 Suppl 3:S281–8.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24898643/"
+      },
+      {
+        "id": "carotenuto-2017",
+        "citation": "Carotenuto A, et al. Association Between the Cholinesterase Inhibitor Donepezil and the Cholinergic Precursor Choline Alphoscerate in the Treatment of Depression in Patients with Alzheimer's Disease. J Alzheimers Dis Rep. 2022;6(1):235–243.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35719710/"
       }
     ]
   },
@@ -371,7 +391,9 @@
           "with": "Alpha-GPC and choline",
           "level": "caution",
           "effect": "All of these supply choline. Pick one.",
-          "refs": [],
+          "refs": [
+            "wiedeman-2018"
+          ],
           "matches_ids": [
             "alpha-gpc",
             "choline"
@@ -391,7 +413,7 @@
         {
           "with": "Huperzine A",
           "level": "caution",
-          "effect": "Both raise acetylcholine. Too much can cause nausea, sweating and a slow heartbeat.",
+          "effect": "No study of this pair was found. Both raise acetylcholine, and too much can cause nausea, sweating and a slow heartbeat.",
           "refs": [],
           "matches_ids": [
             "huperzine-a"
@@ -467,6 +489,11 @@
         "id": "que-2021",
         "citation": "Que DS, Jamora RDG. Citicoline as Adjuvant Therapy in Parkinson's Disease: A Systematic Review. Clin Ther. 2021;43(1):e19–e31.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33279231/"
+      },
+      {
+        "id": "wiedeman-2018",
+        "citation": "Wiedeman AM, et al. Dietary Choline Intake: Current State of Knowledge Across the Life Cycle. Nutrients. 2018;10(10):E1513.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30332744/"
       }
     ]
   },
@@ -604,7 +631,9 @@
           "with": "Alpha-GPC and citicoline",
           "level": "caution",
           "effect": "All of these supply choline. Pick one.",
-          "refs": [],
+          "refs": [
+            "wiedeman-2018"
+          ],
           "matches_ids": [
             "alpha-gpc",
             "citicoline"
@@ -1012,16 +1041,20 @@
         {
           "with": "Dementia medicines (donepezil, rivastigmine, galantamine)",
           "level": "caution",
-          "effect": "They may act on the same system. Ask your prescriber.",
-          "refs": [],
+          "effect": "They may act on the same system. A case report describes sweating, nausea and a fast heartbeat with cevimeline, another medicine that acts on it. Ask your prescriber.",
+          "refs": [
+            "acquarulo-2022"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Thyroid medicines",
           "level": "caution",
-          "effect": "It raised thyroid hormone in animals. Have your levels checked.",
-          "refs": [],
+          "effect": "It restored thyroid hormone levels in mice with an underactive thyroid. Have your levels checked.",
+          "refs": [
+            "chourasiya-2025"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1076,6 +1109,16 @@
         "id": "tiemtad-2026",
         "citation": "Tiemtad P, et al. Comparative effects of Bacopa monnieri and Ginkgo biloba on cognitive functions: a systematic review and network meta-analysis. Phytomedicine. 2026;153:157915.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41678913/"
+      },
+      {
+        "id": "acquarulo-2022",
+        "citation": "Acquarulo B, et al. Suspected cholinergic toxicity due to cevimeline hydrochloride and Bacopa monnieri interaction: a case report. J Med Case Rep. 2022;16(1):253.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35765109/"
+      },
+      {
+        "id": "chourasiya-2025",
+        "citation": "Chourasiya S, et al. Unveiling the intriguing potential of Bacopa monnieri extract in alleviating cypermethrin-induced hypothyroidism and oxidative stress in female mice. Toxicol Res. 2025;41(6):649–661.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41169277/"
       }
     ]
   },
@@ -1197,8 +1240,10 @@
         {
           "with": "MAO inhibitors",
           "level": "avoid",
-          "effect": "Together they may cause a dangerous rise in blood pressure.",
-          "refs": [],
+          "effect": "In theory, together they could cause a dangerous rise in blood pressure. The only report found is one patient on selegiline who tolerated tyrosine under close monitoring.",
+          "refs": [
+            "bharani-2024"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1215,8 +1260,10 @@
         {
           "with": "Thyroid hormone",
           "level": "caution",
-          "effect": "Tyrosine is a building block of thyroid hormone. Ask your doctor.",
-          "refs": [],
+          "effect": "Tyrosine is a building block of thyroid hormone, and it lowered TSH in a small winter study in Antarctica. Ask your doctor.",
+          "refs": [
+            "palinkas-2007"
+          ],
           "matches_ids": [],
           "matches_tags": []
         }
@@ -1271,6 +1318,16 @@
         "id": "rusch-2023",
         "citation": "Rusch C, et al. To restrict or not to restrict? Practical considerations for optimizing dietary protein interactions on levodopa absorption in Parkinson's disease. NPJ Parkinsons Dis. 2023;9(1):98.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37355689/"
+      },
+      {
+        "id": "bharani-2024",
+        "citation": "Bharani T, et al. Concomitant use of monoamine oxidase inhibitor and tyrosine in parenteral nutrition. Eur J Clin Nutr. 2024;78(3):274–276.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38057413/"
+      },
+      {
+        "id": "palinkas-2007",
+        "citation": "Palinkas LA, et al. Psychoneuroendocrine effects of combined thyroxine and triiodothyronine versus tyrosine during prolonged Antarctic residence. Int J Circumpolar Health. 2007;66(5):401–417.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18274206/"
       }
     ]
   },
@@ -1472,8 +1529,10 @@
         {
           "with": "MAO inhibitors",
           "level": "avoid",
-          "effect": "High caffeine intake can cause a dangerous rise in blood pressure.",
-          "refs": [],
+          "effect": "High caffeine intake can cause a dangerous rise in blood pressure. A case report describes severe high blood pressure from coffee with tranylcypromine.",
+          "refs": [
+            "hoeven-2014"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
@@ -1627,6 +1686,11 @@
         "id": "aguiar-2022",
         "citation": "Aguiar AF, Casonatto J. Effects of citrulline malate supplementation on muscle strength in resistance-trained adults: a systematic review and meta-analysis of randomized controlled trials. J Diet Suppl. 2022;19(6):772–790.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34176406/"
+      },
+      {
+        "id": "hoeven-2014",
+        "citation": "van der Hoeven N, et al. Severe hypertension related to caffeinated coffee and tranylcypromine: a case report. Ann Intern Med. 2014;160(9):657–658.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24798537/"
       }
     ]
   },
@@ -2031,15 +2095,17 @@
         {
           "with": "Anticholinergic medicines (some bladder, allergy and sleep medicines)",
           "level": "caution",
-          "effect": "They work against each other.",
-          "refs": [],
+          "effect": "They work against each other. In people with dementia, combining this type of medicine with similar dementia drugs was linked to more delirium.",
+          "refs": [
+            "falfaly-2026"
+          ],
           "matches_ids": [],
           "matches_tags": []
         },
         {
           "with": "Alpha-GPC and citicoline",
           "level": "caution",
-          "effect": "Both raise acetylcholine. Too much can cause nausea, sweating and a slow heartbeat.",
+          "effect": "No study of this pair was found. Both raise acetylcholine, and too much can cause nausea, sweating and a slow heartbeat.",
           "refs": [],
           "matches_ids": [
             "alpha-gpc",
@@ -2100,6 +2166,11 @@
         "id": "park-wyllie-2009",
         "citation": "Park-Wyllie LY, et al. Cholinesterase inhibitors and hospitalization for bradycardia: a population-based study. PLoS Med. 2009;6(9):e1000157.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/19787032/"
+      },
+      {
+        "id": "falfaly-2026",
+        "citation": "Falfaly Z, et al. Concurrent Use of Anticholinergic and Antidementia Medicines in Older Adults with Dementia: A Systematic Review of Prevalence, Predictors and Clinical Outcomes. Med Sci (Basel). 2026;14(4):426.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42646560/"
       }
     ]
   },
