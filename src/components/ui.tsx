@@ -92,3 +92,6 @@ export function Dialog({
     </dialog>
   );
 }
+
+/** Shown where an entry has no benefit that human studies support. */
+export const NO_PROVEN_USE = 'No benefit holds up in human studies so far.';

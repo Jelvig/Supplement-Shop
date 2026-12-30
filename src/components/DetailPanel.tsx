@@ -4,7 +4,7 @@ import type { Supplement } from '../schema/supplement';
 import { RatingChip } from './FormTiers';
 import { Jar } from './Jar';
 import type { ProductActions } from './ProductCard';
-import { Button, Dialog, Tag, TierBadge } from './ui';
+import { Button, Dialog, NO_PROVEN_USE, Tag, TierBadge } from './ui';
 
 export const VASCULAR_LABEL: Record<VascularEffect, string> = {
   vasodilator: 'Vasodilator: widens blood vessels',
@@ -118,6 +118,7 @@ export function DetailPanel({ item, actions, onClose }: { item: Supplement; acti
         </div>
 
         <Section title="What studies support">
+          {item.proven_uses.length === 0 && <p>{NO_PROVEN_USE}</p>}
           <ul className="divide-y divide-line">
             {item.proven_uses.map((u) => (
               <li key={u.use} className="py-3 first:pt-0">

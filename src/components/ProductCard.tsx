@@ -1,7 +1,7 @@
 import { categoryById } from '../schema/constants';
 import type { Supplement } from '../schema/supplement';
 import { Jar } from './Jar';
-import { Button, Tag, TierBadge } from './ui';
+import { Button, NO_PROVEN_USE, Tag, TierBadge } from './ui';
 
 export interface ProductActions {
   inStack: (id: string) => boolean;
@@ -32,6 +32,7 @@ export function ProductCard({ item, actions }: { item: Supplement; actions: Prod
           <TierBadge tier={item.evidence_tier} />
         </div>
         <ul className="divide-y divide-line border-y border-line">
+          {item.proven_uses.length === 0 && <li className="py-1.5 leading-snug">{NO_PROVEN_USE}</li>}
           {item.proven_uses.slice(0, 3).map((u) => (
             <li key={u.use} className="flex justify-between gap-3 py-1.5 leading-snug">
               {u.use}

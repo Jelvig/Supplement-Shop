@@ -3,7 +3,7 @@ import { categoryById } from '../schema/constants';
 import type { Supplement } from '../schema/supplement';
 import { LEVEL_LABEL, VASCULAR_LABEL } from './DetailPanel';
 import { RatingChip } from './FormTiers';
-import { Dialog, TierBadge } from './ui';
+import { Dialog, NO_PROVEN_USE, TierBadge } from './ui';
 
 export const MAX_COMPARE = 3;
 
@@ -17,7 +17,7 @@ const lines = (items: ReactNode[]) => (
 
 const ROWS: [string, (s: Supplement) => ReactNode][] = [
   ['Evidence', (s) => <TierBadge tier={s.evidence_tier} long />],
-  ['Supported uses', (s) => lines(s.proven_uses.map((u) => <>{u.use} <b>({u.strength.toLowerCase()})</b></>))],
+  ['Supported uses', (s) => s.proven_uses.length ? lines(s.proven_uses.map((u) => <>{u.use} <b>({u.strength.toLowerCase()})</b></>)) : NO_PROVEN_USE],
   ['How it works', (s) => s.mechanism_of_action.plain_english],
   ['Blood vessels', (s) => VASCULAR_LABEL[s.mechanism_of_action.vascular_effect.type]],
   ['Pathways', (s) => lines(s.mechanism_of_action.pathways.map((p) => p.pathway))],

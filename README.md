@@ -16,7 +16,7 @@ npm run build          # typecheck, validate data, then build to dist/
 
 - [x] **Phase 1:** app shell, schema, filters, compare, stack builder, two sample entries
 - [x] **Phase 2:** researched entries, one aisle at a time
-  - [x] `muscle`: creatine, whey, casein, plant protein, EAA, BCAA, HMB, betaine, phosphatidic acid, ecdysteroids, tongkat ali and fenugreek done
+  - [x] `muscle`: creatine, whey, casein, plant protein, EAA, BCAA, HMB, betaine, phosphatidic acid, ecdysteroids, tongkat ali, fenugreek, leucine, egg protein, beef protein, mass gainer, glutamine, D-aspartic acid, tribulus, arginine, agmatine, oral ATP, epicatechin, arachidonic acid, urolithin A, fortetropin, shilajit, maca, cissus, KIC, OKG, ursolic acid, deer antler velvet, colostrum, DHEA, Velositol and SMI extract done
   - [x] `endurance`: citrulline, beetroot nitrate, beta-alanine, sodium bicarbonate, electrolytes, taurine, cordyceps, L-carnitine and glycerol done
   - [x] `vitamins`: A, C, D3, E, K, all eight B vitamins, magnesium, zinc, iron, calcium, selenium, iodine, potassium, copper, boron and chromium done
   - [x] `health`: collagen, omega-3, evening primrose oil, CoQ10, curcumin, berberine, NAC, resveratrol, quercetin, astaxanthin, spermidine, NMN and NR, fiber and probiotics done
