@@ -1,1 +1,2162 @@
-[]
+[
+  {
+    "id": "alpha-gpc",
+    "name": "Alpha-GPC",
+    "aliases": [
+      "L-alpha glycerylphosphorylcholine",
+      "Choline alfoscerate",
+      "Choline alphoscerate"
+    ],
+    "categories": [
+      "cognitive",
+      "muscle"
+    ],
+    "primary_tags": [
+      "Cholinergic",
+      "Cognitive"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Support in dementia and cognitive decline, as a prescribed treatment in some countries",
+        "finding": "A 2023 meta-analysis of 7 trials and 1 cohort study found better cognition, alone or added to donepezil. A 2025 trial of 1,200 mg a day in people with type 2 diabetes and mild impairment found a gain at 12 months.",
+        "strength": "Moderate",
+        "refs": [
+          "sagaro-2023",
+          "sohn-2025"
+        ]
+      },
+      {
+        "use": "Small, short-term gains in focus and force",
+        "finding": "A single dose improved a Stroop test score in healthy young men. In another small trial, 600 mg a day for 6 days raised lower-body force, but not upper-body force.",
+        "strength": "Limited",
+        "refs": [
+          "kerksick-2024",
+          "bellar-2015"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Raising growth hormone for muscle",
+        "reality": "Popular claim. The 2024 trial in healthy men found no change in growth hormone.",
+        "refs": [
+          "kerksick-2024"
+        ]
+      },
+      {
+        "use": "A daily brain booster for healthy people",
+        "reality": "No long trials show this, and the possible stroke link deserves respect.",
+        "refs": [
+          "lee-2021"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Alpha-GPC is a form of choline that reaches the brain. In some countries, doctors prescribe it for memory problems. Evidence in healthy people is thin, and large population studies disagree about whether long-term use is linked to more strokes.",
+      "physiology": "Alpha-GPC releases choline, which nerve cells use to make acetylcholine and membrane phospholipids. Gut bacteria can also turn choline into TMA, which the liver converts into TMAO.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Neurotransmitter modulation",
+          "effect": "Raw material for acetylcholine."
+        },
+        {
+          "pathway": "Cell membrane integrity",
+          "effect": "Supplies building blocks for cell membranes."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Alpha-GPC 99% powder (kept dry)",
+        "rating": "Top-Tier",
+        "bioavailability": "High",
+        "why": "Full strength, but absorbs moisture and clumps. Weigh the dose.",
+        "refs": []
+      },
+      {
+        "rank": 2,
+        "form": "Alpha-GPC 50% powder in capsules",
+        "rating": "Good",
+        "bioavailability": "High",
+        "why": "Easier to handle. A 600 mg capsule gives about 300 mg of alpha-GPC, so read the label.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Blends with a hidden dose",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Unknown",
+        "why": "Pre-workouts often include less than any trial used.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "300–600 mg per day in healthy adults. Dementia trials used 1,200 mg per day under medical care.",
+      "food": "With or without food",
+      "timing_notes": "Take it early in the day.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "300 mg",
+          "note": "Before work that needs focus."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Headache, stomach upset, dizziness and trouble sleeping"
+      ],
+      "upper_limit": "No upper limit has been set for alpha-GPC. A Korean study of 12 million people linked its use to a 43% higher 10-year stroke risk. A later Korean study found lower stroke risk in some people with mild cognitive impairment. Neither can prove cause.",
+      "interactions": [
+        {
+          "with": "Citicoline and choline",
+          "level": "caution",
+          "effect": "All of these supply choline. Pick one.",
+          "matches_ids": [
+            "citicoline",
+            "choline"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Huperzine A",
+          "level": "caution",
+          "effect": "Both raise acetylcholine. Too much can cause nausea, sweating and a slow heartbeat.",
+          "matches_ids": [
+            "huperzine-a"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Dementia medicines (donepezil, rivastigmine, galantamine)",
+          "level": "caution",
+          "effect": "They act on the same system. Use together only under medical care.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Anticholinergic medicines (some bladder, allergy and sleep medicines)",
+          "level": "note",
+          "effect": "They work against each other.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Carnitine",
+          "level": "note",
+          "effect": "Gut bacteria turn both into TMAO, so levels can add up.",
+          "matches_ids": [
+            "l-carnitine",
+            "acetyl-l-carnitine"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Betaine",
+          "level": "note",
+          "effect": "Choline, folate and vitamin B12 work on the same homocysteine pathway, so benefits may overlap.",
+          "matches_ids": [
+            "betaine-anhydrous"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People who have had a stroke or have a high stroke risk, unless a clinician agrees",
+        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+      ],
+      "cycling": "Long-term safety is uncertain. Consider short periods of use."
+    },
+    "quality_checklist": [
+      "States whether it is 50% or 99% alpha-GPC",
+      "300–600 mg of actual alpha-GPC per serving",
+      "Moisture-proof packaging",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "sagaro-2023",
+        "citation": "Sagaro GG, et al. Activity of choline alphoscerate on adult-onset cognitive dysfunctions: a systematic review and meta-analysis. J Alzheimers Dis. 2023;92(1):59–70.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36683513/"
+      },
+      {
+        "id": "sohn-2025",
+        "citation": "Sohn M, et al. Effects of choline alfoscerate on cognitive function and quality of life in type 2 diabetes: a double-blind, randomized, placebo-controlled trial. Diabetes Obes Metab. 2025;27(3):1350–1358.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39703111/"
+      },
+      {
+        "id": "kerksick-2024",
+        "citation": "Kerksick CM. Acute alpha-glycerylphosphorylcholine supplementation enhances cognitive performance in healthy men. Nutrients. 2024;16(23):4240.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39683633/"
+      },
+      {
+        "id": "bellar-2015",
+        "citation": "Bellar D, et al. The effect of 6 days of alpha glycerylphosphorylcholine on isometric strength. J Int Soc Sports Nutr. 2015;12:42.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26582972/"
+      },
+      {
+        "id": "lee-2021",
+        "citation": "Lee G, et al. Association of L-α glycerylphosphorylcholine with subsequent stroke risk after 10 years. JAMA Netw Open. 2021;4(11):e2136008.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34817582/"
+      },
+      {
+        "id": "kim-2025",
+        "citation": "Kim HK, et al. Association between L-α glycerylphosphorylcholine use and delayed dementia conversion: a nationwide longitudinal study in South Korea. J Prev Alzheimers Dis. 2025;12(4):100059.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40155153/"
+      }
+    ]
+  },
+  {
+    "id": "citicoline",
+    "name": "Citicoline (CDP-Choline)",
+    "aliases": [
+      "CDP-choline",
+      "Cytidine diphosphate-choline",
+      "Cognizin"
+    ],
+    "categories": [
+      "cognitive"
+    ],
+    "primary_tags": [
+      "Cholinergic",
+      "Cognitive"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Memory in older adults who notice a decline",
+        "finding": "In a 12-week trial of 100 people, 500 mg a day improved episodic and overall memory scores, which were secondary goals. European regulators reviewed the full evidence in 2024 and did not accept the memory claim.",
+        "strength": "Limited",
+        "refs": [
+          "nakazaki-2021",
+          "efsa-ci-2024"
+        ]
+      },
+      {
+        "use": "Support in mild cognitive impairment and dementia",
+        "finding": "A 2023 meta-analysis of 6 studies found better cognitive scores, but rated study quality as poor.",
+        "strength": "Limited",
+        "refs": [
+          "bonvicini-2023"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Sharper focus in ADHD",
+        "reality": "A placebo-controlled crossover trial in children found no difference.",
+        "refs": [
+          "hubner-2024"
+        ]
+      },
+      {
+        "use": "Better than alpha-GPC",
+        "reality": "In dementia, a 2025 meta-analysis favored alpha-GPC on overall clinical state, with no difference on memory tests.",
+        "refs": [
+          "sagaro-2025"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Citicoline supplies choline and cytidine, two building blocks your brain uses for cell membranes and signaling. It is well tolerated. It may help memory a little in older people, but experts disagree about whether that is proven.",
+      "physiology": "Citicoline breaks down into choline and cytidine, which becomes uridine in people. Both feed the pathway that makes phosphatidylcholine for nerve membranes.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Cell membrane integrity",
+          "effect": "Supplies parts for nerve cell membranes."
+        },
+        {
+          "pathway": "Neurotransmitter modulation",
+          "effect": "Provides choline for acetylcholine."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Citicoline (CDP-choline inner salt)",
+        "rating": "Top-Tier",
+        "bioavailability": "Over 90% by most estimates",
+        "why": "The free form used in the main memory trial, and the one reviewed in Europe.",
+        "refs": [
+          "nakazaki-2021",
+          "efsa-ci-2024"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Citicoline sodium",
+        "rating": "Good",
+        "bioavailability": "Similar",
+        "why": "The usual drug form. Slightly less citicoline per mg.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Multi-ingredient \"brain\" blends with under 250 mg",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Good, but the dose is too small",
+        "why": "Below the amounts tested for memory.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "250–500 mg per day. Some trials used 1,000 mg.",
+      "food": "With or without food",
+      "timing_notes": "Take it early in the day.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "250–500 mg",
+          "note": "Allow 12 weeks before judging it."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Headache, stomach upset and trouble sleeping"
+      ],
+      "upper_limit": "No upper limit has been set. Trials have used up to 2,000 mg per day.",
+      "interactions": [
+        {
+          "with": "Alpha-GPC and choline",
+          "level": "caution",
+          "effect": "All of these supply choline. Pick one.",
+          "matches_ids": [
+            "alpha-gpc",
+            "choline"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Levodopa",
+          "level": "caution",
+          "effect": "It may strengthen this Parkinson's medicine. Ask your prescriber.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Huperzine A",
+          "level": "caution",
+          "effect": "Both raise acetylcholine. Too much can cause nausea, sweating and a slow heartbeat.",
+          "matches_ids": [
+            "huperzine-a"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Carnitine",
+          "level": "note",
+          "effect": "Gut bacteria turn both into TMAO, so levels can add up.",
+          "matches_ids": [
+            "l-carnitine",
+            "acetyl-l-carnitine"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Betaine",
+          "level": "note",
+          "effect": "Choline, folate and vitamin B12 work on the same homocysteine pathway, so benefits may overlap.",
+          "matches_ids": [
+            "betaine-anhydrous"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+        "Children, unless a doctor recommends it"
+      ],
+      "cycling": "No evidence for or against cycling."
+    },
+    "quality_checklist": [
+      "Lists mg of citicoline",
+      "At least 250 mg per serving",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "nakazaki-2021",
+        "citation": "Nakazaki E, et al. Citicoline and memory function in healthy older adults: a randomized, double-blind, placebo-controlled clinical trial. J Nutr. 2021;151(8):2153–2160.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33978188/"
+      },
+      {
+        "id": "efsa-ci-2024",
+        "citation": "EFSA Panel on Nutrition, Novel Foods and Food Allergens. 'Citicoline' and support of the memory function: evaluation of a health claim pursuant to Article 13(5) of Regulation (EC) No 1924/2006. EFSA J. 2024;22(7):e8861.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38966137/"
+      },
+      {
+        "id": "bonvicini-2023",
+        "citation": "Bonvicini M, et al. Is citicoline effective in preventing and slowing down dementia?-a systematic review and a meta-analysis. Nutrients. 2023;15(2):386.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36678257/"
+      },
+      {
+        "id": "hubner-2024",
+        "citation": "Hübner IB, et al. Use of citicoline in attention-deficit/hyperactivity disorder: a pilot study. Clin Neuropharmacol. 2024;47(5):146–149.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38976279/"
+      },
+      {
+        "id": "sagaro-2025",
+        "citation": "Sagaro GG, Amenta F. Comparison of the effects of choline alphoscerate and citicoline in patients with dementia disorders: a systematic review and meta-analysis. Front Neurol. 2025;16:1649661.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41426989/"
+      }
+    ]
+  },
+  {
+    "id": "choline",
+    "name": "Choline",
+    "aliases": [
+      "Choline bitartrate",
+      "Phosphatidylcholine",
+      "Lecithin"
+    ],
+    "categories": [
+      "cognitive",
+      "vitamins"
+    ],
+    "primary_tags": [
+      "Cholinergic",
+      "Enzyme Cofactor"
+    ],
+    "evidence_tier": "Tier C (Preliminary/Anecdotal)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Supporting a baby's brain development in pregnancy",
+        "finding": "In a small controlled feeding trial, babies processed information faster when mothers took 930 mg a day in the last trimester instead of 480 mg. A second trial confirmed changes in choline markers.",
+        "strength": "Limited",
+        "refs": [
+          "caudill-2018",
+          "taesuwan-2021"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Sharper memory in healthy adults",
+        "reality": "People who eat more choline tend to score better on tests, but that does not prove a supplement works.",
+        "refs": [
+          "guan-2024"
+        ]
+      },
+      {
+        "use": "More is always better",
+        "reality": "Higher blood choline is linked to more heart disease and deaths in population studies. The reason is unclear.",
+        "refs": [
+          "yang-2023"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Choline is an essential nutrient for your liver, cell membranes and memory chemistry. Eggs, meat, fish and soy are the best sources. Many people fall short of the recommended amount, including many who are pregnant, but true deficiency is rare.",
+      "physiology": "Choline is used to make phosphatidylcholine for membranes and fat transport out of the liver, acetylcholine for nerve signaling, and betaine for methylation.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Cell membrane integrity",
+          "effect": "Forms the main fat in cell membranes."
+        },
+        {
+          "pathway": "Methylation",
+          "effect": "Becomes betaine, which recycles homocysteine."
+        },
+        {
+          "pathway": "Neurotransmitter modulation",
+          "effect": "Raw material for acetylcholine."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Eggs and other food",
+        "rating": "Top-Tier",
+        "bioavailability": "High",
+        "why": "Two eggs supply about 300 mg, along with protein. The simplest option.",
+        "refs": []
+      },
+      {
+        "rank": 2,
+        "form": "Choline bitartrate",
+        "rating": "Good",
+        "bioavailability": "High",
+        "why": "Cheap, and common in prenatal vitamins. About 40% choline by weight. Can cause a fishy smell at high doses.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Phosphatidylcholine or lecithin",
+        "rating": "Good",
+        "bioavailability": "High, slower",
+        "why": "Less fishy smell, but only about 13% choline, so doses are large.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Multivitamins with a token amount",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Good, but the dose is tiny",
+        "why": "Many contain under 60 mg, or none.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "Total needs from all sources: 425 mg per day for women, 550 mg for men, 450 mg in pregnancy and 550 mg when breastfeeding. Supplement only the gap.",
+      "food": "With food",
+      "timing_notes": "Check your prenatal vitamin, because many leave it out.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "100–350 mg",
+          "note": "Only to fill the gap in your diet."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Fishy body odor, sweating, stomach upset and low blood pressure at high doses"
+      ],
+      "upper_limit": "3,500 mg per day for adults.",
+      "interactions": [
+        {
+          "with": "Alpha-GPC and citicoline",
+          "level": "caution",
+          "effect": "All of these supply choline. Pick one.",
+          "matches_ids": [
+            "alpha-gpc",
+            "citicoline"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Carnitine",
+          "level": "note",
+          "effect": "Gut bacteria turn both into TMAO, so levels can add up.",
+          "matches_ids": [
+            "l-carnitine",
+            "acetyl-l-carnitine"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Betaine",
+          "level": "note",
+          "effect": "Choline, folate and vitamin B12 work on the same homocysteine pathway, so benefits may overlap.",
+          "matches_ids": [
+            "betaine-anhydrous"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with trimethylaminuria (fish odor syndrome)",
+        "People with bipolar disorder or Parkinson's disease, unless a clinician agrees"
+      ],
+      "cycling": "No need to cycle."
+    },
+    "quality_checklist": [
+      "Lists mg of choline, not only choline bitartrate",
+      "Prenatal vitamin with a meaningful amount of choline",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "caudill-2018",
+        "citation": "Caudill MA, et al. Maternal choline supplementation during the third trimester of pregnancy improves infant information processing speed: a randomized, double-blind, controlled feeding study. FASEB J. 2018;32(4):2172–2180.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29217669/"
+      },
+      {
+        "id": "taesuwan-2021",
+        "citation": "Taesuwan S, et al. Choline metabolome response to prenatal choline supplementation across pregnancy: a randomized controlled trial. FASEB J. 2021;35(12):e22063.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34820909/"
+      },
+      {
+        "id": "guan-2024",
+        "citation": "Guan F, et al. Vertical association between dietary total choline and L-alpha-glycerylphosphorylcholine and the cognitive function in Chinese adults aged over 55, result from China Health and Nutrition Survey 1997-2018. Nutrients. 2024;16(21):3713.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39519545/"
+      },
+      {
+        "id": "yang-2023",
+        "citation": "Yang Q, et al. Association of choline and betaine with the risk of cardiovascular disease and all-cause mortality: meta-analysis. Eur J Clin Invest. 2023;53(10):e14041.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37318151/"
+      }
+    ]
+  },
+  {
+    "id": "lions-mane",
+    "name": "Lion's Mane",
+    "aliases": [
+      "Hericium erinaceus",
+      "Yamabushitake",
+      "Hedgehog mushroom"
+    ],
+    "categories": [
+      "cognitive",
+      "mood"
+    ],
+    "primary_tags": [
+      "Cognitive"
+    ],
+    "evidence_tier": "Tier C (Preliminary/Anecdotal)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Mild cognitive problems in older adults",
+        "finding": "In a 30-person Japanese trial, 3 g a day for 16 weeks improved scores, and the gain faded within 4 weeks of stopping. A second 12-week trial improved one of three tests.",
+        "strength": "Limited",
+        "refs": [
+          "mori-2009",
+          "saitsu-2019"
+        ]
+      },
+      {
+        "use": "Small gains in attention, sleep quality and mood",
+        "finding": "A 2026 trial of 109 adults who felt their thinking had slipped found modest improvements over placebo.",
+        "strength": "Limited",
+        "refs": [
+          "daoust-2026"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Growing new brain cells",
+        "reality": "Seen in cells and animals. Nobody has shown it in people.",
+        "refs": []
+      },
+      {
+        "use": "An instant focus boost",
+        "reality": "A single dose sped up one test in a 41-person trial, with other results flat or slightly negative.",
+        "refs": [
+          "docherty-2023"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Lion's mane is an edible mushroom with a shaggy white look. A few small trials suggest mild benefits for memory or mood, mostly in older people with early problems. It is promising, not proven.",
+      "physiology": "Compounds called hericenones (fruiting body) and erinacines (mycelium) raise nerve growth factor in cells and animals. Whether enough reaches the human brain is unknown.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Gene transcription",
+          "effect": "Raises nerve growth factor in laboratory studies."
+        },
+        {
+          "pathway": "Gut microbiome",
+          "effect": "Its beta-glucans act as fiber."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Whole fruiting body powder",
+        "rating": "Good",
+        "bioavailability": "Not well measured",
+        "why": "The type used in the first positive trial, at 3 g a day.",
+        "refs": [
+          "mori-2009"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Fruiting body extract with stated beta-glucans",
+        "rating": "Good",
+        "bioavailability": "Not well measured",
+        "why": "A smaller dose. Look for 25% or more beta-glucans.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "Mycelium extract standardized to erinacine A",
+        "rating": "Situational",
+        "bioavailability": "Not well measured",
+        "why": "The type with the strongest animal data, and few human trials.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Mycelium grown on grain, not separated",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Mostly starch",
+        "why": "Can be largely rice or oats. High \"polysaccharides\" may just mean starch.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "1–3 g of fruiting body powder per day, or the label dose of an extract.",
+      "food": "With food",
+      "timing_notes": "Allow 8–16 weeks.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "1 g",
+          "note": "Up to 3 times a day with meals, as in the first trial."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Mild stomach upset",
+        "Rarely, a rash or breathing trouble from allergy"
+      ],
+      "upper_limit": "No upper limit has been set. Trials lasted up to 16 weeks here.",
+      "interactions": [
+        {
+          "with": "Blood thinners and diabetes medicines",
+          "level": "note",
+          "effect": "Animal studies hint at small effects on both. Human data are lacking.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People allergic to mushrooms",
+        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+      ],
+      "cycling": "No evidence for or against cycling."
+    },
+    "quality_checklist": [
+      "Says \"fruiting body\" and lists beta-glucans",
+      "No \"myceliated grain\" or \"polysaccharides\" only",
+      "Tested for heavy metals",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "mori-2009",
+        "citation": "Mori K, et al. Improving effects of the mushroom Yamabushitake (Hericium erinaceus) on mild cognitive impairment: a double-blind placebo-controlled clinical trial. Phytother Res. 2009;23(3):367–372.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18844328/"
+      },
+      {
+        "id": "saitsu-2019",
+        "citation": "Saitsu Y, et al. Improvement of cognitive functions by oral intake of Hericium erinaceus. Biomed Res. 2019;40(4):125–131.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31413233/"
+      },
+      {
+        "id": "daoust-2026",
+        "citation": "Daoust J, et al. A randomized, double-blind, placebo-controlled study evaluating the impact of Hericium erinaceus (Lion's mane) on cognitive performance and wellbeing. Front Nutr. 2026;13:1904820.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43202155/"
+      },
+      {
+        "id": "docherty-2023",
+        "citation": "Docherty S, et al. The acute and chronic effects of lion's mane mushroom supplementation on cognitive function, stress and mood in young adults: a double-blind, parallel groups, pilot study. Nutrients. 2023;15(22):4842.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38004235/"
+      }
+    ]
+  },
+  {
+    "id": "bacopa",
+    "name": "Bacopa Monnieri",
+    "aliases": [
+      "Brahmi",
+      "Water hyssop",
+      "Bacosides"
+    ],
+    "categories": [
+      "cognitive",
+      "mood"
+    ],
+    "primary_tags": [
+      "Cognitive",
+      "Adaptogen"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Better memory recall after about 12 weeks",
+        "finding": "A review found gains in 9 of 17 tests of free recall. A 2014 meta-analysis of 9 trials (518 people) found faster attention. But a 2025 trial found no cognitive benefit over placebo.",
+        "strength": "Moderate",
+        "refs": [
+          "pase-2012",
+          "kongkeaw-2014",
+          "lopresti-ba-2025"
+        ]
+      },
+      {
+        "use": "Less stress and mental fatigue",
+        "finding": "The same 2025 trial found lower stress reactivity and fatigue, which were secondary results.",
+        "strength": "Limited",
+        "refs": [
+          "lopresti-ba-2025"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Treating Alzheimer's disease",
+        "reality": "A review of 5 trials found no difference from placebo or donepezil, with very low certainty.",
+        "refs": [
+          "basheer-2022"
+        ]
+      },
+      {
+        "use": "A quick boost before an exam",
+        "reality": "It works slowly, if at all. Expect weeks, not hours.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Bacopa is a creeping herb from Ayurvedic medicine. It is one of the better-studied herbs for memory. If it helps, the benefit is modest, takes about three months and shows most in how well you recall things.",
+      "physiology": "Bacosides may affect acetylcholine, serotonin and antioxidant enzymes in the hippocampus. Most of this comes from animals.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Neurotransmitter modulation",
+          "effect": "May affect acetylcholine and serotonin."
+        },
+        {
+          "pathway": "Antioxidant defense",
+          "effect": "Raises antioxidant enzymes in animals."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Extract standardized to about 50–55% bacosides, 300 mg",
+        "rating": "Top-Tier",
+        "bioavailability": "Fat-soluble; better with food",
+        "why": "The type and dose in most positive trials.",
+        "refs": [
+          "pase-2012"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Higher-dose standardized extract (600 mg)",
+        "rating": "Situational",
+        "bioavailability": "Fat-soluble; better with food",
+        "why": "A 2026 network analysis ranked it best, though without head-to-head trials. More stomach upset is likely.",
+        "refs": [
+          "tiemtad-2026"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Whole herb powder",
+        "rating": "Situational",
+        "bioavailability": "Low, variable",
+        "why": "Traditional, but needs several grams and varies by batch.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Products without a bacoside percentage",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Unknown",
+        "why": "You cannot compare them with any trial.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "300 mg per day of an extract with about 50% bacosides.",
+      "food": "With fat",
+      "timing_notes": "Food greatly reduces nausea.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "300 mg",
+          "note": "With your main meal, for at least 12 weeks."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Nausea, cramps, loose stools and headache"
+      ],
+      "upper_limit": "No upper limit has been set. Few trials last beyond 6 months.",
+      "interactions": [
+        {
+          "with": "Dementia medicines (donepezil, rivastigmine, galantamine)",
+          "level": "caution",
+          "effect": "They may act on the same system. Ask your prescriber.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Thyroid medicines",
+          "level": "caution",
+          "effect": "It raised thyroid hormone in animals. Have your levels checked.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Anticholinergic medicines (some bladder, allergy and sleep medicines)",
+          "level": "note",
+          "effect": "They may work against each other.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with a slow heartbeat, stomach ulcers or an overactive thyroid",
+        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+      ],
+      "cycling": "No evidence for or against cycling."
+    },
+    "quality_checklist": [
+      "States the bacoside percentage",
+      "Tested for heavy metals, a known problem with some Ayurvedic herbs",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "pase-2012",
+        "citation": "Pase MP, et al. The cognitive-enhancing effects of Bacopa monnieri: a systematic review of randomized, controlled human clinical trials. J Altern Complement Med. 2012;18(7):647–652.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22747190/"
+      },
+      {
+        "id": "kongkeaw-2014",
+        "citation": "Kongkeaw C, et al. Meta-analysis of randomized controlled trials on cognitive effects of Bacopa monnieri extract. J Ethnopharmacol. 2014;151(1):528–535.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24252493/"
+      },
+      {
+        "id": "lopresti-ba-2025",
+        "citation": "Lopresti AL, Smith SJ. The effects of a Bacopa monnieri extract (Bacumen®) on cognition, stress, and fatigue in healthy adults: a randomized, double-blind, placebo-controlled trial. Clin Drug Investig. 2025;45(12):967–982.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41091332/"
+      },
+      {
+        "id": "basheer-2022",
+        "citation": "Basheer A, et al. Use of Bacopa monnieri in the treatment of dementia due to Alzheimer disease: systematic review of randomized controlled trials. Interact J Med Res. 2022;11(2):e38542.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35612544/"
+      },
+      {
+        "id": "tiemtad-2026",
+        "citation": "Tiemtad P, et al. Comparative effects of Bacopa monnieri and Ginkgo biloba on cognitive functions: a systematic review and network meta-analysis. Phytomedicine. 2026;153:157915.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41678913/"
+      }
+    ]
+  },
+  {
+    "id": "l-tyrosine",
+    "name": "L-Tyrosine",
+    "aliases": [
+      "Tyrosine",
+      "N-acetyl L-tyrosine",
+      "NALT"
+    ],
+    "categories": [
+      "cognitive",
+      "mood"
+    ],
+    "primary_tags": [
+      "Dopaminergic",
+      "Cognitive"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Protecting thinking under acute stress",
+        "finding": "Two reviews found that a dose before cold, sleep loss or heavy mental load helps protect working memory. It does not lift performance when you are rested.",
+        "strength": "Moderate",
+        "refs": [
+          "jongkees-2015",
+          "hase-2015"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Better exercise performance",
+        "reality": "Reviews found little effect, and a 2025 trial in soccer players in the heat found none.",
+        "refs": [
+          "hase-2015",
+          "donnan-2025"
+        ]
+      },
+      {
+        "use": "Treating depression or ADHD",
+        "reality": "Reviews see limited potential for treating clinical disorders.",
+        "refs": [
+          "jongkees-2015"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Tyrosine is an amino acid your body uses to make dopamine and adrenaline. When stress drains those, extra tyrosine can help you hold your focus. On a normal day, you probably will not notice anything.",
+      "physiology": "Tyrosine hydroxylase turns tyrosine into L-DOPA, then dopamine and norepinephrine. Extra tyrosine only matters when neurons are firing fast enough to run low.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "Little direct effect in most people. It restored normal skin vessel narrowing in the cold in older adults."
+      },
+      "pathways": [
+        {
+          "pathway": "Neurotransmitter modulation",
+          "effect": "Raw material for dopamine and norepinephrine."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Free-form L-tyrosine",
+        "rating": "Top-Tier",
+        "bioavailability": "High",
+        "why": "The form used in the research. Cheap, but dissolves poorly.",
+        "refs": [
+          "jongkees-2015"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Protein-rich food",
+        "rating": "Good",
+        "bioavailability": "High",
+        "why": "A chicken breast supplies about 1–2 g, but other amino acids compete with it for entry to the brain.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "N-acetyl L-tyrosine (NALT)",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Poor; much of it leaves in urine",
+        "why": "Dissolves better, costs more, and raises tyrosine less.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "Studies used about 100–150 mg per kg of body weight, roughly 7–10 g. Common products give 500–2,000 mg, which is less well tested.",
+      "food": "Fasted",
+      "timing_notes": "30–60 minutes before the stressful task, away from protein.",
+      "schedule": [
+        {
+          "slot": "Pre-Workout",
+          "dose": "1–2 g",
+          "note": "Before a demanding task. Not needed daily."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Nausea, headache and heartburn at high doses"
+      ],
+      "upper_limit": "No upper limit has been set. Trials mostly tested single doses.",
+      "interactions": [
+        {
+          "with": "MAO inhibitors",
+          "level": "avoid",
+          "effect": "Together they may cause a dangerous rise in blood pressure.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Levodopa",
+          "level": "avoid",
+          "effect": "They compete for absorption, so the medicine may work less well.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Thyroid hormone",
+          "level": "caution",
+          "effect": "Tyrosine is a building block of thyroid hormone. Ask your doctor.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with an overactive thyroid or Graves' disease",
+        "People with phenylketonuria, unless their clinic recommends it",
+        "People with a history of melanoma, unless a clinician agrees",
+        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+      ],
+      "cycling": "Use it on demand."
+    },
+    "quality_checklist": [
+      "Says L-tyrosine, not N-acetyl",
+      "500 mg or more per capsule",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "jongkees-2015",
+        "citation": "Jongkees BJ, et al. Effect of tyrosine supplementation on clinical and healthy populations under stress or cognitive demands--a review. J Psychiatr Res. 2015;70:50–57.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26424423/"
+      },
+      {
+        "id": "hase-2015",
+        "citation": "Hase A, et al. Behavioral and cognitive effects of tyrosine intake in healthy human adults. Pharmacol Biochem Behav. 2015;133:1–6.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25797188/"
+      },
+      {
+        "id": "donnan-2025",
+        "citation": "Donnan KJ, et al. Tyrosine supplementation is ineffective in facilitating soccer players' physical and cognitive performance during high-intensity intermittent exercise in hot conditions. PLoS One. 2025;20(1):e0317486.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39820592/"
+      },
+      {
+        "id": "lang-2017",
+        "citation": "Lang JA, Smaller KA. Oral L-tyrosine supplementation augments the vasoconstriction response to whole-body cooling in older adults. Exp Physiol. 2017;102(7):835–844.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28477375/"
+      }
+    ]
+  },
+  {
+    "id": "caffeine",
+    "name": "Caffeine (with L-Theanine)",
+    "aliases": [
+      "Caffeine anhydrous",
+      "Coffee",
+      "Green tea extract",
+      "Guarana",
+      "Caffeine + L-theanine"
+    ],
+    "categories": [
+      "cognitive",
+      "endurance",
+      "muscle"
+    ],
+    "primary_tags": [
+      "Stimulant",
+      "Vasoconstrictor",
+      "Dopaminergic",
+      "Endurance"
+    ],
+    "evidence_tier": "Tier A (Strong Human RCTs)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Sharper attention and faster reactions, especially when tired",
+        "finding": "A 2020 meta-analysis found that caffeine after sleep loss improved attention, reaction time and driving control. A 2026 review in military personnel agrees.",
+        "strength": "Strong",
+        "refs": [
+          "irwin-2020",
+          "wang-2026"
+        ]
+      },
+      {
+        "use": "Better endurance and power",
+        "finding": "The sports nutrition society's position stand supports 3–6 mg per kg of body weight before exercise.",
+        "strength": "Strong",
+        "refs": [
+          "guest-2021"
+        ]
+      },
+      {
+        "use": "Smoother focus with L-theanine",
+        "finding": "A 2025 meta-analysis found small gains in attention accuracy with the combination, though the size is uncertain.",
+        "strength": "Moderate",
+        "refs": [
+          "payne-2025"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "It replaces lost sleep",
+        "reality": "It hides tiredness, and then takes sleep away. Caffeine cut sleep by 45 minutes on average in a meta-analysis.",
+        "refs": [
+          "gardiner-2023"
+        ]
+      },
+      {
+        "use": "L-theanine cancels out caffeine's side effects",
+        "reality": "Many people feel calmer, but proof is limited and it will not protect you from too much caffeine.",
+        "refs": []
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Caffeine blocks the brain signal that makes you feel tired. It is the best-proven focus and performance supplement there is. Adding L-theanine, an amino acid from tea, may smooth out the effect. Timing matters, because it can harm your sleep.",
+      "physiology": "Caffeine blocks adenosine A1 and A2A receptors, which raises alertness and dopamine signaling. It is mainly broken down by the enzyme CYP1A2, whose speed differs between people. Its half-life is about 5 hours.",
+      "vascular_effect": {
+        "type": "vasoconstrictor",
+        "note": "Narrows blood vessels in the brain and briefly raises blood pressure. Withdrawal widens them again, which causes headaches."
+      },
+      "pathways": [
+        {
+          "pathway": "Neurotransmitter modulation",
+          "effect": "Blocks adenosine, the tiredness signal."
+        },
+        {
+          "pathway": "Nitric oxide & blood flow",
+          "effect": "Narrows brain blood vessels."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Caffeine 100 mg + L-theanine 200 mg",
+        "rating": "Top-Tier",
+        "bioavailability": "Nearly 100%",
+        "why": "A sensible focus dose. One or two parts theanine to one part caffeine is common in products.",
+        "refs": [
+          "payne-2025"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Caffeine anhydrous tablets",
+        "rating": "Top-Tier",
+        "bioavailability": "Nearly 100% within about 45 minutes",
+        "why": "Cheap and exact. The form in most exercise trials.",
+        "refs": [
+          "guest-2021"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Coffee or tea",
+        "rating": "Good",
+        "bioavailability": "Nearly 100%",
+        "why": "Pleasant and safe for most, but the dose varies from cup to cup.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Caffeine gum",
+        "rating": "Situational",
+        "bioavailability": "Faster, through the mouth",
+        "why": "Useful just before or during exercise.",
+        "refs": [
+          "guest-2021"
+        ]
+      },
+      {
+        "rank": 5,
+        "form": "Bulk caffeine powder",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "High, which is the problem",
+        "why": "One teaspoon can hold a deadly dose of several grams. Never buy it.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "50–200 mg for focus. 3–6 mg per kg of body weight before exercise.",
+      "food": "With or without food",
+      "timing_notes": "Stop at least 9 hours before bed for a coffee, and 13 hours for a strong pre-workout.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "100 mg, with 200 mg L-theanine if you like",
+          "note": "After waking, or before focused work."
+        },
+        {
+          "slot": "Pre-Workout",
+          "dose": "3 mg per kg",
+          "note": "45–60 minutes before, and only early in the day."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Jitters, fast heartbeat, anxiety and poor sleep",
+        "Headache and tiredness when you stop suddenly"
+      ],
+      "upper_limit": "400 mg per day from all sources for healthy adults, and 200 mg in pregnancy. A 2026 meta-analysis found more anxiety above 200 mg, but not below.",
+      "interactions": [
+        {
+          "with": "Other stimulants, including ADHD medicines and decongestants",
+          "level": "caution",
+          "effect": "They can add up to a racing heart and high blood pressure.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Ciprofloxacin, fluvoxamine and birth control pills",
+          "level": "caution",
+          "effect": "They slow caffeine breakdown, so it lasts longer and hits harder.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "MAO inhibitors",
+          "level": "avoid",
+          "effect": "High caffeine intake can cause a dangerous rise in blood pressure.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Lithium",
+          "level": "caution",
+          "effect": "Changing your caffeine intake can change lithium levels.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Creatine",
+          "level": "note",
+          "effect": "Some studies suggest that high caffeine intake blunts creatine's benefit during loading, but the evidence is weak. The combination may also upset the stomach.",
+          "matches_ids": [
+            "creatine-monohydrate"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Citrulline",
+          "level": "note",
+          "effect": "In one trial of 35 lifters, adding citrulline malate to caffeine gave no benefit beyond caffeine alone.",
+          "matches_ids": [
+            "l-citrulline"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "Sodium bicarbonate",
+          "level": "note",
+          "effect": "Each helps a little on its own. Pooled trials show no clear advantage from combining them.",
+          "matches_ids": [
+            "sodium-bicarbonate"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with heart rhythm problems, uncontrolled high blood pressure or panic disorder, unless a clinician agrees",
+        "Anyone pregnant should stay under 200 mg per day",
+        "Children"
+      ],
+      "cycling": "Tolerance builds within days. Cut back for 1–2 weeks to reset it, and taper to avoid headaches."
+    },
+    "quality_checklist": [
+      "States exact mg of caffeine from all sources, guarana included",
+      "100 mg per tablet, for easy control",
+      "A 2023 analysis found 4–35% more caffeine than declared in most supplements tested, so choose tested brands",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "irwin-2020",
+        "citation": "Irwin C, et al. Effects of acute caffeine consumption following sleep loss on cognitive, physical, occupational and driving performance: a systematic review and meta-analysis. Neurosci Biobehav Rev. 2020;108:877–888.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31837359/"
+      },
+      {
+        "id": "wang-2026",
+        "citation": "Wang R, et al. Acute caffeine supplementation as a nutrition-based strategy to mitigate sleep-loss-related cognitive and operational performance impairments in military personnel: a systematic review and meta-analysis. Front Nutr. 2026;13:1893033.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42761483/"
+      },
+      {
+        "id": "guest-2021",
+        "citation": "Guest NS, et al. International society of sports nutrition position stand: caffeine and exercise performance. J Int Soc Sports Nutr. 2021;18(1):1.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33388079/"
+      },
+      {
+        "id": "payne-2025",
+        "citation": "Payne ER, et al. Effects of tea (Camellia sinensis) or its bioactive compounds l-theanine or l-theanine plus caffeine on cognition, sleep, and mood in healthy participants: a systematic review and meta-analysis of randomized controlled trials. Nutr Rev. 2025;83(10):1873–1891.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40314930/"
+      },
+      {
+        "id": "gardiner-2023",
+        "citation": "Gardiner C, et al. The effect of caffeine on subsequent sleep: a systematic review and meta-analysis. Sleep Med Rev. 2023;69:101764.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36870101/"
+      },
+      {
+        "id": "zhang-2026",
+        "citation": "Zhang A, et al. Effects of caffeine intake on depressive and anxiety symptoms: a systematic review and meta-analysis of randomized controlled trials. Front Nutr. 2026;13:1950050.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43022033/"
+      },
+      {
+        "id": "kalisz-2023",
+        "citation": "Kalisz O, et al. A determination of the caffeine content in dietary supplements according to green chemistry principles. Foods. 2023;12(13):2474.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37444212/"
+      }
+    ]
+  },
+  {
+    "id": "ginkgo",
+    "name": "Ginkgo Biloba",
+    "aliases": [
+      "EGb 761",
+      "Maidenhair tree extract"
+    ],
+    "categories": [
+      "cognitive",
+      "health"
+    ],
+    "primary_tags": [
+      "Vasodilator",
+      "Antioxidant",
+      "Cognitive"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Small benefits for people who already have dementia",
+        "finding": "The 2026 Cochrane review found that there may be small to moderate benefits at six months for thinking, daily activities and overall state.",
+        "strength": "Moderate",
+        "refs": [
+          "wieland-2026"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Preventing dementia",
+        "reality": "Two large trials say no. In 3,069 older Americans and 2,854 older French adults, 240 mg a day did not lower the rate of dementia.",
+        "refs": [
+          "dekosky-2008",
+          "vellas-2012"
+        ]
+      },
+      {
+        "use": "Helping mild cognitive impairment",
+        "reality": "The Cochrane review found that it probably has little or no effect at six months.",
+        "refs": [
+          "wieland-2026"
+        ]
+      },
+      {
+        "use": "Easing ringing in the ears",
+        "reality": "A Cochrane review found that benefits and harms remain uncertain.",
+        "refs": [
+          "sereda-2022"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Ginkgo leaf extract is one of the most studied herbs. It may help a little once someone has dementia. It does not prevent dementia, and there is no good reason to take it for memory if you are healthy.",
+      "physiology": "Its flavonoids and terpene lactones scavenge free radicals, block platelet-activating factor in laboratory studies and may lower blood viscosity.",
+      "vascular_effect": {
+        "type": "vasodilator",
+        "note": "Mild vasodilator. It may improve blood flow in small vessels."
+      },
+      "pathways": [
+        {
+          "pathway": "Nitric oxide & blood flow",
+          "effect": "May improve flow in small vessels."
+        },
+        {
+          "pathway": "Antioxidant defense",
+          "effect": "Its flavonoids neutralize free radicals."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "EGb 761 or an equal extract (22–27% flavone glycosides, 5–7% terpene lactones, under 5 ppm ginkgolic acid)",
+        "rating": "Top-Tier",
+        "bioavailability": "Good",
+        "why": "The extract used in the big trials.",
+        "refs": [
+          "dekosky-2008",
+          "vellas-2012"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Generic \"24/6\" extract, third-party tested",
+        "rating": "Good",
+        "bioavailability": "Good",
+        "why": "Similar on paper. In a 2025 study, 4 of 19 ginkgo products were adulterated.",
+        "refs": [
+          "grazina-2025"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Leaf powder or tea",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Low, variable",
+        "why": "Low in active compounds, and may contain irritating ginkgolic acids.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Ginkgo seeds",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Toxic",
+        "why": "Raw or roasted seeds can cause seizures.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "240 mg per day of standardized extract, in one or two doses.",
+      "food": "With food",
+      "timing_notes": "Any benefit in dementia took about six months.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "120 mg",
+          "note": "With breakfast."
+        },
+        {
+          "slot": "Evening",
+          "dose": "120 mg",
+          "note": "With dinner."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Headache, stomach upset, dizziness and allergic skin reactions"
+      ],
+      "upper_limit": "No upper limit has been set. Trials used 240 mg per day for up to 5 years. A meta-analysis of standardized extract found no change in blood clotting tests, but a 2025 hospital study linked some drug combinations to bleeding.",
+      "interactions": [
+        {
+          "with": "Warfarin and similar blood thinners and antiplatelet medicines",
+          "level": "caution",
+          "effect": "Can add to the bleeding risk of blood thinners and high-dose vitamin E. Ask your prescriber or pharmacist first.",
+          "matches_ids": [],
+          "matches_tags": [
+            "Blood Thinning"
+          ]
+        },
+        {
+          "with": "Seizure medicines",
+          "level": "caution",
+          "effect": "It may lower the seizure threshold or drug levels.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Efavirenz and some other medicines",
+          "level": "caution",
+          "effect": "It may lower drug levels. Check with your pharmacist.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with epilepsy or a bleeding disorder",
+        "People having surgery soon. Ask your surgeon when to stop",
+        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+      ],
+      "cycling": "Stop after 6 months if there is no benefit."
+    },
+    "quality_checklist": [
+      "States 24% flavone glycosides and 6% terpene lactones",
+      "Ginkgolic acid under 5 ppm",
+      "Independent identity test, because adulteration is common",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "wieland-2026",
+        "citation": "Wieland LS, et al. Ginkgo biloba for cognitive impairment and dementia. Cochrane Database Syst Rev. 2026;2:CD013661.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41641880/"
+      },
+      {
+        "id": "dekosky-2008",
+        "citation": "DeKosky ST, et al. Ginkgo biloba for prevention of dementia: a randomized controlled trial. JAMA. 2008;300(19):2253–2262.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19017911/"
+      },
+      {
+        "id": "vellas-2012",
+        "citation": "Vellas B, et al. Long-term use of standardised Ginkgo biloba extract for the prevention of Alzheimer's disease (GuidAge): a randomised placebo-controlled trial. Lancet Neurol. 2012;11(10):851–859.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22959217/"
+      },
+      {
+        "id": "sereda-2022",
+        "citation": "Sereda M, et al. Ginkgo biloba for tinnitus. Cochrane Database Syst Rev. 2022;11:CD013514.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36383762/"
+      },
+      {
+        "id": "grazina-2025",
+        "citation": "Grazina L, et al. Towards botanical authentication of ginkgo food supplements: a holistic approach based on phytochemical and genomic markers. Foods. 2025;14(17):3111.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40941227/"
+      },
+      {
+        "id": "kellermann-2011",
+        "citation": "Kellermann AJ, Kloft C. Is there a risk of bleeding associated with standardized Ginkgo biloba extract therapy? A systematic review and meta-analysis. Pharmacotherapy. 2011;31(5):490–502.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21923430/"
+      },
+      {
+        "id": "mai-2025",
+        "citation": "Mai NTQ, et al. Impact of Ginkgo biloba drug interactions on bleeding risk and coagulation profiles: a comprehensive analysis. PLoS One. 2025;20(4):e0321804.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40198642/"
+      }
+    ]
+  },
+  {
+    "id": "huperzine-a",
+    "name": "Huperzine A",
+    "aliases": [
+      "Huperzia serrata",
+      "Chinese club moss",
+      "Toothed clubmoss"
+    ],
+    "categories": [
+      "cognitive"
+    ],
+    "primary_tags": [
+      "Cholinergic",
+      "Cognitive"
+    ],
+    "evidence_tier": "Tier C (Preliminary/Anecdotal)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Symptoms of Alzheimer's disease, with weak evidence",
+        "finding": "A 2013 meta-analysis found improved scores, but in mostly poor-quality trials. A US phase II trial missed its main goal at 200 mcg twice daily. Cochrane found too little evidence to recommend it.",
+        "strength": "Limited",
+        "refs": [
+          "yang-2013",
+          "rafii-2011",
+          "li-2008"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Better focus for study or workouts",
+        "reality": "A crossover trial found no gain in thinking during exercise, and people rated the exercise as harder.",
+        "refs": [
+          "wessinger-2021"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Huperzine A is a purified compound from club moss. It works like prescription Alzheimer's medicines, by slowing the breakdown of acetylcholine. That makes it more of a drug than a food supplement, with real side effects.",
+      "physiology": "It reversibly blocks acetylcholinesterase, so acetylcholine stays longer between nerve cells. It has a long half-life of roughly 10–14 hours, so daily doses can build up.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Neurotransmitter modulation",
+          "effect": "Slows the breakdown of acetylcholine."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Purified (-)-huperzine A with a tested mcg dose",
+        "rating": "Good",
+        "bioavailability": "High",
+        "why": "The natural form used in trials. An accurate dose matters because it is potent.",
+        "refs": [
+          "rafii-2011"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Huperzia serrata extract standardized to 1%",
+        "rating": "Situational",
+        "bioavailability": "High",
+        "why": "Fine if tested. A 2026 study of 18 products found anything from 43% less to 60% more than the label said. One product had none.",
+        "refs": [
+          "katragunta-2026"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "Synthetic racemic huperzine A",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "High, but half is the weaker mirror form",
+        "why": "Two of the 18 products looked like this.",
+        "refs": [
+          "katragunta-2026"
+        ]
+      },
+      {
+        "rank": 4,
+        "form": "Pre-workout or \"nootropic\" blends",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Unknown",
+        "why": "Mixed with stimulants and other choline boosters, often with a hidden dose.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "50–200 mcg per day in supplements. Alzheimer's trials used 200–400 mcg twice daily under medical care.",
+      "food": "With or without food",
+      "timing_notes": "Micrograms, not milligrams.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "50–100 mcg",
+          "note": "Not every day."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Nausea, diarrhea, sweating, muscle twitching and vivid dreams",
+        "Slow heartbeat"
+      ],
+      "upper_limit": "No upper limit has been set. Do not go above 200 mcg per day without medical care.",
+      "interactions": [
+        {
+          "with": "Dementia medicines (donepezil, rivastigmine, galantamine)",
+          "level": "avoid",
+          "effect": "They do the same thing. Together they can cause a dangerously slow heartbeat.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Beta-blockers and other medicines that slow the heart",
+          "level": "caution",
+          "effect": "The heart may slow too much.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Anticholinergic medicines (some bladder, allergy and sleep medicines)",
+          "level": "caution",
+          "effect": "They work against each other.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Alpha-GPC and citicoline",
+          "level": "caution",
+          "effect": "Both raise acetylcholine. Too much can cause nausea, sweating and a slow heartbeat.",
+          "matches_ids": [
+            "alpha-gpc",
+            "citicoline"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with a slow heartbeat, heart block, asthma or COPD, epilepsy, stomach ulcers or a urinary blockage",
+        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+        "Children"
+      ],
+      "cycling": "Many people take breaks because it lingers in the body. There is no trial evidence on the best schedule."
+    },
+    "quality_checklist": [
+      "Third-party tested for exact mcg",
+      "States (-)-huperzine A or natural source",
+      "50 mcg tablets, for a careful start",
+      "Third-party tested (USP Verified or NSF Certified)"
+    ],
+    "references": [
+      {
+        "id": "yang-2013",
+        "citation": "Yang G, et al. Huperzine A for Alzheimer's disease: a systematic review and meta-analysis of randomized clinical trials. PLoS One. 2013;8(9):e74916.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24086396/"
+      },
+      {
+        "id": "rafii-2011",
+        "citation": "Rafii MS, et al. A phase II trial of huperzine A in mild to moderate Alzheimer disease. Neurology. 2011;76(16):1389–1394.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21502597/"
+      },
+      {
+        "id": "li-2008",
+        "citation": "Li J, et al. Huperzine A for Alzheimer's disease. Cochrane Database Syst Rev. 2008;(2):CD005592.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18425924/"
+      },
+      {
+        "id": "wessinger-2021",
+        "citation": "Wessinger CM, et al. Effect of huperzine A on cognitive function and perception of effort during exercise: a randomized double-blind crossover trial. Int J Exerc Sci. 2021;14(2):727–741.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34567353/"
+      },
+      {
+        "id": "katragunta-2026",
+        "citation": "Katragunta K, et al. Enantiopurity and quantification of huperzine A in Huperzia serrata dietary supplements using green SFC-MS combined with LC-QToF-MS-based untargeted metabolomics. Planta Med. 2026.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43057325/"
+      }
+    ]
+  },
+  {
+    "id": "acetyl-l-carnitine",
+    "name": "Acetyl-L-Carnitine (ALCAR)",
+    "aliases": [
+      "ALCAR",
+      "ALC",
+      "Acetylcarnitine"
+    ],
+    "categories": [
+      "cognitive",
+      "mood"
+    ],
+    "primary_tags": [
+      "Cognitive",
+      "Mood"
+    ],
+    "evidence_tier": "Tier B (Moderate/Mixed)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Easing depressive symptoms",
+        "finding": "A 2018 meta-analysis of 12 trials found fewer symptoms than placebo and results similar to antidepressants in 3 trials. A 2026 review agrees and sees more benefit in older adults. Results varied a lot between trials.",
+        "strength": "Moderate",
+        "refs": [
+          "veronese-2018",
+          "kumar-2026"
+        ]
+      },
+      {
+        "use": "Slowing mild cognitive impairment and early Alzheimer's disease",
+        "finding": "A 2003 meta-analysis found a small advantage over placebo with 1.5–3 g a day. Newer large trials are lacking.",
+        "strength": "Limited",
+        "refs": [
+          "montgomery-2003"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Treating diabetic nerve pain",
+        "reality": "A Cochrane review is very uncertain that it helps.",
+        "refs": [
+          "rolim-2019"
+        ]
+      },
+      {
+        "use": "Preventing nerve damage from chemotherapy",
+        "reality": "It made things worse. In a trial of 409 women on taxane drugs, those on ALCAR for 24 weeks had worse nerve symptoms over two years.",
+        "refs": [
+          "hershman-2018"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "ALCAR is carnitine with an acetyl group attached, which helps it reach the brain. The most promising use is mood in older adults. It is not the best choice for exercise, and it can harm people having certain chemotherapy.",
+      "physiology": "ALCAR carries fatty acids into mitochondria and donates acetyl groups that can feed acetylcholine production. It may also change how genes for glutamate receptors are switched on.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Mitochondrial function",
+          "effect": "Helps cells use fat for energy."
+        },
+        {
+          "pathway": "Neurotransmitter modulation",
+          "effect": "May support acetylcholine and glutamate balance."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Acetyl-L-carnitine HCl",
+        "rating": "Top-Tier",
+        "bioavailability": "Low to moderate, but reaches the brain",
+        "why": "The form in the mood and memory trials.",
+        "refs": [
+          "veronese-2018"
+        ]
+      },
+      {
+        "rank": 2,
+        "form": "Acetyl-L-carnitine arginate",
+        "rating": "Situational",
+        "bioavailability": "Unclear",
+        "why": "Patented and pricier, with little human data.",
+        "refs": []
+      },
+      {
+        "rank": 3,
+        "form": "L-carnitine tartrate taken for brain benefits",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Does not reach the brain as well",
+        "why": "Better suited to exercise. See the L-Carnitine entry.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "1–3 g per day, split into two or three doses.",
+      "food": "With or without food",
+      "timing_notes": "Take it before mid-afternoon if it keeps you awake.",
+      "schedule": [
+        {
+          "slot": "Morning",
+          "dose": "500–1,000 mg",
+          "note": "A second dose at lunch if needed."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Nausea, restlessness, trouble sleeping and fishy body odor"
+      ],
+      "upper_limit": "No upper limit has been set. Trials used up to 3 g per day.",
+      "interactions": [
+        {
+          "with": "Taxane chemotherapy (such as paclitaxel)",
+          "level": "avoid",
+          "effect": "It worsened nerve damage in a large trial.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Warfarin and similar blood thinners",
+          "level": "caution",
+          "effect": "Carnitine may strengthen the effect. Have your INR checked.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Thyroid hormone",
+          "level": "note",
+          "effect": "Carnitine may weaken its effect.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Choline supplements",
+          "level": "note",
+          "effect": "Gut bacteria turn both into TMAO, so levels can add up.",
+          "matches_ids": [
+            "choline",
+            "alpha-gpc",
+            "citicoline"
+          ],
+          "matches_tags": []
+        },
+        {
+          "with": "L-Carnitine",
+          "level": "note",
+          "effect": "Both are forms of carnitine. Count them together.",
+          "matches_ids": [
+            "l-carnitine"
+          ],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People having chemotherapy",
+        "People with a seizure disorder or bipolar disorder, unless a clinician agrees",
+        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking"
+      ],
+      "cycling": "No evidence for or against cycling. Do not stop a prescribed antidepressant to try it."
+    },
+    "quality_checklist": [
+      "Says acetyl-L-carnitine, not just \"carnitine\"",
+      "500 mg or more per capsule",
+      "Sealed against moisture",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "veronese-2018",
+        "citation": "Veronese N, et al. Acetyl-L-carnitine supplementation and the treatment of depressive symptoms: a systematic review and meta-analysis. Psychosom Med. 2018;80(2):154–159.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29076953/"
+      },
+      {
+        "id": "kumar-2026",
+        "citation": "Kumar R, et al. Current evidence of acetyl-L-carnitine use in mood disorders-: a systematic review and meta-analysis. Neuropsychiatr Dis Treat. 2026;22:586506.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42261369/"
+      },
+      {
+        "id": "montgomery-2003",
+        "citation": "Montgomery SA, et al. Meta-analysis of double blind randomized controlled clinical trials of acetyl-L-carnitine versus placebo in the treatment of mild cognitive impairment and mild Alzheimer's disease. Int Clin Psychopharmacol. 2003;18(2):61–71.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12598816/"
+      },
+      {
+        "id": "rolim-2019",
+        "citation": "Rolim LC, et al. Acetyl-L-carnitine for the treatment of diabetic peripheral neuropathy. Cochrane Database Syst Rev. 2019;6:CD011265.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31201734/"
+      },
+      {
+        "id": "hershman-2018",
+        "citation": "Hershman DL, et al. Two-year trends of taxane-induced neuropathy in women enrolled in a randomized trial of acetyl-L-carnitine (SWOG S0715). J Natl Cancer Inst. 2018;110(6):669–676.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29361042/"
+      }
+    ]
+  },
+  {
+    "id": "phosphatidylserine",
+    "name": "Phosphatidylserine",
+    "aliases": [
+      "PS",
+      "Soy-PS",
+      "Sunflower PS"
+    ],
+    "categories": [
+      "cognitive",
+      "mood"
+    ],
+    "primary_tags": [
+      "Cognitive"
+    ],
+    "evidence_tier": "Tier C (Preliminary/Anecdotal)",
+    "research_status": "reviewed",
+    "proven_uses": [
+      {
+        "use": "Memory complaints in older adults",
+        "finding": "In a 6-month trial of 78 people, scores rose in every group, placebo included. Only people with low starting scores improved more on PS.",
+        "strength": "Limited",
+        "refs": [
+          "kato-2010"
+        ]
+      },
+      {
+        "use": "A smaller cortisol rise under stress",
+        "finding": "One trial found that 400 mg a day of a PS and phosphatidic acid mix normalized stress hormones in chronically stressed men, though they did not feel less stressed. A very small crossover trial found lower cortisol after exercise.",
+        "strength": "Limited",
+        "refs": [
+          "hellhammer-2014",
+          "starks-2008"
+        ]
+      },
+      {
+        "use": "Inattention in children with ADHD",
+        "finding": "A 2021 meta-analysis of 3 trials found a small benefit for inattention, but not for overall symptoms.",
+        "strength": "Limited",
+        "refs": [
+          "bruton-2021"
+        ]
+      }
+    ],
+    "anecdotal_uses": [
+      {
+        "use": "Building muscle by lowering cortisol",
+        "reality": "A small drop in cortisol after exercise has not been shown to add muscle or strength.",
+        "refs": []
+      },
+      {
+        "use": "An established brain supplement",
+        "reality": "A 2026 review of trials in mental disorders does not support it as an effective cognitive enhancer.",
+        "refs": [
+          "kucuksahin-2026"
+        ]
+      }
+    ],
+    "mechanism_of_action": {
+      "plain_english": "Phosphatidylserine is a fat found in brain cell membranes. Early research used a version from cow brains, which is no longer sold because of disease risk. Results with the modern plant versions are weaker and mixed.",
+      "physiology": "PS sits on the inner side of cell membranes, where it helps signaling proteins dock. It may calm the brain-adrenal stress response.",
+      "vascular_effect": {
+        "type": "neutral",
+        "note": "No meaningful direct effect on blood vessels at normal doses."
+      },
+      "pathways": [
+        {
+          "pathway": "Cell membrane integrity",
+          "effect": "A natural part of nerve cell membranes."
+        },
+        {
+          "pathway": "HPA axis modulation",
+          "effect": "May soften the cortisol response to stress."
+        }
+      ]
+    },
+    "best_forms": [
+      {
+        "rank": 1,
+        "form": "Sunflower PS, 100 mg softgels",
+        "rating": "Good",
+        "bioavailability": "Moderate",
+        "why": "Soy-free. Similar to soy PS, though tested less.",
+        "refs": []
+      },
+      {
+        "rank": 2,
+        "form": "Soy PS",
+        "rating": "Good",
+        "bioavailability": "Moderate",
+        "why": "The form in the memory trials.",
+        "refs": [
+          "kato-2010"
+        ]
+      },
+      {
+        "rank": 3,
+        "form": "PS bound to DHA",
+        "rating": "Situational",
+        "bioavailability": "Moderate",
+        "why": "Mostly tested in children with ADHD. Ask their doctor first.",
+        "refs": []
+      },
+      {
+        "rank": 4,
+        "form": "Bovine cortex PS",
+        "rating": "Avoid / Low-Bioavailability",
+        "bioavailability": "Good, but not worth the risk",
+        "why": "Comes from cow brains, with a possible risk of prion disease.",
+        "refs": []
+      }
+    ],
+    "typical_dosage": {
+      "range": "100 mg, one to three times per day.",
+      "food": "With fat",
+      "timing_notes": "Allow 6–12 weeks.",
+      "schedule": [
+        {
+          "slot": "With Meals",
+          "dose": "100 mg",
+          "note": "Up to 3 times a day."
+        }
+      ]
+    },
+    "safety_and_interactions": {
+      "side_effects": [
+        "Stomach upset and trouble sleeping, mostly at 300 mg or more"
+      ],
+      "upper_limit": "No upper limit has been set. Trials rarely exceed 400–600 mg per day.",
+      "interactions": [
+        {
+          "with": "Dementia medicines (donepezil, rivastigmine, galantamine)",
+          "level": "note",
+          "effect": "May add to cholinergic side effects.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Anticholinergic medicines (some bladder, allergy and sleep medicines)",
+          "level": "note",
+          "effect": "They may work against each other.",
+          "matches_ids": [],
+          "matches_tags": []
+        },
+        {
+          "with": "Warfarin and similar blood thinners",
+          "level": "note",
+          "effect": "A bleeding effect is possible in theory. Mention it to your prescriber.",
+          "matches_ids": [],
+          "matches_tags": []
+        }
+      ],
+      "who_should_avoid": [
+        "People with a soy allergy, who should choose sunflower PS",
+        "Anyone pregnant or breastfeeding, unless a clinician agrees, because data are lacking",
+        "Children, unless a doctor recommends it"
+      ],
+      "cycling": "No evidence for or against cycling."
+    },
+    "quality_checklist": [
+      "Lists mg of phosphatidylserine, not mg of \"PS complex\"",
+      "Plant source named",
+      "Third-party tested (NSF Certified for Sport or Informed Sport)"
+    ],
+    "references": [
+      {
+        "id": "kato-2010",
+        "citation": "Kato-Kataoka A, et al. Soybean-derived phosphatidylserine improves memory function of the elderly Japanese subjects with memory complaints. J Clin Biochem Nutr. 2010;47(3):246–255.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21103034/"
+      },
+      {
+        "id": "hellhammer-2014",
+        "citation": "Hellhammer J, et al. A soy-based phosphatidylserine/ phosphatidic acid complex (PAS) normalizes the stress reactivity of hypothalamus-pituitary-adrenal-axis in chronically stressed male subjects: a randomized, placebo-controlled study. Lipids Health Dis. 2014;13:121.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25081826/"
+      },
+      {
+        "id": "starks-2008",
+        "citation": "Starks MA, et al. The effects of phosphatidylserine on endocrine response to moderate intensity exercise. J Int Soc Sports Nutr. 2008;5:11.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18662395/"
+      },
+      {
+        "id": "bruton-2021",
+        "citation": "Bruton A, et al. Phosphatidylserine for the treatment of pediatric attention-deficit/hyperactivity disorder: a systematic review and meta-analysis. J Altern Complement Med. 2021;27(4):312–322.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33539192/"
+      },
+      {
+        "id": "kucuksahin-2026",
+        "citation": "Kucuksahin NG, et al. The impact of citicoline/phosphatidylserine supplementation on cognitive performance and executive functions in mental disorders: a systematic review of controlled trials. Hum Psychopharmacol. 2026;41(5):e70058.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42538853/"
+      }
+    ]
+  }
+]
