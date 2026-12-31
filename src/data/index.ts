@@ -2,7 +2,7 @@ import type { CategoryId } from '../schema/constants';
 import type { Supplement } from '../schema/supplement';
 import cognitive from './cognitive.json';
 import endurance from './endurance.json';
-import health from './health.json';
+import health from './longevity_health.json';
 import mood from './mood.json';
 import muscle from './muscle.json';
 import vitamins from './vitamins_minerals.json';
