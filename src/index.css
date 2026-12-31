@@ -1,0 +1,66 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/archivo/wdth.css';
+
+@theme inline {
+  --font-sans: 'Archivo Variable', 'Helvetica Neue', Arial, sans-serif;
+  --color-paper: var(--paper);
+  --color-raised: var(--raised);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+}
+
+:root {
+  color-scheme: light dark;
+  --paper: light-dark(#ffffff, #131313);
+  --raised: light-dark(#f2f2f0, #202020);
+  --ink: light-dark(#141414, #f3f3f1);
+  --soft: light-dark(#575757, #b0b0ac);
+  --line: light-dark(#cfcfcb, #3c3c3a);
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+@layer base {
+  body {
+    @apply bg-paper font-sans text-ink;
+    overflow-x: clip;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  :focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 2px;
+  }
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+  dialog::backdrop {
+    background: rgb(0 0 0 / 0.55);
+  }
+}
+
+/* The condensed-to-wide heavy face of a Supplement Facts label. */
+@utility label-type {
+  font-weight: 850;
+  font-stretch: 88%;
+  letter-spacing: -0.015em;
+  line-height: 1.05;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .jar {
+    transition: transform 0.2s ease-out;
+  }
+  .group:hover .jar {
+    transform: translateY(-6px);
+  }
+}
