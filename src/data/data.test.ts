@@ -2,19 +2,32 @@ import { describe, expect, it } from 'vitest';
 import { z } from 'zod';
 import { CATEGORY_IDS } from '../schema/constants';
 import { supplementSchema } from '../schema/supplement';
-import { DATA_FILES, SUPPLEMENTS } from './index';
+import { DATA_FILES, MISFILED, SUPPLEMENTS } from './index';
 
-describe.each(CATEGORY_IDS)('%s.json', (category) => {
-  it('matches the schema, and holds only entries whose home aisle is this file', () => {
+describe.each(CATEGORY_IDS)('%s aisle', (category) => {
+  it('matches the schema, and holds only entries whose home aisle is this one', () => {
     const result = z.array(supplementSchema).safeParse(DATA_FILES[category]);
     expect(result.success, result.error && z.prettifyError(result.error)).toBe(true);
     expect(result.data!.filter((s) => s.categories[0] !== category).map((s) => s.id)).toEqual([]);
   });
 });
 
+it('no entry in the shared cognition and mood file is lost', () => expect(MISFILED).toEqual([]));
+
 it('ids are unique across all files', () => {
   const ids = SUPPLEMENTS.map((s) => s.id);
   expect(ids.filter((id, i) => ids.indexOf(id) !== i)).toEqual([]);
+});
+
+it('every product named in an interaction exists', () => {
+  const ids = new Set(SUPPLEMENTS.map((s) => s.id));
+  const missing = SUPPLEMENTS.flatMap((s) =>
+    s.safety_and_interactions.interactions
+      .flatMap((i) => i.matches_ids)
+      .filter((id) => !ids.has(id))
+      .map((id) => `${s.id} → ${id}`),
+  );
+  expect(missing).toEqual([]);
 });
 
 describe('schema guards', () => {

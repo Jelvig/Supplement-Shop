@@ -20,8 +20,8 @@ npm run build          # typecheck, validate data, then build to dist/
   - [x] `endurance`: citrulline, beetroot nitrate, beta-alanine, sodium bicarbonate, electrolytes, taurine, cordyceps, L-carnitine, glycerol, pine bark, grape seed, cocoa flavanols, nitrate salts, red spinach, sodium citrate, lactate, sodium phosphate, pickle juice, coconut water, PQQ, carbohydrate, ketone esters, MCT oil, alpha-lipoic acid, D-ribose, MitoQ, tart cherry, blackcurrant, capsaicin, menthol, Panax ginseng, eleuthero, echinacea, inosine, yohimbine, synephrine, hydrogen water and Nitrosigine done
   - [x] `vitamins`: A, C, D3, E, K, all eight B vitamins, magnesium, zinc, iron, calcium, selenium, iodine, potassium, copper, boron, chromium, sodium, chloride, phosphorus, manganese, molybdenum, fluoride and multivitamins done (`vitamins_minerals.json`)
   - [x] `health`: collagen, omega-3, evening primrose, borage and flax oils, CLA, CoQ10, curcumin, berberine, NAC, resveratrol, pterostilbene, quercetin, fisetin, green tea extract, olive leaf, sulforaphane, pomegranate, bergamot, garlic, diosmin and hesperidin, milk thistle, astaxanthin, lutein and zeaxanthin, lycopene, spermidine, NMN and NR, calcium AKG, ergothioneine, methylene blue, fiber, psyllium, inulin and prebiotics, probiotics, butyrate, digestive enzymes, ginger, peppermint oil, glucosamine, chondroitin, boswellia, MSM, hyaluronic acid, UC-II, ASU, eggshell membrane, cinnamon, red yeast rice, plant sterols, nattokinase, apple cider vinegar and black seed oil done (`longevity_health.json`)
-  - [x] `cognitive`: alpha-GPC, citicoline, choline, lion's mane, bacopa, L-tyrosine, caffeine with L-theanine, ginkgo, huperzine A, ALCAR and phosphatidylserine done
-  - [x] `mood`: ashwagandha, rhodiola, L-theanine, saffron, St. John's wort, apigenin, glycine, magnesium L-threonate, valerian, chamomile, lemon balm, inositol, melatonin, 5-HTP, SAMe, lavender oil, holy basil and ZMA done
+  - [x] `cognitive`: alpha-GPC, citicoline, choline, lion's mane, bacopa, L-tyrosine, caffeine with L-theanine, ginkgo, huperzine A, ALCAR, phosphatidylserine, piracetam, aniracetam and oxiracetam, phenylpiracetam, noopept, vinpocetine, uridine, galantamine, DMAE, sulbutiamine, gotu kola, sage, spearmint, blueberry, guarana, theacrine, paraxanthine, methylliberine, adrafinil, mucuna and polygala done (`cognition_mood.json`)
+  - [x] `mood`: ashwagandha, rhodiola, L-theanine, saffron, St. John's wort, apigenin, glycine, magnesium L-threonate, valerian, chamomile, lemon balm, inositol, melatonin, 5-HTP, SAMe, lavender oil, holy basil, ZMA, phenylalanine, phenylethylamine, GABA, kava, passionflower, hops, skullcap, magnolia bark, jujube seed, L-tryptophan, lithium orotate, CBD, phenibut, tianeptine, kratom, picamilon, kanna, schisandra, reishi, casein hydrolysate, palmitoylethanolamide, pregnenolone, gynostemma, shatavari and California poppy done (`cognition_mood.json`)
 
 ## Layout
 
@@ -29,7 +29,7 @@ npm run build          # typecheck, validate data, then build to dist/
 | --- | --- |
 | `src/schema/constants.ts` | Allowed categories, tags, pathways, tiers and time slots |
 | `src/schema/supplement.ts` | The Zod schema and the `Supplement` type |
-| `src/data/*.json` | One file per aisle (the `vitamins` aisle is `vitamins_minerals.json` and the `health` aisle is `longevity_health.json`) |
+| `src/data/*.json` | One file per aisle (the `vitamins` aisle is `vitamins_minerals.json`, the `health` aisle is `longevity_health.json`, and `cognitive` and `mood` share `cognition_mood.json`) |
 | `src/lib/filter.ts` | Search, filters and sorting |
 | `src/lib/stack.ts` | Schedule, shared mechanisms and interaction checks |
 | `src/components/` | UI |
