@@ -7,7 +7,7 @@
 /** Label spellings that names and aliases miss, or that must win over another entry's alias. */
 export const EXTRA_TERMS: Record<string, string[]> = {
   'vitamin-a': ['vit a'],
-  'vitamin-c': ['vit c', 'ascorbyl palmitate'],
+  'vitamin-c': ['vit c'],
   'vitamin-d3': ['vit d', 'vit d3', 'vitamin d2', 'ergocalciferol', 'd3'],
   'vitamin-e': ['vit e', 'tocopherol', 'tocopheryl'],
   'vitamin-k': ['vitamin k', 'k2', 'k1', 'phytonadione'],
@@ -17,11 +17,14 @@ export const EXTRA_TERMS: Record<string, string[]> = {
   'vitamin-b5': ['b5', 'pantothenate'],
   'vitamin-b6': ['b6'],
   'vitamin-b7': ['b7'],
-  'vitamin-b9': ['b9', 'methyltetrahydrofolate'],
-  'vitamin-b12': ['b12'],
+  'vitamin-b9': ['b9', 'methyltetrahydrofolate', 'methyltetrahydrofolic', 'levomefolate', 'methyl folate', 'mthf'],
+  'vitamin-b12': ['b12', 'mecobalamin', 'methyl b12'],
+  iron: ['ferrous', 'ferric', 'iron'],
+  copper: ['cupric', 'copper'],
+  selenium: ['selenium', 'selenate'],
   potassium: ['potassium', 'potassium chloride'],
   sodium: ['sodium', 'sodium chloride', 'pink salt'],
-  iodine: ['kelp', 'iodide'],
+  iodine: ['kelp', 'iodide', 'iodate'],
   magnesium: ['magnesium glycinate', 'magnesium taurate', 'magnesium chloride', 'magnesium lactate'],
   'magnesium-l-threonate': ['magnesium threonate', 'magnesium l threonate', 'magtein'],
   calcium: ['calcium lactate', 'oyster shell'],
@@ -79,7 +82,7 @@ export const IGNORED_TERMS = [
 
 /** Fillers and label furniture, never treated as an active ingredient. */
 export const FILLERS =
-  /\b(stearate|stearic|sorbate|benzoate|silicate|carrageenan|palm oil|olive oil|cellulose|silicon dioxide|silica|croscarmellose|crospovidone|gelatin|capsule|glycerin|rice (flour|bran|hulls?)|maltodextrin|starch|dicalcium phosphate|natural flavou?rs?|artificial flavou?rs?|citric acid|malic acid|sucralose|stevia|steviol|sorbitol|xylitol|erythritol|sugar|colou?rs?|water|beeswax|shellac|talc|gum|lecithin|coating|glaze|pectin|triglycerides|safflower oil|sunflower oil|soybean oil)\b/i;
+  /\b(stearate|stearic|sorbate|benzoate|silicate|carrageenan|palm oil|olive oil|ascorbyl palmitate|preserve|preservatives?|cellulose|silicon dioxide|silica|croscarmellose|crospovidone|gelatin|capsule|glycerin|rice (flour|bran|hulls?)|maltodextrin|starch|(dicalcium|dibasic calcium) phosphate|natural flavou?rs?|artificial flavou?rs?|citric acid|malic acid|sucralose|stevia|steviol|sorbitol|xylitol|erythritol|sugar|colou?rs?|water|beeswax|shellac|talc|gum|lecithin|coating|glaze|pectin|triglycerides|safflower oil|sunflower oil|soybean oil)\b/i;
 export const NOT_INGREDIENTS =
   /^(supplement facts|nutrition facts|drug facts|directions|warnings?|serving size|servings? per|servings?\b|amount per|per serving|%|daily value|percent daily|calories|total (fat|carb|sugars?)|saturated fat|trans fat|cholesterol|dietary fiber|added sugars?|includes|protein\b|ingredients?:?$|vitamins?$|minerals?$|vitamins? (and|&) minerals?$|other$|contains?:|suggested use|gluten|non.?gmo|vegan|vegetarian|made in|\W*daily value|\W*percent)/i;
 
@@ -113,11 +116,11 @@ export const FORM_RULES: Record<string, [RegExp, number][]> = {
   'vitamin-b5': [[/pantethine/, 2], [/panthenol/, 3], [/calcium (d )?pantothenate|d calcium pantothenate/, 1]],
   'vitamin-b6': [[/pyridoxal( 5 ?phosphate)?|p5p/, 1], [/pyridoxine( hcl| hydrochloride)?/, 2]],
   'vitamin-b9': [
-    [/\b(l )?5 ?(mthf|methyltetrahydrofolate)|methylfolate|methyltetrahydrofolate|metafolin|quatrefolic/, 1],
+    [/\b(l )?5 ?(mthf|methyltetrahydrofolate)|methyl ?folate|methyltetrahydrofol\w*|levomefol\w*|metafolin|quatrefolic/, 1],
     [/folinic acid|calcium folinate/, 4],
     [/folic acid/, 2],
   ],
-  'vitamin-b12': [[/methylcobalamin/, 2], [/cyanocobalamin/, 1], [/hydroxocobalamin|hydroxycobalamin/, 3], [/adenosylcobalamin|dibencozide/, 4]],
+  'vitamin-b12': [[/methyl ?cobalamin|mecobalamin|methyl b12/, 2], [/cyanocobalamin/, 1], [/hydroxocobalamin|hydroxycobalamin/, 3], [/adenosylcobalamin|dibencozide/, 4]],
   magnesium: [
     [/\boxide/, 9],
     [/sucrosomial/, 6],
@@ -161,9 +164,6 @@ export const FORM_RULES: Record<string, [RegExp, number][]> = {
   'milk-thistle': [[/phytosome|siliphos/, 1], [/silymarin/, 2]],
 };
 
-/** Nutrients where a cheap form is common, so an unnamed form is worth a question. */
-export const FORM_MATTERS = ['magnesium', 'zinc', 'iron', 'copper', 'vitamin-e'];
-
 /** At or above this daily amount (mg), the entry ranks the product by dose, whatever the salt. */
 export const DOSE_RANKS: Record<string, { from: number; rank: number }> = {
   'vitamin-c': { from: 1000, rank: 5 },
@@ -191,7 +191,7 @@ export const LIMITS: Record<string, Limit> = {
   'vitamin-e': both(300, 1000),
   'vitamin-b3': { high: { mg: 35, who: 'US' }, unless: /niacinamide|nicotinamide|hexan/ },
   'vitamin-b6': both(12, 100),
-  'vitamin-b9': { high: { mg: 1, who: 'adult' }, unless: /methyl|mthf|metafolin|quatrefolic|folinic/ },
+  'vitamin-b9': { high: { mg: 1, who: 'adult' }, unless: /methyl|mthf|metafolin|quatrefolic|folinic|levomefol/ },
   magnesium: { high: { mg: 350, who: 'US supplement' }, soft: true },
   zinc: { high: { mg: 40, who: 'adult' } },
   iron: both(40, 45),
@@ -205,11 +205,47 @@ export const LIMITS: Record<string, Limit> = {
   molybdenum: both(0.6, 2),
   caffeine: { high: { mg: 400, who: 'adult' } },
 };
+/**
+ * [normal daily need, highest amount still in ordinary supplement use], in mg, from the "Studied range"
+ * line of each entry. Past the second number a product gives far more than the body needs.
+ */
+export const DAILY_NEED: Record<string, [number, number]> = {
+  'vitamin-a': [0.7, 3], 'vitamin-c': [100, 1000], 'vitamin-d3': [0.015, 0.05], 'vitamin-e': [15, 150], 'vitamin-k': [0.09, 0.72],
+  'vitamin-b1': [1.1, 100], 'vitamin-b2': [1.1, 27], 'vitamin-b3': [14, 500], 'vitamin-b5': [5, 50], 'vitamin-b6': [1.6, 12],
+  'vitamin-b7': [0.03, 0.3], 'vitamin-b9': [0.4, 1], 'vitamin-b12': [0.0024, 2], magnesium: [310, 420], zinc: [8, 25],
+  iron: [8, 45], calcium: [1000, 1200], selenium: [0.055, 0.2], iodine: [0.15, 0.6], potassium: [2600, 3400], copper: [0.9, 5],
+  manganese: [1.8, 8], chromium: [0.03, 0.4], molybdenum: [0.045, 0.45], choline: [425, 1000],
+};
+
+/**
+ * The shop owner prefers methylated B vitamins, so the checker highlights the other kinds. This is
+ * a preference: it never changes the form ranking. Only folate and B12 are sold in methylated form.
+ */
+export const METHYL: Record<string, { is: RegExp; isNot: RegExp; look: string; search: string; evidence: string }> = {
+  'vitamin-b9': {
+    is: /mthf|methyl ?folate|methyltetrahydrofol\w*|levomefol\w*|metafolin|quatrefolic/,
+    isNot: /folic acid|folinic acid|calcium folinate/,
+    look: '5-MTHF (L-methylfolate)',
+    search: 'L-methylfolate 400 mcg',
+    evidence:
+      'Studies find 5-MTHF is absorbed as well as folic acid or better. If you could become pregnant, note that folic acid is the only form proven to prevent neural tube defects.',
+  },
+  'vitamin-b12': {
+    is: /methyl ?cobalamin|mecobalamin|methyl b12/,
+    isNot: /cyanocobalamin|hydrox[oy]cobalamin|adenosylcobalamin|dibencozide/,
+    look: 'methylcobalamin',
+    search: 'methylcobalamin 1000 mcg',
+    evidence:
+      'Methylcobalamin works, but studies have not shown that it is absorbed better. In a small study of vegans, cyanocobalamin kept active B12 higher.',
+  },
+};
+
 /** Label weight may be the whole compound or only the mineral, so an over-limit reading needs care. */
 export const MINERALS = ['magnesium', 'zinc', 'iron', 'calcium', 'selenium', 'copper', 'boron', 'chromium', 'manganese', 'molybdenum', 'potassium'];
 
 /** Studied daily range in mg, for products where a too-small dose is common. */
 export const STUDIED_MG: Record<string, [number, number]> = {
+  boron: [3, 10],
   'creatine-monohydrate': [3000, 20000], hmb: [3000, 3000], 'betaine-anhydrous': [2500, 4000], 'phosphatidic-acid': [750, 750],
   'l-citrulline': [3000, 8000], 'beta-alanine': [4000, 6000], taurine: [1000, 6000], 'l-carnitine': [2000, 2000], pqq: [20, 20],
   'alpha-lipoic-acid': [300, 600], coq10: [100, 300], curcumin: [500, 1500], berberine: [1000, 1500], nac: [600, 2400],

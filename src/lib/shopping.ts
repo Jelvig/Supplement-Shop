@@ -15,7 +15,8 @@ const none = shopping.none as Record<string, keyof typeof NO_LINK_REASON>;
  * and ratings need Amazon's partner API and a server that keeps its keys secret.
  */
 export function amazonLink(id: string): string | null {
-  return search[id] ? `https://www.amazon.com/s?${new URLSearchParams({ k: search[id] })}` : null;
+  return search[id] ? amazonSearch(search[id]) : null;
 }
+export const amazonSearch = (words: string) => `https://www.amazon.com/s?${new URLSearchParams({ k: words })}`;
 export const amazonTerms = (id: string) => search[id];
 export const noLinkReason = (id: string) => (none[id] ? NO_LINK_REASON[none[id]] : null);

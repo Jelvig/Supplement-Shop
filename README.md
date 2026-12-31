@@ -32,8 +32,8 @@ npm run build          # typecheck, validate data, then build to dist/
 | `src/data/*.json` | One file per aisle (the `vitamins` aisle is `vitamins_minerals.json`, the `health` aisle is `longevity_health.json`, and `cognitive` and `mood` share `cognition_mood.json`) |
 | `src/lib/filter.ts` | Search, filters and sorting |
 | `src/lib/stack.ts` | Schedule, shared mechanisms and interaction checks |
-| `src/lib/label.ts` | Label checker: reads pasted ingredients, then judges form, dose and limits |
-| `src/data/label_rules.ts` | Label spellings, form patterns, doses as numbers and red-flag ingredients |
+| `src/lib/label.ts` | Label checker: reads a facts panel, an ingredients list or both, then judges form and dose apart |
+| `src/data/label_rules.ts` | Label spellings, form patterns, doses as numbers, red-flag ingredients and the methylated-vitamin preference |
 | `src/data/shopping.json` | The Amazon search for each product, or why it has none |
 | `src/components/` | UI |
 
