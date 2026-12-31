@@ -40,6 +40,24 @@ export function Button({
   );
 }
 
+/** A link to another site that looks like a plain button. */
+export function ButtonLink({ href, children }: { href: string; children: ReactNode }) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noreferrer"
+      className="inline-flex min-h-11 items-center justify-center gap-2 border-2 border-ink bg-paper px-4 text-base font-bold text-ink hover:bg-raised"
+    >
+      {children}
+      <svg viewBox="0 0 12 12" className="size-3" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
+        <path d="M3 1h8v8M11 1L1 11" />
+      </svg>
+      <span className="sr-only">(opens a new tab)</span>
+    </a>
+  );
+}
+
 const PLACEMENT = {
   modal: 'm-auto h-fit max-h-[94dvh] w-[min(56rem,100vw-1.5rem)]',
   right: 'my-0 mr-0 ml-auto h-dvh max-h-none w-[min(32rem,100vw)]',
@@ -87,7 +105,8 @@ export function Dialog({
             </svg>
           </button>
         </div>
-        <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain">{children}</div>
+        {/* `relative` keeps screen-reader-only text inside the scroll area. */}
+        <div className="relative min-h-0 flex-1 overflow-y-auto overscroll-contain">{children}</div>
       </div>
     </dialog>
   );

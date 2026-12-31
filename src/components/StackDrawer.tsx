@@ -5,7 +5,7 @@ import type { Supplement } from '../schema/supplement';
 import { LEVEL_LABEL } from './DetailPanel';
 import { Button, Dialog } from './ui';
 
-const LEVEL_STYLE = {
+export const LEVEL_STYLE = {
   avoid: 'bg-[#b3261e] text-white',
   caution: 'bg-[#ffe08a] text-[#332600]',
   note: 'bg-raised text-ink',

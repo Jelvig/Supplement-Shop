@@ -1,10 +1,11 @@
 import type { ReactNode } from 'react';
 import { categoryById, type VascularEffect } from '../schema/constants';
 import type { Supplement } from '../schema/supplement';
+import { amazonLink, amazonTerms, noLinkReason } from '../lib/shopping';
 import { RatingChip } from './FormTiers';
 import { Jar } from './Jar';
 import type { ProductActions } from './ProductCard';
-import { Button, Dialog, NO_PROVEN_USE, Tag, TierBadge } from './ui';
+import { Button, ButtonLink, Dialog, NO_PROVEN_USE, Tag, TierBadge } from './ui';
 
 export const VASCULAR_LABEL: Record<VascularEffect, string> = {
   vasodilator: 'Vasodilator: widens blood vessels',
@@ -49,6 +50,7 @@ export function DetailPanel({ item, actions, onClose }: { item: Supplement; acti
   const home = categoryById(item.categories[0]);
   const stacked = actions.inStack(item.id);
   const comparing = actions.inCompare(item.id);
+  const store = amazonLink(item.id);
 
   const cite = (refs: string[]) =>
     refs.length > 0 && (
@@ -114,6 +116,7 @@ export function DetailPanel({ item, actions, onClose }: { item: Supplement; acti
             <Button aria-pressed={comparing} disabled={!comparing && actions.compareFull} onClick={() => actions.toggleCompare(item.id)}>
               {comparing ? 'Comparing ✓' : 'Compare'}
             </Button>
+            {store && <ButtonLink href={store}>Search Amazon</ButtonLink>}
           </div>
         </div>
 
@@ -212,8 +215,20 @@ export function DetailPanel({ item, actions, onClose }: { item: Supplement; acti
           />
         </Section>
 
-        <Section title="What to look for on the label">
+        <Section title="Buying it">
+          <p className="mb-1 font-bold">What to look for on the label</p>
           <Bullets items={item.quality_checklist} />
+          {store ? (
+            <div className="mt-4 grid justify-items-start gap-2">
+              <ButtonLink href={store}>Search Amazon</ButtonLink>
+              <p className="max-w-[68ch] text-[15px] text-soft">
+                Opens a search for “{amazonTerms(item.id)}”. We do not choose or test the products it shows, and we earn nothing from
+                them. Copy the ingredients of any you like into “Check a label”.
+              </p>
+            </div>
+          ) : (
+            <p className="mt-4">{noLinkReason(item.id)}</p>
+          )}
         </Section>
 
         <Section title="References">

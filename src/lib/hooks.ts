@@ -22,6 +22,25 @@ export function useSavedIds(key: string) {
   return [ids, setIds] as const;
 }
 
+/** Text kept in this browser, so that a reload does not wipe what was pasted. */
+export function useSavedText(key: string) {
+  const [text, setText] = useState(() => {
+    try {
+      return localStorage.getItem(key) ?? '';
+    } catch {
+      return '';
+    }
+  });
+  useEffect(() => {
+    try {
+      localStorage.setItem(key, text);
+    } catch {
+      // Storage can be blocked; the text still works for this visit.
+    }
+  }, [key, text]);
+  return [text, setText] as const;
+}
+
 interface Route {
   aisle: CategoryId | null;
   /** The supplement whose facts panel is open. */

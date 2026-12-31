@@ -32,6 +32,9 @@ npm run build          # typecheck, validate data, then build to dist/
 | `src/data/*.json` | One file per aisle (the `vitamins` aisle is `vitamins_minerals.json`, the `health` aisle is `longevity_health.json`, and `cognitive` and `mood` share `cognition_mood.json`) |
 | `src/lib/filter.ts` | Search, filters and sorting |
 | `src/lib/stack.ts` | Schedule, shared mechanisms and interaction checks |
+| `src/lib/label.ts` | Label checker: reads pasted ingredients, then judges form, dose and limits |
+| `src/data/label_rules.ts` | Label spellings, form patterns, doses as numbers and red-flag ingredients |
+| `src/data/shopping.json` | The Amazon search for each product, or why it has none |
 | `src/components/` | UI |
 
 ## Adding a compound
@@ -42,3 +45,5 @@ npm run build          # typecheck, validate data, then build to dist/
 4. For product-to-product interactions, fill in `matches_ids` or `matches_tags` so the stack builder raises them. Leave both empty for medicines.
 5. Tags such as `Stimulant`, `Vasodilator` and `Serotonergic` also trigger stack checks, so apply them only when the effect is real at normal doses.
 6. Set `research_status` to `reviewed` once the entry has had its full research pass, then run `npm run validate:data`.
+7. Add the compound to `src/data/shopping.json`: a search aimed at its best-ranked form, or `avoid`, `weak` or `food` if it should have no store link.
+8. If you change a dose, an upper limit or the order of the forms, check `src/data/label_rules.ts` too. It repeats those as numbers for the label checker.

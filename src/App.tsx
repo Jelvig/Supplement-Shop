@@ -4,6 +4,7 @@ import { CompareDrawer, MAX_COMPARE } from './components/CompareDrawer';
 import { DetailPanel } from './components/DetailPanel';
 import { FilterPanel } from './components/FilterPanel';
 import { FormTierList } from './components/FormTiers';
+import { LabelChecker } from './components/LabelChecker';
 import { ProductCard, type ProductActions } from './components/ProductCard';
 import { StackDrawer } from './components/StackDrawer';
 import { Button } from './components/ui';
@@ -21,7 +22,7 @@ export function App() {
   const [vitaminView, setVitaminView] = useState<'tiers' | 'shelf'>('tiers');
   const [stackIds, setStackIds] = useSavedIds('supplement-shop:stack');
   const [compareIds, setCompareIds] = useSavedIds('supplement-shop:compare');
-  const [drawer, setDrawer] = useState<'stack' | 'compare' | null>(null);
+  const [drawer, setDrawer] = useState<'stack' | 'compare' | 'label' | null>(null);
 
   const filters: Filters = { ...facets, aisle };
   const patch = (p: Partial<Filters>) => setFacets((f) => ({ ...f, ...p }));
@@ -60,15 +61,20 @@ export function App() {
               Stack <span className="tabular-nums">{stackIds.length}</span>
             </Button>
           </div>
-          <input
-            id="search"
-            type="search"
-            aria-label="Search supplements"
-            placeholder="Search a name, form, use or mechanism"
-            value={facets.query}
-            onChange={(e) => patch({ query: e.target.value })}
-            className="h-11 w-full border-2 border-ink bg-paper px-3 text-base placeholder:text-soft lg:order-2 lg:w-[26rem]"
-          />
+          <div className="flex w-full gap-2 lg:order-2 lg:w-[36rem]">
+            <input
+              id="search"
+              type="search"
+              aria-label="Search supplements"
+              placeholder="Search a name, form, use or mechanism"
+              value={facets.query}
+              onChange={(e) => patch({ query: e.target.value })}
+              className="h-11 min-w-0 flex-1 border-2 border-ink bg-paper px-3 text-base placeholder:text-soft"
+            />
+            <Button onClick={() => setDrawer('label')} className="shrink-0 max-sm:px-2.5! max-sm:text-sm!">
+              Check a label
+            </Button>
+          </div>
         </div>
       </header>
 
@@ -134,7 +140,7 @@ export function App() {
 
       <footer className="border-t-8 border-ink">
         <div className="mx-auto max-w-[1400px] px-4 py-6 text-[15px] text-soft sm:px-6">
-          <p>Nothing here is for sale. This is educational information, not medical advice; check with a clinician before starting a supplement.</p>
+          <p>Nothing here is for sale. Amazon links open a plain search that we earn nothing from. This is educational information, not medical advice; check with a clinician before starting a supplement.</p>
           {SUPPLEMENTS.some((s) => s.research_status === 'sample') && <p className="mt-1">This database is still being filled. Entries that have not had a full research pass say so at the end of their facts panel.</p>}
         </div>
       </footer>
@@ -148,6 +154,14 @@ export function App() {
           onRemove={actions.toggleStack}
           onClear={() => setStackIds([])}
           open={open}
+          onClose={() => setDrawer(null)}
+        />
+      )}
+      {drawer === 'label' && (
+        <LabelChecker
+          open={open}
+          inStack={actions.inStack}
+          onStack={(ids) => setStackIds((old) => [...new Set([...old, ...ids])])}
           onClose={() => setDrawer(null)}
         />
       )}
