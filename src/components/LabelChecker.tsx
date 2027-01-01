@@ -28,6 +28,7 @@ const FORM: Record<FormVerdict, [string, string]> = {
   good: ['Good', PALE_GREEN],
   sometimes: ['Situational', YELLOW],
   weak: ['Weak', RED],
+  unranked: ['Not ranked', GREY],
   unstated: ['Not stated', GREY],
 };
 const DOSE: Record<DoseVerdict, [string, string]> = {
@@ -82,7 +83,11 @@ function Item({ item, open, methyl }: { item: LabelItem; open: (id: string) => v
         </div>
         <TierBadge tier={s.evidence_tier} />
       </div>
-      <p className="text-[15px] wrap-anywhere text-soft">You pasted: {item.text}</p>
+      <p className="text-[15px] wrap-anywhere text-soft">
+        You pasted: {item.text}
+        {item.matched === 'percent' && ' (amount matched by its % daily value)'}
+        {item.matched === 'order' && ' (amount matched by its place in the list)'}
+      </p>
       {item.form && item.dose && (
         <dl className="mt-2 divide-y divide-line border-y border-line">
           <Verdict name="Form" chip={FORM[item.form.verdict]} text={item.form.text} />
@@ -127,6 +132,7 @@ export function LabelChecker({
   const { items, blends, flags, alerts, unknown, loose } = useMemo(() => checkLabel(slowText, servings), [slowText, servings]);
 
   const of = (status: LabelStatus) => items.filter((i) => i.status === status);
+  const guessed = items.filter((i) => i.matched === 'order').length;
   const swaps = methyl ? items.filter((i) => i.methyl && i.methyl.state !== 'yes') : [];
   const serious = alerts.filter((a) => a.level !== 'note');
   const minor = alerts.filter((a) => a.level === 'note');
@@ -201,10 +207,16 @@ export function LabelChecker({
                     .join(', ')}`}
             </p>
 
+            {guessed > 0 && (
+              <p className={`p-4 ${YELLOW}`}>
+                <b>Check the amounts against the bottle.</b> The names and amounts arrived out of step, as often happens with text copied from a
+                photo. We put them back together, but {guessed} could only be matched by their place in the list. Each one is marked below.
+              </p>
+            )}
             {loose && (
               <p className={`p-4 ${YELLOW}`}>
-                <b>Some doses are missing.</b> The names and amounts were copied as separate columns that do not line up. Put each amount
-                next to its name, such as “Zinc 15 mg”.
+                <b>Some doses are missing.</b> The number of names and amounts does not match, so we left out the doses we were not sure of. Put each
+                amount next to its name, such as “Zinc 15 mg”.
               </p>
             )}
             {of('check').length > 1 && (

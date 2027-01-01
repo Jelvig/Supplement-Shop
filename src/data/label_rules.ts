@@ -84,11 +84,11 @@ export const IGNORED_TERMS = [
 export const FILLERS =
   /\b(stearate|stearic|sorbate|benzoate|silicate|carrageenan|palm oil|olive oil|ascorbyl palmitate|preserve|preservatives?|cellulose|silicon dioxide|silica|croscarmellose|crospovidone|gelatin|capsule|glycerin|rice (flour|bran|hulls?)|maltodextrin|starch|(dicalcium|dibasic calcium) phosphate|natural flavou?rs?|artificial flavou?rs?|citric acid|malic acid|sucralose|stevia|steviol|sorbitol|xylitol|erythritol|sugar|colou?rs?|water|beeswax|shellac|talc|gum|lecithin|coating|glaze|pectin|triglycerides|safflower oil|sunflower oil|soybean oil)\b/i;
 export const NOT_INGREDIENTS =
-  /^(supplement facts|nutrition facts|drug facts|directions|warnings?|serving size|servings? per|servings?\b|amount per|per serving|%|daily value|percent daily|calories|total (fat|carb|sugars?)|saturated fat|trans fat|cholesterol|dietary fiber|added sugars?|includes|protein\b|ingredients?:?$|vitamins?$|minerals?$|vitamins? (and|&) minerals?$|other$|contains?:|suggested use|gluten|non.?gmo|vegan|vegetarian|made in|\W*daily value|\W*percent)/i;
+  /^(supplement facts|nutrition facts|drug facts|directions|warnings?|serving size|servings? per|servings?\b|amount per|per serving|%|daily value|percent daily|calories|total (fat|carb|sugars?)|saturated fat|trans fat|cholesterol|dietary fiber|added sugars?|includes|protein\b|ingredients?:?$|vitamins?$|minerals?$|vitamins? (and|&) minerals?$|other$|contains?:|suggested use|gluten|non.?gmo|vegan|vegetarian|made in|[\w ]*multi.?vitamin\b|product may|\W*daily value|\W*percent)/i;
 
 /** [how it is written on a label, rank of that form in `best_forms`]. Checked in order; matched words are used up. */
 export const FORM_RULES: Record<string, [RegExp, number][]> = {
-  'vitamin-a': [[/mixed carotenoids?/, 1], [/retinyl (palmitate|acetate)|retinol/, 2], [/cod liver oil/, 3]],
+  'vitamin-a': [[/mixed carotenoids?/, 1], [/retinyl (palmitate|acetate)|retinol|vitamin a (palmitate|acetate)/, 2], [/cod liver oil/, 3]],
   'vitamin-c': [[/liposomal/, 4], [/ester c/, 3], [/(sodium|calcium|magnesium) ascorbate/, 2], [/ascorbic acid/, 1]],
   'vitamin-d3': [[/ergocalciferol|\bd2\b/, 7], [/calcifediol/, 6], [/liposomal/, 5], [/lichen/, 3], [/cholecalciferol|\bd3\b/, 1]],
   'vitamin-e': [
@@ -105,7 +105,7 @@ export const FORM_RULES: Record<string, [RegExp, number][]> = {
     [/mk ?4|menaquinone ?4|menatetrenone/, 4],
     [/\bk1\b|phylloquinone|phytonadione/, 2],
   ],
-  'vitamin-b1': [[/benfotiamine/, 2], [/ttfd|fursultiamine|allithiamine/, 3], [/thiamine? (hcl|hydrochloride|mononitrate)/, 1]],
+  'vitamin-b1': [[/benfotiamine/, 2], [/ttfd|fursultiamine|allithiamine/, 3], [/thiamine? (hcl?|hydrochloride|mononitrate)/, 1]],
   'vitamin-b2': [[/riboflavin 5 ?phosphate|r5p/, 2], [/riboflavin/, 1]],
   'vitamin-b3': [
     [/inositol hexan\w+|no flush/, 4],
@@ -134,7 +134,7 @@ export const FORM_RULES: Record<string, [RegExp, number][]> = {
   zinc: [[/\boxide/, 7], [/bisglycinate|glycinate/, 1], [/gluconate|citrate/, 2], [/picolinate/, 3], [/aspartate/, 4], [/sulfate|sulphate/, 5], [/acetate/, 6]],
   iron: [[/carbonyl|electrolytic|reduced/, 7], [/enteric/, 6], [/bisglycinate|glycinate/, 1], [/sulfate|sulphate/, 2], [/fumarate|gluconate/, 3], [/heme/, 4], [/polysaccharide/, 5]],
   calcium: [[/coral|oyster|bone meal|dolomite/, 6], [/citrate malate/, 3], [/citrate/, 1], [/carbonate/, 2], [/hydroxyapatite/, 4], [/lactate|gluconate/, 5]],
-  selenium: [[/selenomethionine/, 1], [/yeast/, 2], [/selenite|selenate/, 4]],
+  selenium: [[/selen\w*thionine/, 1], [/yeast/, 2], [/selenite|selenate/, 4]],
   iodine: [[/kelp|seaweed|bladderwrack/, 4], [/lugol|nascent/, 5], [/potassium iodide/, 1]],
   potassium: [[/gluconate/, 4], [/chloride/, 2], [/citrate|bicarbonate/, 3]],
   copper: [[/\boxide/, 4], [/bisglycinate|glycinate|gluconate/, 1], [/citrate|sulfate|sulphate/, 3]],
@@ -215,6 +215,17 @@ export const DAILY_NEED: Record<string, [number, number]> = {
   'vitamin-b7': [0.03, 0.3], 'vitamin-b9': [0.4, 1], 'vitamin-b12': [0.0024, 2], magnesium: [310, 420], zinc: [8, 25],
   iron: [8, 45], calcium: [1000, 1200], selenium: [0.055, 0.2], iodine: [0.15, 0.6], potassium: [2600, 3400], copper: [0.9, 5],
   manganese: [1.8, 8], chromium: [0.03, 0.4], molybdenum: [0.045, 0.45], choline: [425, 1000],
+};
+
+/**
+ * The US "100% daily value" in mg (21 CFR 101.9). Used only to work out which amount belongs to which
+ * name: 50 mcg at 250% can only be vitamin D.
+ */
+export const DAILY_VALUE: Record<string, number> = {
+  'vitamin-a': 0.9, 'vitamin-c': 90, 'vitamin-d3': 0.02, 'vitamin-e': 15, 'vitamin-k': 0.12, 'vitamin-b1': 1.2, 'vitamin-b2': 1.3,
+  'vitamin-b3': 16, 'vitamin-b5': 5, 'vitamin-b6': 1.7, 'vitamin-b7': 0.03, 'vitamin-b9': 0.4, 'vitamin-b12': 0.0024, choline: 550,
+  calcium: 1300, iron: 18, phosphorus: 1250, iodine: 0.15, magnesium: 420, zinc: 11, selenium: 0.055, copper: 0.9, manganese: 2.3,
+  chromium: 0.035, molybdenum: 0.045, potassium: 4700,
 };
 
 /**

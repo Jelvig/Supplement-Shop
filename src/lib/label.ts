@@ -1,6 +1,6 @@
 import { SUPPLEMENTS } from '../data';
 import {
-  AVOID_IDS, DAILY_NEED, DOSE_RANKS, EXTRA_TERMS, FILLERS, FORM_RULES, IGNORED_TERMS, LIMITS, METHYL, MINERALS,
+  AVOID_IDS, DAILY_NEED, DAILY_VALUE, DOSE_RANKS, EXTRA_TERMS, FILLERS, FORM_RULES, IGNORED_TERMS, LIMITS, METHYL, MINERALS,
   NOT_INGREDIENTS, RED_FLAGS, STUDIED_MG,
 } from '../data/label_rules';
 import type { Supplement } from '../schema/supplement';
@@ -9,12 +9,14 @@ import { analyzeStack, type StackAlert } from './stack';
 export const LABEL_STATUSES = ['avoid', 'better', 'check', 'weak', 'good'] as const;
 export type LabelStatus = (typeof LABEL_STATUSES)[number];
 
-export type FormVerdict = 'best' | 'good' | 'sometimes' | 'weak' | 'unstated';
+export type FormVerdict = 'best' | 'good' | 'sometimes' | 'weak' | 'unranked' | 'unstated';
 export type DoseVerdict = 'good' | 'small' | 'low' | 'extra' | 'high' | 'over' | 'hidden' | 'missing' | 'compare';
 export interface Grade<V> {
   verdict: V;
   text: string;
 }
+
+export type Match = 'order' | 'percent';
 
 export interface LabelItem {
   supplement: Supplement;
@@ -30,6 +32,8 @@ export interface LabelItem {
   dose?: Grade<DoseVerdict>;
   /** What the product is worth taking for, or why to avoid it. */
   reasons: string[];
+  /** The label's layout was lost, so the amount was found by its place in the list or by its % daily value. */
+  matched?: Match;
   /** The form to look for instead, when the form is the problem. */
   better?: string;
   /** For folate and B12 only: is the form on the label methylated? */
@@ -79,7 +83,10 @@ const TERMS: { term: string; id: string; weight: number }[] = (() => {
   return [...found.values()].sort((a, b) => b.term.length - a.term.length || b.weight - a.weight);
 })();
 
-const find = (text: string) => TERMS.find(({ term }) => ` ${normalize(text)} `.includes(` ${term} `));
+const find = (text: string) => {
+  const words = ` ${normalize(text)} `;
+  return TERMS.find(({ term }) => words.includes(` ${term} `));
+};
 
 /** One wrong letter, for hand-typed lists. Two would turn threonine into theanine. */
 function findMisspelled(text: string) {
@@ -140,6 +147,7 @@ function splitRun(chunk: string): string[] {
 interface Row {
   text: string;
   hidden: boolean;
+  matched?: Match;
 }
 
 /** The words outside brackets. */
@@ -153,6 +161,11 @@ const tidy = (input: string) =>
     .replace(/[[{]/g, '(')
     .replace(/[\]}]/g, ')')
     .replace(/(\d),(?=\d{3}(?!\d))/g, '$1')
+    // Text read from a photo: "70 rcg" is mcg, "50 rg" is mg, and "las citrate" is "(as citrate".
+    .replace(/(\d\s*)(?:rcg|mog|mcq|rncg|incg|nicg)\b/gi, '$1mcg')
+    .replace(/(\d\s*)(?:rg|rng|mq)\b/gi, '$1mg')
+    .replace(/ las (?=[a-z])/g, ' (as ')
+    .replace(/\bcoenzyme ?[qo0]\w{0,3}(?!\w)/gi, 'Coenzyme Q10')
     .replace(/(\d),(?=\d{1,2}\s*(?:mg|mcg|µg|μg|g)\b)/g, '$1.')
     .replace(/(mcg|mg|µg|μg)(?=(?:RAE|DFE|NE|AT)\b)/g, '$1 ')
     .replace(/(?:supplement|nutrition) facts|amount per (?:\w+ )?(?:serving|tablet|capsule|softgel|gummy)s?|(?<!\d\s?)% ?(?:daily value|DV)\b/gi, '\n$&\n')
@@ -173,6 +186,8 @@ function sections(text: string): { active: string[]; other: string[] } {
   for (const raw of text.split('\n')) {
     let line = raw.trim();
     if (!line) continue;
+    // The comma marks a list, so that its names do not wait for an amount.
+    if (/^\W*ingredients?\s*:\s*\w/i.test(line)) line += ' ,';
     if (SKIP.test(line)) into = null;
     else if (OTHER.test(line)) {
       into = other;
@@ -183,40 +198,152 @@ function sections(text: string): { active: string[]; other: string[] } {
   return { active: active.filter(Boolean), other };
 }
 
-/** Puts each amount back on the line of its name, whether the table was copied by row or by column. */
-function joinLines(lines: string[]): { lines: string[]; loose: boolean } {
-  const out: string[] = [];
-  let loose = false;
-  /** Names since the last amount, as positions in `out`. */
-  let names: number[] = [];
-  for (let i = 0; i < lines.length; i++) {
-    const line = lines[i];
-    const last = out[out.length - 1];
-    const open = last !== undefined && last.lastIndexOf('(') > last.lastIndexOf(')') && line.includes(')');
-    if (last !== undefined && (open || /^(\(|as\s|from\s)/i.test(line))) {
-      out[out.length - 1] += ` ${line}`;
-    } else if (ONLY_AMOUNT.test(line)) {
-      const run: string[] = [];
-      while (i < lines.length && ONLY_AMOUNT.test(lines[i])) run.push(lines[i++]);
-      i--;
-      const amounts = run.filter((l) => HAS_AMOUNT.test(l));
-      if (amounts.length > 1 && names.length > 1) {
-        if (amounts.length === names.length) names.forEach((n, k) => (out[n] += ` ${amounts[k]}`));
-        else loose = true;
-      } else if (last !== undefined) {
-        out[out.length - 1] += ` ${run.join(' ')}`;
-      }
-      names = [];
-    } else {
-      out.push(line);
-      if (HAS_AMOUNT.test(line)) names = [];
-      else if (!NOT_INGREDIENTS.test(line)) names.push(out.length - 1);
-    }
-  }
-  return { lines: out, loose };
+const BLEND = /\b(blend|complex|matrix|proprietary|premix)\b/i;
+
+interface Name {
+  text: string;
+  /** Line number, to measure how far an amount is from a name. */
+  at: number;
+  id?: string;
+  amount?: string;
+  matched?: Match;
+}
+interface Amount {
+  text: string;
+  at: number;
+  mg: number | null;
+  percents: number[];
+  /** The line just above, when this is the only amount there. */
+  above?: Name;
+  used?: boolean;
 }
 
-const BLEND = /\b(blend|complex|matrix|proprietary|premix)\b/i;
+const count = (s: string, c: string) => s.split(c).length - 1;
+const closed = (s: string) => s + ')'.repeat(Math.max(0, count(s, '(') - count(s, ')')));
+const PERCENT = /(\d+(?:\.\d+)?)\s*%/g;
+
+/** Every amount on a line. "50 mcg (2000 IU)" is one amount, written twice. */
+function amountsOn(line: string, at: number): Amount[] {
+  const found = [...line.replace(/\([^()]*\)?/g, (m) => ' '.repeat(m.length)).matchAll(AMOUNT_G)];
+  const starts = found.filter((m, i) => i === 0 || !/^i/i.test(m[2]));
+  return starts.map((m, i) => {
+    const part = line.slice(m.index, starts[i + 1]?.index);
+    const grams = { mg: 1, g: 1000 }[m[2].toLowerCase()] ?? (/^(mcg|meg|µg|μg|ug)$/i.test(m[2]) ? 0.001 : null);
+    return {
+      text: closed(part.replace(PERCENT, ' ').trim()),
+      at,
+      mg: grams && Number(m[1]) * grams,
+      percents: [...part.matchAll(PERCENT)].map((p) => Number(p[1])),
+    };
+  });
+}
+
+/** Does this amount, at the percentage printed next to it, equal the official daily value of the nutrient? */
+function percentFits(amount: Amount, id: string | undefined): boolean {
+  const dv = id && DAILY_VALUE[id];
+  const { mg, percents, text } = amount;
+  // "50 mcg (2000 IU)" can only be vitamin D, because one IU weighs something different for each vitamin.
+  const iu = /(\d+)\s*i\.?u\b/i.exec(text);
+  if (id && mg && iu) return Math.abs((Number(iu[1]) * (iuInMg(id, '') ?? 0)) / mg - 1) < 0.03;
+  if (!dv || !mg || percents.length > 2) return false;
+  return percents.some((p) => p >= 5 && Math.abs(mg / (p / 100) / dv - 1) <= 0.01 + 0.6 / p);
+}
+
+/**
+ * Puts each amount back on the line of its name. Tables get copied by row, by column, or (from a photo)
+ * with names and amounts shuffled together. Amounts are matched first by their % daily value, then in order.
+ * When names and amounts do not add up, the doubtful ones are left out instead of guessed.
+ */
+function joinLines(input: string[]): { lines: { text: string; matched?: Match }[]; loose: boolean } {
+  const names: Name[] = [];
+  const amounts: Amount[] = [];
+  /** Names that should have an amount somewhere. */
+  let waiting: Name[] = [];
+  let inBlend = false;
+  let lastWasAmount = false;
+
+  input.forEach((line, at) => {
+    const last = names.at(-1);
+    if (ONLY_AMOUNT.test(line)) {
+      const here = amountsOn(line, at);
+      if (here.length === 0) amounts.at(-1)?.percents.push(...[...line.matchAll(PERCENT)].map((p) => Number(p[1])));
+      else {
+        if (inBlend && last && last.id && !waiting.includes(last)) waiting.push(last);
+        if (!lastWasAmount && last && !last.amount && here.length === 1) here[0].above = last;
+        amounts.push(...here);
+        inBlend = Boolean(last && BLEND.test(last.text) && here[0].above);
+      }
+      lastWasAmount = true;
+      return;
+    }
+    // "167% (400 mcg L-5-MTHF" and "43% riboflavin 5' phosphate)" carry on from the line before.
+    const percent = /^[\s(]*(\d+(?:\.\d+)?)\s*%\s*/.exec(line);
+    if (percent && last) {
+      amounts.at(-1)?.percents.push(Number(percent[1]));
+      line = line.slice(percent[0].length);
+    }
+    const about = find(line)?.id;
+    if (percent && last && (!about || about === last.id)) {
+      last.text += ` ${count(line, ')') > count(line, '(') || /^(\(|and\b)/.test(line) ? line : `(${line}`}`;
+      return;
+    }
+    const closes = last && count(last.text, '(') > count(last.text, ')') && count(line, ')') > count(line, '(');
+    const otherThing = percent && about !== last?.id;
+    if (last && !otherThing && (closes || /^(\(|as\s|from\s)/i.test(line))) {
+      last.text += ` ${line}`;
+      return;
+    }
+    const id = find(outside(line))?.id ?? find(line)?.id;
+    // "Vitamin C", then "Ascorbic acid" on the next line: one ingredient. Lutein and zeaxanthin are two.
+    if (!lastWasAmount && last && id && last.id === id && FORM_RULES[id] && id !== 'omega-3' && !HAS_AMOUNT.test(last.text + line)) {
+      last.text += ` (${line})`;
+      return;
+    }
+    const name: Name = { text: line, at, id };
+    names.push(name);
+    const isList = splitTop(line).length > 1;
+    if (HAS_AMOUNT.test(line)) inBlend = BLEND.test(line);
+    else if (id && !isList && !inBlend && !NOT_INGREDIENTS.test(line)) waiting.push(name);
+    lastWasAmount = false;
+  });
+
+  // "Alfalfa / 50 mg" and "Total sugars / 3 g": the amount goes with the line above, which is not in the shop.
+  // That only holds while no earlier name is still waiting for its amount.
+  let open = 0;
+  for (const amount of amounts) {
+    open = waiting.filter((n) => n.at < amount.at).length - amounts.filter((a) => a.at < amount.at && !a.used).length;
+    const above = amount.above;
+    if (above && !waiting.includes(above) && !(open > 0) && !/serving|amount|value|facts/i.test(above.text)) {
+      above.amount = amount.text;
+      amount.used = true;
+    }
+  }
+
+  const free = amounts.filter((a) => !a.used);
+  const give = (name: Name, amount: Amount, matched?: Match) => {
+    name.amount = amount.text;
+    name.matched = matched;
+    amount.used = true;
+    waiting = waiting.filter((n) => n !== name);
+  };
+  const byRow = free.length === waiting.length && free.every((a, i) => a.above === waiting[i]);
+  if (byRow) free.forEach((a, i) => give(waiting[0] ?? names[i], a));
+  else {
+    const balanced = free.length === waiting.length;
+    for (const a of free) {
+      const fits = waiting.filter((n) => percentFits(a, n.id) && n.at > a.at - 12 && n.at < a.at + 6);
+      fits.sort((x, y) => Math.abs(x.at - a.at) - Math.abs(y.at - a.at));
+      if (fits[0]) give(fits[0], a, 'percent');
+    }
+    if (balanced) for (const a of free.filter((x) => !x.used)) give(waiting[0], a, 'order');
+  }
+
+  const spare = names.filter((n) => n.id).length > 0 && amounts.some((a) => !a.used);
+  return {
+    lines: names.map(({ text, amount, matched }) => ({ text: amount ? `${closed(text)} ${amount}` : text, matched })),
+    loose: amounts.length > 0 && (waiting.length > 0 || spare),
+  };
+}
 
 /** "Focus blend 500 mg (caffeine, guarana)" becomes "Focus blend 500 mg: caffeine, guarana". Then nested brackets are flattened. */
 function unwrap(line: string): string {
@@ -242,10 +369,11 @@ function unwrap(line: string): string {
     .join('');
 }
 
-function toRows(lines: string[]): { rows: Row[]; blends: string[] } {
+function toRows(lines: { text: string; matched?: Match }[]): { rows: Row[]; blends: string[] } {
   const rows: Row[] = [];
   const blends: string[] = [];
-  for (const line of lines.map(unwrap)) {
+  for (const { text, matched } of lines) {
+    const line = unwrap(text);
     let hidden = false;
     for (let chunk of splitTop(line).flatMap(splitRun)) {
       const head = /^([^:]*):(.*)$/.exec(chunk);
@@ -266,7 +394,7 @@ function toRows(lines: string[]): { rows: Row[]; blends: string[] } {
       const pair = chunk.split(/\s+(?:and|&|\+|plus)\s+/i);
       const ids = pair.map((p) => find(p)?.id);
       const parts = pair.length > 1 && !chunk.includes('(') && ids.every(Boolean) && new Set(ids).size > 1 ? pair : [chunk];
-      for (const part of parts) rows.push({ text: part.replace(/\s+/g, ' ').trim(), hidden: hidden && !HAS_AMOUNT.test(part) });
+      for (const part of parts) rows.push({ text: part.replace(/\s+/g, ' ').trim(), hidden: hidden && !HAS_AMOUNT.test(part), matched });
     }
   }
   return { rows, blends };
@@ -275,7 +403,7 @@ function toRows(lines: string[]): { rows: Row[]; blends: string[] } {
 export function readLabel(input: string) {
   const { active, other } = sections(tidy(input));
   const { lines, loose } = joinLines(active);
-  return { ...toRows(lines), other: toRows(other).rows, loose };
+  return { ...toRows(lines), other: toRows(other.map((text) => ({ text }))).rows, loose };
 }
 
 /** What one IU weighs, in mg. */
@@ -311,6 +439,9 @@ function readAmount(text: string, id: string): number | null {
   if (id === 'vitamin-b9') {
     const folic = /folic/i.test(text) && near('folic acid');
     if (folic) return toMg(folic);
+    // "667 mcg DFE (400 mcg L-5-MTHF)" gives the real weight too. Use it.
+    const plain = /dfe/i.test(text) && [...text.matchAll(new RegExp(`${AMOUNT}(?!\\s*DFE)`, 'gi'))][0];
+    if (plain) return toMg(plain);
     const total = first(text);
     // Labels list folate as "DFE". 1 mcg of folic acid counts as 1.7 mcg DFE.
     return total && /dfe/i.test(text) ? total / 1.7 : total;
@@ -345,6 +476,8 @@ function judgeForm(s: Supplement, text: string): Grade<FormVerdict> {
     });
   }
   if (found.length === 0) {
+    const stated = /\((?:as|from)\s+([^()]{4,80})/i.exec(text)?.[1].replace(/\d[\d.]*\s*(?:mg|mcg)\b.*/i, '').trim();
+    if (FORM_RULES[s.id] && stated) return { verdict: 'unranked', text: `We have no ranking for “${stated}”. Best: ${s.best_forms[0].form}.` };
     const weak = s.best_forms.filter(isWeak)[0];
     const start = FORM_RULES[s.id] ? 'The label does not say which form.' : 'We could not grade the form from these words.';
     return { verdict: 'unstated', text: `${start} Best: ${s.best_forms[0].form}.${weak ? ` Weakest: ${weak.form}.` : ''}` };
@@ -406,6 +539,13 @@ function judgeMethyl(s: Supplement, text: string): LabelItem['methyl'] {
   return { state, written: (no ?? yes)?.[0] ?? '' };
 }
 
+/** "Chromium 200 mg" is over 100 times the limit, while 200 mcg is a common dose: the "c" was lost. */
+function isUnitSlip(id: string, mg: number): boolean {
+  const limit = LIMITS[id]?.high.mg;
+  const need = DAILY_NEED[id]?.[0];
+  return Boolean(limit && need && mg > limit * 100 && mg / 1000 <= limit && mg / 1000 >= need / 4);
+}
+
 function judge(s: Supplement, rows: Row[], extra: Row[], servings: number): LabelItem {
   const text = rows.map((r) => r.text).join('; ');
   /** Everything that may name the form, including the "other ingredients". */
@@ -413,9 +553,12 @@ function judge(s: Supplement, rows: Row[], extra: Row[], servings: number): Labe
   // For fish oil, only the EPA and DHA count toward the studied dose.
   const counted = s.id === 'omega-3' ? rows.filter((r) => /\b(epa|dha|eicosa\w+|docosa\w+)\b/i.test(r.text)) : rows;
   const amounts = counted.map((r) => readAmount(r.text, s.id)).filter((x) => x !== null);
-  const mg = amounts.length ? amounts.reduce((a, b) => a + b, 0) * servings : null;
+  const written = amounts.length ? amounts.reduce((a, b) => a + b, 0) * servings : null;
+  const slip = written !== null && isUnitSlip(s.id, written);
+  const mg = slip ? written / 1000 : written;
   const hidden = mg === null && rows.some((r) => r.hidden);
-  const base = { supplement: s, text: formText, mg, hidden };
+  const matched = rows.find((r) => r.matched === 'order')?.matched ?? rows.find((r) => r.matched)?.matched;
+  const base = { supplement: s, text: formText, mg, hidden, matched };
 
   if (AVOID_IDS.includes(s.id)) {
     return { ...base, status: 'avoid', reasons: [s.mechanism_of_action.plain_english, `Dose: ${s.typical_dosage.range}`] };
@@ -430,6 +573,10 @@ function judge(s: Supplement, rows: Row[], extra: Row[], servings: number): Labe
   else if (s.id === 'omega-3' && HAS_AMOUNT.test(text)) {
     dose = { verdict: 'hidden', text: 'The label does not give EPA and DHA amounts. Those matter more than the weight of the oil.' };
   } else dose = { verdict: 'missing', text: `Not in what you pasted. Aim for: ${s.typical_dosage.range}` };
+
+  if (slip) {
+    dose.text = `The text says ${formatMg(written)}, over 100 times the safe limit. We assumed it means ${formatMg(mg!)}, so check the bottle. ${dose.text}`;
+  }
 
   const best = s.proven_uses[0]?.use;
   const vitamin = s.categories[0] === 'vitamins';

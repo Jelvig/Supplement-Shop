@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { SUPPLEMENTS, supplementById } from '../data';
 import { AVOID_IDS, DAILY_NEED, DOSE_RANKS, EXTRA_TERMS, FORM_RULES, LIMITS, METHYL, MINERALS, STUDIED_MG } from '../data/label_rules';
@@ -134,5 +135,40 @@ describe('facts panels and ingredients lists', () => {
   });
   it('does not let the preference change the evidence ranking', () => {
     expect(only('Vitamin B12 (as cyanocobalamin) 500 mcg')).toMatchObject({ status: 'good', form: { verdict: 'best' } });
+  });
+});
+
+describe('text copied from a photo', () => {
+  const photo = readFileSync('src/lib/fixtures/photo-label.txt', 'utf8');
+  /** The real amounts, in mg. Lutein and zeaxanthin share one entry. */
+  const truth: Record<string, number> = {
+    'vitamin-b5': 10, choline: 25, iodine: 0.15, zinc: 25, 'vitamin-a': 1.125, selenium: 0.07, manganese: 2, 'vitamin-c': 180, chromium: 0.2,
+    molybdenum: 0.075, 'vitamin-d3': 0.05, 'vitamin-e': 20, 'vitamin-b1': 3, boron: 1, inositol: 25, coq10: 50, 'vitamin-b2': 3, 'vitamin-b3': 20,
+    'vitamin-b6': 4, 'alpha-lipoic-acid': 50, 'vitamin-b9': 0.4, 'lutein-zeaxanthin': 3.5, 'vitamin-b12': 0.5, lycopene: 0.5, 'vitamin-b7': 0.3,
+  };
+  const wrong = (text: string) =>
+    checkLabel(text)
+      .items.filter((i) => i.mg !== null && Math.abs(i.mg / truth[i.supplement.id] - 1) > 0.02)
+      .map((i) => `${i.supplement.id} ${i.mg}`);
+
+  it('puts all the shuffled amounts back on the right names', () => {
+    const r = checkLabel(photo);
+    expect(Object.fromEntries(r.items.map((i) => [i.supplement.id, Number(i.mg!.toFixed(4))]))).toEqual(truth);
+    expect([r.unknown, r.loose]).toEqual([[], false]);
+  });
+  it('marks amounts that were matched, and reads forms through scanning errors', () => {
+    const r = Object.fromEntries(checkLabel(photo).items.map((i) => [i.supplement.id, i]));
+    expect([r['vitamin-d3'].matched, r.iodine.matched]).toEqual(['percent', 'order']);
+    expect(r.chromium.dose!.text).toContain('check the bottle');
+    expect([r.selenium.form!.verdict, r.manganese.form!.verdict, r['vitamin-b12'].methyl!.state]).toEqual(['best', 'unranked', 'yes']);
+  });
+  it('leaves a gap instead of a wrong dose when any name or amount is missing', () => {
+    const lines = photo.split('\n');
+    const bad = lines.flatMap((line, i) => {
+      // Losing a % leaves only the order to go by. Those items tell the reader to check the bottle.
+      if (/^[\d.,]+ ?%$/.test(line)) return [];
+      return wrong(lines.filter((_, j) => j !== i).join('\n')).map((w) => `without "${line}": ${w}`);
+    });
+    expect(bad).toEqual([]);
   });
 });
